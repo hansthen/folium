@@ -26,18 +26,18 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/nbsphinx-code-cells.css?v=2aa19091" />
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=924e9346" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
     <script src="../../_static/documentation_options.js?v=5dfdd4a5"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -47,7 +47,7 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user_guide/plugins/geoman';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.22.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://python-visualization.github.io/folium/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -59,6 +59,7 @@
     <link rel="next" title="GroupedLayerControl" href="grouped_layer_control.html" />
     <link rel="prev" title="Geocoder" href="geocoder.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="0.1.dev2209+gb40203431" />
   
@@ -588,7 +589,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_890d60894d2d471595e558ec56ee9ce1 {
+                #map_05a64556df9b03eb3bf1c41b9f1fd57d {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -619,14 +620,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_890d60894d2d471595e558ec56ee9ce1&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_05a64556df9b03eb3bf1c41b9f1fd57d&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_890d60894d2d471595e558ec56ee9ce1 = L.map(
-                &quot;map_890d60894d2d471595e558ec56ee9ce1&quot;,
+            var map_05a64556df9b03eb3bf1c41b9f1fd57d = L.map(
+                &quot;map_05a64556df9b03eb3bf1c41b9f1fd57d&quot;,
                 {
                     center: [45.5236, -122.675],
                     crs: L.CRS.EPSG3857,
@@ -643,7 +644,7 @@
 
 
 
-            var tile_layer_18dbfc444099879988439783e99ad6c7 = L.tileLayer(
+            var tile_layer_a08215162bf00089ac3f2d4ebe5dcdb8 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -660,40 +661,40 @@
             );
 
 
-            tile_layer_18dbfc444099879988439783e99ad6c7.addTo(map_890d60894d2d471595e558ec56ee9ce1);
+            tile_layer_a08215162bf00089ac3f2d4ebe5dcdb8.addTo(map_05a64556df9b03eb3bf1c41b9f1fd57d);
 
 
             /* ensure the name is usable */
-            var geo_man_8822559754144db0d8debff2e68424c0 = map_890d60894d2d471595e558ec56ee9ce1.pm;
+            var geo_man_8862db604c6f511327cfa517defb665d = map_05a64556df9b03eb3bf1c41b9f1fd57d.pm;
                 // FeatureGroup is to store editable layers.
-                var drawnItems_geo_man_8822559754144db0d8debff2e68424c0 =
+                var drawnItems_geo_man_8862db604c6f511327cfa517defb665d =
                     new L.featureGroup().addTo(
-                        map_890d60894d2d471595e558ec56ee9ce1
+                        map_05a64556df9b03eb3bf1c41b9f1fd57d
                     );
 
             /* The global variable below is needed to prevent streamlit-folium
                from barfing :-(
             */
-            var drawnItems = drawnItems_geo_man_8822559754144db0d8debff2e68424c0;
+            var drawnItems = drawnItems_geo_man_8862db604c6f511327cfa517defb665d;
 
-            geo_man_8822559754144db0d8debff2e68424c0.addControls(
+            geo_man_8862db604c6f511327cfa517defb665d.addControls(
                 {
   &quot;position&quot;: &quot;topleft&quot;,
 }
             )
 
-            drawnItems_geo_man_8822559754144db0d8debff2e68424c0.eachLayer(function(layer){
+            drawnItems_geo_man_8862db604c6f511327cfa517defb665d.eachLayer(function(layer){
                 L.PM.reInitLayer(layer);
             });
 
-            var new_element_handler_geo_man_8822559754144db0d8debff2e68424c0 = function(e) {
+            var new_element_handler_geo_man_8862db604c6f511327cfa517defb665d = function(e) {
                 var layer = e.layer,
                     type = e.layerType;
-                drawnItems_geo_man_8822559754144db0d8debff2e68424c0.addLayer(layer);
+                drawnItems_geo_man_8862db604c6f511327cfa517defb665d.addLayer(layer);
             };
 
-            map_890d60894d2d471595e558ec56ee9ce1.on(&quot;pm:create&quot;, new_element_handler_geo_man_8822559754144db0d8debff2e68424c0);
-            map_890d60894d2d471595e558ec56ee9ce1.on(&quot;pm:cut&quot;, new_element_handler_geo_man_8822559754144db0d8debff2e68424c0);
+            map_05a64556df9b03eb3bf1c41b9f1fd57d.on(&quot;pm:create&quot;, new_element_handler_geo_man_8862db604c6f511327cfa517defb665d);
+            map_05a64556df9b03eb3bf1c41b9f1fd57d.on(&quot;pm:cut&quot;, new_element_handler_geo_man_8862db604c6f511327cfa517defb665d);
 
 
 &lt;/script&gt;
@@ -757,7 +758,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_8c45f30840f03179be93eef0eb1a7fc4 {
+                #map_1f4e6e6e89d824bcf4ef9adb3a03fa52 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -788,14 +789,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_8c45f30840f03179be93eef0eb1a7fc4&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_1f4e6e6e89d824bcf4ef9adb3a03fa52&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_8c45f30840f03179be93eef0eb1a7fc4 = L.map(
-                &quot;map_8c45f30840f03179be93eef0eb1a7fc4&quot;,
+            var map_1f4e6e6e89d824bcf4ef9adb3a03fa52 = L.map(
+                &quot;map_1f4e6e6e89d824bcf4ef9adb3a03fa52&quot;,
                 {
                     center: [45.5236, -122.675],
                     crs: L.CRS.EPSG3857,
@@ -812,7 +813,7 @@
 
 
 
-            var tile_layer_96782c44a7c43f06b598ad4d9f6e9518 = L.tileLayer(
+            var tile_layer_49f384da0a9d44f8e5c55f68fa0bde01 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -829,23 +830,23 @@
             );
 
 
-            tile_layer_96782c44a7c43f06b598ad4d9f6e9518.addTo(map_8c45f30840f03179be93eef0eb1a7fc4);
+            tile_layer_49f384da0a9d44f8e5c55f68fa0bde01.addTo(map_1f4e6e6e89d824bcf4ef9adb3a03fa52);
 
 
             /* ensure the name is usable */
-            var geo_man_54d0b8dea723fc0568ecd647c60bdb82 = map_8c45f30840f03179be93eef0eb1a7fc4.pm;
+            var geo_man_a434a068a29ea47c360fe91fc6dfa0b2 = map_1f4e6e6e89d824bcf4ef9adb3a03fa52.pm;
                 // FeatureGroup is to store editable layers.
-                var drawnItems_geo_man_54d0b8dea723fc0568ecd647c60bdb82 =
+                var drawnItems_geo_man_a434a068a29ea47c360fe91fc6dfa0b2 =
                     new L.featureGroup().addTo(
-                        map_8c45f30840f03179be93eef0eb1a7fc4
+                        map_1f4e6e6e89d824bcf4ef9adb3a03fa52
                     );
 
             /* The global variable below is needed to prevent streamlit-folium
                from barfing :-(
             */
-            var drawnItems = drawnItems_geo_man_54d0b8dea723fc0568ecd647c60bdb82;
+            var drawnItems = drawnItems_geo_man_a434a068a29ea47c360fe91fc6dfa0b2;
 
-            geo_man_54d0b8dea723fc0568ecd647c60bdb82.addControls(
+            geo_man_a434a068a29ea47c360fe91fc6dfa0b2.addControls(
                 {
   &quot;position&quot;: &quot;topright&quot;,
   &quot;drawMarker&quot;: true,
@@ -863,18 +864,18 @@
 }
             )
 
-            drawnItems_geo_man_54d0b8dea723fc0568ecd647c60bdb82.eachLayer(function(layer){
+            drawnItems_geo_man_a434a068a29ea47c360fe91fc6dfa0b2.eachLayer(function(layer){
                 L.PM.reInitLayer(layer);
             });
 
-            var new_element_handler_geo_man_54d0b8dea723fc0568ecd647c60bdb82 = function(e) {
+            var new_element_handler_geo_man_a434a068a29ea47c360fe91fc6dfa0b2 = function(e) {
                 var layer = e.layer,
                     type = e.layerType;
-                drawnItems_geo_man_54d0b8dea723fc0568ecd647c60bdb82.addLayer(layer);
+                drawnItems_geo_man_a434a068a29ea47c360fe91fc6dfa0b2.addLayer(layer);
             };
 
-            map_8c45f30840f03179be93eef0eb1a7fc4.on(&quot;pm:create&quot;, new_element_handler_geo_man_54d0b8dea723fc0568ecd647c60bdb82);
-            map_8c45f30840f03179be93eef0eb1a7fc4.on(&quot;pm:cut&quot;, new_element_handler_geo_man_54d0b8dea723fc0568ecd647c60bdb82);
+            map_1f4e6e6e89d824bcf4ef9adb3a03fa52.on(&quot;pm:create&quot;, new_element_handler_geo_man_a434a068a29ea47c360fe91fc6dfa0b2);
+            map_1f4e6e6e89d824bcf4ef9adb3a03fa52.on(&quot;pm:cut&quot;, new_element_handler_geo_man_a434a068a29ea47c360fe91fc6dfa0b2);
 
 
 &lt;/script&gt;
@@ -959,8 +960,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -990,7 +991,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.22.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
 </p></div>
       
     </div>
@@ -1002,7 +1003,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.22.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
 </p></div>
       
     </div>

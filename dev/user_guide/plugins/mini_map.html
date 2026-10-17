@@ -26,18 +26,18 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/nbsphinx-code-cells.css?v=2aa19091" />
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=924e9346" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
     <script src="../../_static/documentation_options.js?v=5dfdd4a5"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -47,7 +47,7 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user_guide/plugins/mini_map';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.22.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://python-visualization.github.io/folium/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -59,6 +59,7 @@
     <link rel="next" title="MeasureControl" href="measure_control.html" />
     <link rel="prev" title="MarkerCluster" href="marker_cluster.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="0.1.dev2209+gb40203431" />
   
@@ -574,7 +575,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_c1fc9be2ea80098a0abc71465d01b076 {
+                #map_839fab27efda7550e583a5e0bc8f8d31 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -605,14 +606,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_c1fc9be2ea80098a0abc71465d01b076&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_839fab27efda7550e583a5e0bc8f8d31&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_c1fc9be2ea80098a0abc71465d01b076 = L.map(
-                &quot;map_c1fc9be2ea80098a0abc71465d01b076&quot;,
+            var map_839fab27efda7550e583a5e0bc8f8d31 = L.map(
+                &quot;map_839fab27efda7550e583a5e0bc8f8d31&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -629,7 +630,7 @@
 
 
 
-            var tile_layer_a2b965288d7d1aad1b3a036fbe0ab5f6 = L.tileLayer(
+            var tile_layer_196cc74d3c3f8249a0247f4d1e1edf30 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -646,15 +647,15 @@
             );
 
 
-            tile_layer_a2b965288d7d1aad1b3a036fbe0ab5f6.addTo(map_c1fc9be2ea80098a0abc71465d01b076);
+            tile_layer_196cc74d3c3f8249a0247f4d1e1edf30.addTo(map_839fab27efda7550e583a5e0bc8f8d31);
 
 
-            var tile_layer_1027178bc89e6d63012b4dda4077dcb2 = L.tileLayer(
+            var tile_layer_f4e91534b459ac99eb4dad47fd08d19c = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {&quot;attribution&quot;: &quot;\u0026copy; \u003ca href=\&quot;https://www.openstreetmap.org/copyright\&quot;\u003eOpenStreetMap\u003c/a\u003e contributors&quot;, &quot;detect_retina&quot;: false, &quot;max_native_zoom&quot;: 19, &quot;max_zoom&quot;: 19, &quot;min_zoom&quot;: 0, &quot;no_wrap&quot;: false, &quot;opacity&quot;: 1, &quot;subdomains&quot;: &quot;abc&quot;, &quot;tms&quot;: false}
             );
-            var mini_map_2bfeaf3c114b593c1ab9d43f0aeeb80f = new L.Control.MiniMap(
-                tile_layer_1027178bc89e6d63012b4dda4077dcb2,
+            var mini_map_f3cd1fde5ffc616c7ce5de1e56d32396 = new L.Control.MiniMap(
+                tile_layer_f4e91534b459ac99eb4dad47fd08d19c,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 150,
@@ -669,7 +670,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_c1fc9be2ea80098a0abc71465d01b076.addControl(mini_map_2bfeaf3c114b593c1ab9d43f0aeeb80f);
+            map_839fab27efda7550e583a5e0bc8f8d31.addControl(mini_map_f3cd1fde5ffc616c7ce5de1e56d32396);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -710,7 +711,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_8a44b030a169b6bfbbb7e65d92ceae62 {
+                #map_ae079a964c0b502e2d80a6922e223bee {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -741,14 +742,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_8a44b030a169b6bfbbb7e65d92ceae62&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_ae079a964c0b502e2d80a6922e223bee&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_8a44b030a169b6bfbbb7e65d92ceae62 = L.map(
-                &quot;map_8a44b030a169b6bfbbb7e65d92ceae62&quot;,
+            var map_ae079a964c0b502e2d80a6922e223bee = L.map(
+                &quot;map_ae079a964c0b502e2d80a6922e223bee&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -765,7 +766,7 @@
 
 
 
-            var tile_layer_da488c2201b4d3d1dd0da2deb8a67b6f = L.tileLayer(
+            var tile_layer_7541c7aef3d90be9797d7690c914e6e2 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -782,15 +783,15 @@
             );
 
 
-            tile_layer_da488c2201b4d3d1dd0da2deb8a67b6f.addTo(map_8a44b030a169b6bfbbb7e65d92ceae62);
+            tile_layer_7541c7aef3d90be9797d7690c914e6e2.addTo(map_ae079a964c0b502e2d80a6922e223bee);
 
 
-            var tile_layer_7bad3e3e0558a266417ff573bcbd65ee = L.tileLayer(
+            var tile_layer_6c526edcb8fbb76248c373f3f90902a1 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {&quot;attribution&quot;: &quot;\u0026copy; \u003ca href=\&quot;https://www.openstreetmap.org/copyright\&quot;\u003eOpenStreetMap\u003c/a\u003e contributors&quot;, &quot;detect_retina&quot;: false, &quot;max_native_zoom&quot;: 19, &quot;max_zoom&quot;: 19, &quot;min_zoom&quot;: 0, &quot;no_wrap&quot;: false, &quot;opacity&quot;: 1, &quot;subdomains&quot;: &quot;abc&quot;, &quot;tms&quot;: false}
             );
-            var mini_map_9d47e038962bff753ce80d5110e0a6e6 = new L.Control.MiniMap(
-                tile_layer_7bad3e3e0558a266417ff573bcbd65ee,
+            var mini_map_d570ce2834bab71f2323601977b623c3 = new L.Control.MiniMap(
+                tile_layer_6c526edcb8fbb76248c373f3f90902a1,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 150,
@@ -805,7 +806,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_8a44b030a169b6bfbbb7e65d92ceae62.addControl(mini_map_9d47e038962bff753ce80d5110e0a6e6);
+            map_ae079a964c0b502e2d80a6922e223bee.addControl(mini_map_d570ce2834bab71f2323601977b623c3);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -856,7 +857,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_aabe7ff21b7fae4f82593ff5ab097c93 {
+                #map_7241ff213c3aab52a1c0e147aaa99cad {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -887,14 +888,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_aabe7ff21b7fae4f82593ff5ab097c93&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_7241ff213c3aab52a1c0e147aaa99cad&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_aabe7ff21b7fae4f82593ff5ab097c93 = L.map(
-                &quot;map_aabe7ff21b7fae4f82593ff5ab097c93&quot;,
+            var map_7241ff213c3aab52a1c0e147aaa99cad = L.map(
+                &quot;map_7241ff213c3aab52a1c0e147aaa99cad&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -911,7 +912,7 @@
 
 
 
-            var tile_layer_ee6b0bc6347258698bc654b8cb220b01 = L.tileLayer(
+            var tile_layer_acecf0e26fbac0c0092dfa2607334f18 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -928,15 +929,15 @@
             );
 
 
-            tile_layer_ee6b0bc6347258698bc654b8cb220b01.addTo(map_aabe7ff21b7fae4f82593ff5ab097c93);
+            tile_layer_acecf0e26fbac0c0092dfa2607334f18.addTo(map_7241ff213c3aab52a1c0e147aaa99cad);
 
 
-            var tile_layer_5328a30d1325a208702c51736078ca8c = L.tileLayer(
+            var tile_layer_ec5288de631381270e8beb1e4009da6a = L.tileLayer(
                 &quot;https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png&quot;,
                 {&quot;attribution&quot;: &quot;\u0026copy; \u003ca href=\&quot;https://www.openstreetmap.org/copyright\&quot;\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\&quot;https://carto.com/attributions\&quot;\u003eCARTO\u003c/a\u003e&quot;, &quot;detect_retina&quot;: false, &quot;max_native_zoom&quot;: 20, &quot;max_zoom&quot;: 20, &quot;min_zoom&quot;: 0, &quot;no_wrap&quot;: false, &quot;opacity&quot;: 1, &quot;subdomains&quot;: &quot;abcd&quot;, &quot;tms&quot;: false}
             );
-            var mini_map_1aa144f53e0c8883be9e452a55886039 = new L.Control.MiniMap(
-                tile_layer_5328a30d1325a208702c51736078ca8c,
+            var mini_map_7eeed4c2bca49c670a2fab3cedce3996 = new L.Control.MiniMap(
+                tile_layer_ec5288de631381270e8beb1e4009da6a,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 150,
@@ -951,7 +952,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_aabe7ff21b7fae4f82593ff5ab097c93.addControl(mini_map_1aa144f53e0c8883be9e452a55886039);
+            map_7241ff213c3aab52a1c0e147aaa99cad.addControl(mini_map_7eeed4c2bca49c670a2fab3cedce3996);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -993,7 +994,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_f7543eaea40fe8fd536af33c3d8d973d {
+                #map_8f1ac179a2710c40fa84e6137075b719 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1024,14 +1025,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_f7543eaea40fe8fd536af33c3d8d973d&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_8f1ac179a2710c40fa84e6137075b719&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_f7543eaea40fe8fd536af33c3d8d973d = L.map(
-                &quot;map_f7543eaea40fe8fd536af33c3d8d973d&quot;,
+            var map_8f1ac179a2710c40fa84e6137075b719 = L.map(
+                &quot;map_8f1ac179a2710c40fa84e6137075b719&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -1048,7 +1049,7 @@
 
 
 
-            var tile_layer_7868e4441bd3a8a42b43b22158b468ec = L.tileLayer(
+            var tile_layer_fa069090182cf07b7d3744e01b3a17a2 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1065,15 +1066,15 @@
             );
 
 
-            tile_layer_7868e4441bd3a8a42b43b22158b468ec.addTo(map_f7543eaea40fe8fd536af33c3d8d973d);
+            tile_layer_fa069090182cf07b7d3744e01b3a17a2.addTo(map_8f1ac179a2710c40fa84e6137075b719);
 
 
-            var tile_layer_dd179475f8ce1b6975e884d2ea7555d8 = L.tileLayer(
+            var tile_layer_d1f31371b1f4277258a56d093eb77a3f = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {&quot;attribution&quot;: &quot;\u0026copy; \u003ca href=\&quot;https://www.openstreetmap.org/copyright\&quot;\u003eOpenStreetMap\u003c/a\u003e contributors&quot;, &quot;detect_retina&quot;: false, &quot;max_native_zoom&quot;: 19, &quot;max_zoom&quot;: 19, &quot;min_zoom&quot;: 0, &quot;no_wrap&quot;: false, &quot;opacity&quot;: 1, &quot;subdomains&quot;: &quot;abc&quot;, &quot;tms&quot;: false}
             );
-            var mini_map_f20ed09939ce68ec54cc3d4749fcf34a = new L.Control.MiniMap(
-                tile_layer_dd179475f8ce1b6975e884d2ea7555d8,
+            var mini_map_7829129c185ae911ab7b6c24fb0f2b9b = new L.Control.MiniMap(
+                tile_layer_d1f31371b1f4277258a56d093eb77a3f,
                 {
   &quot;position&quot;: &quot;topleft&quot;,
   &quot;width&quot;: 150,
@@ -1088,7 +1089,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_f7543eaea40fe8fd536af33c3d8d973d.addControl(mini_map_f20ed09939ce68ec54cc3d4749fcf34a);
+            map_8f1ac179a2710c40fa84e6137075b719.addControl(mini_map_7829129c185ae911ab7b6c24fb0f2b9b);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -1130,7 +1131,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_fbe3f3693f61b71af895b4b593ed2fd5 {
+                #map_d7ac7cedcd012f3fb47f53d8cee932c3 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1161,14 +1162,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_fbe3f3693f61b71af895b4b593ed2fd5&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_d7ac7cedcd012f3fb47f53d8cee932c3&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_fbe3f3693f61b71af895b4b593ed2fd5 = L.map(
-                &quot;map_fbe3f3693f61b71af895b4b593ed2fd5&quot;,
+            var map_d7ac7cedcd012f3fb47f53d8cee932c3 = L.map(
+                &quot;map_d7ac7cedcd012f3fb47f53d8cee932c3&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -1185,7 +1186,7 @@
 
 
 
-            var tile_layer_332fdf5fde42c13d3862957836914dde = L.tileLayer(
+            var tile_layer_6da918f7dd1be7c6c8ac21c9e148a1a7 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1202,15 +1203,15 @@
             );
 
 
-            tile_layer_332fdf5fde42c13d3862957836914dde.addTo(map_fbe3f3693f61b71af895b4b593ed2fd5);
+            tile_layer_6da918f7dd1be7c6c8ac21c9e148a1a7.addTo(map_d7ac7cedcd012f3fb47f53d8cee932c3);
 
 
-            var tile_layer_643f14128755074a15014f9d79524a65 = L.tileLayer(
+            var tile_layer_28197fe790c04eec09d7133cd5f00f41 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {&quot;attribution&quot;: &quot;\u0026copy; \u003ca href=\&quot;https://www.openstreetmap.org/copyright\&quot;\u003eOpenStreetMap\u003c/a\u003e contributors&quot;, &quot;detect_retina&quot;: false, &quot;max_native_zoom&quot;: 19, &quot;max_zoom&quot;: 19, &quot;min_zoom&quot;: 0, &quot;no_wrap&quot;: false, &quot;opacity&quot;: 1, &quot;subdomains&quot;: &quot;abc&quot;, &quot;tms&quot;: false}
             );
-            var mini_map_b9619f1111bcca24fcf768fc8d5d5eef = new L.Control.MiniMap(
-                tile_layer_643f14128755074a15014f9d79524a65,
+            var mini_map_e15f66e1f7fb14f428ebe583d73e239b = new L.Control.MiniMap(
+                tile_layer_28197fe790c04eec09d7133cd5f00f41,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 400,
@@ -1225,7 +1226,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_fbe3f3693f61b71af895b4b593ed2fd5.addControl(mini_map_b9619f1111bcca24fcf768fc8d5d5eef);
+            map_d7ac7cedcd012f3fb47f53d8cee932c3.addControl(mini_map_e15f66e1f7fb14f428ebe583d73e239b);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -1267,7 +1268,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_ee53d20431c73bdad6740d86e29d19cd {
+                #map_281992f9b366c6738eae3667bbf7d7fb {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1298,14 +1299,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_ee53d20431c73bdad6740d86e29d19cd&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_281992f9b366c6738eae3667bbf7d7fb&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_ee53d20431c73bdad6740d86e29d19cd = L.map(
-                &quot;map_ee53d20431c73bdad6740d86e29d19cd&quot;,
+            var map_281992f9b366c6738eae3667bbf7d7fb = L.map(
+                &quot;map_281992f9b366c6738eae3667bbf7d7fb&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -1322,7 +1323,7 @@
 
 
 
-            var tile_layer_a8dc1c4f47223d8e60ec4e6f062d3d56 = L.tileLayer(
+            var tile_layer_fdf24b93c20305200b4cfa170a126e70 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1339,15 +1340,15 @@
             );
 
 
-            tile_layer_a8dc1c4f47223d8e60ec4e6f062d3d56.addTo(map_ee53d20431c73bdad6740d86e29d19cd);
+            tile_layer_fdf24b93c20305200b4cfa170a126e70.addTo(map_281992f9b366c6738eae3667bbf7d7fb);
 
 
-            var tile_layer_3281e6b0f42fa752f2f29ef0b2aef6cd = L.tileLayer(
+            var tile_layer_f5ae6e83437957385f731691cd958b5c = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {&quot;attribution&quot;: &quot;\u0026copy; \u003ca href=\&quot;https://www.openstreetmap.org/copyright\&quot;\u003eOpenStreetMap\u003c/a\u003e contributors&quot;, &quot;detect_retina&quot;: false, &quot;max_native_zoom&quot;: 19, &quot;max_zoom&quot;: 19, &quot;min_zoom&quot;: 0, &quot;no_wrap&quot;: false, &quot;opacity&quot;: 1, &quot;subdomains&quot;: &quot;abc&quot;, &quot;tms&quot;: false}
             );
-            var mini_map_6471090f099dcaf5c80179b194df007d = new L.Control.MiniMap(
-                tile_layer_3281e6b0f42fa752f2f29ef0b2aef6cd,
+            var mini_map_9b31e77895d774577c0eb10f1f426dfc = new L.Control.MiniMap(
+                tile_layer_f5ae6e83437957385f731691cd958b5c,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 150,
@@ -1362,7 +1363,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_ee53d20431c73bdad6740d86e29d19cd.addControl(mini_map_6471090f099dcaf5c80179b194df007d);
+            map_281992f9b366c6738eae3667bbf7d7fb.addControl(mini_map_9b31e77895d774577c0eb10f1f426dfc);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -1447,8 +1448,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1478,7 +1479,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.22.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
 </p></div>
       
     </div>
@@ -1490,7 +1491,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.22.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
 </p></div>
       
     </div>

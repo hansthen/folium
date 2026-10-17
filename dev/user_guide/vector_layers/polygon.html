@@ -26,18 +26,18 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/nbsphinx-code-cells.css?v=2aa19091" />
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=924e9346" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
     <script src="../../_static/documentation_options.js?v=5dfdd4a5"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -47,7 +47,7 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user_guide/vector_layers/polygon';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.22.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://python-visualization.github.io/folium/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -59,6 +59,7 @@
     <link rel="next" title="ColorLine" href="colorline.html" />
     <link rel="prev" title="Rectangle" href="rectangle.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="0.1.dev2209+gb40203431" />
   
@@ -588,7 +589,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_5d92125176a452c523fb0c7acbfee86b {
+                #map_3200a6ccf32ae448b708e58c056ca893 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -617,14 +618,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_5d92125176a452c523fb0c7acbfee86b&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_3200a6ccf32ae448b708e58c056ca893&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_5d92125176a452c523fb0c7acbfee86b = L.map(
-                &quot;map_5d92125176a452c523fb0c7acbfee86b&quot;,
+            var map_3200a6ccf32ae448b708e58c056ca893 = L.map(
+                &quot;map_3200a6ccf32ae448b708e58c056ca893&quot;,
                 {
                     center: [35.67, 139.78],
                     crs: L.CRS.EPSG3857,
@@ -641,7 +642,7 @@
 
 
 
-            var tile_layer_74c1c68f7a6643f086847d2f4faf0106 = L.tileLayer(
+            var tile_layer_be54124e62bad486f5809b4b6bbfeb81 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -658,33 +659,33 @@
             );
 
 
-            tile_layer_74c1c68f7a6643f086847d2f4faf0106.addTo(map_5d92125176a452c523fb0c7acbfee86b);
+            tile_layer_be54124e62bad486f5809b4b6bbfeb81.addTo(map_3200a6ccf32ae448b708e58c056ca893);
 
 
-            var polygon_b2500cdab25de3bcf1bd1a929c48df9d = L.polygon(
+            var polygon_98a33f60a18169860d285f7ba00ed7a3 = L.polygon(
                 [[35.6762, 139.7795], [35.6718, 139.7831], [35.6767, 139.7868], [35.6795, 139.7824], [35.6787, 139.7791]],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;blue&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: true, &quot;fillColor&quot;: &quot;red&quot;, &quot;fillOpacity&quot;: 0.5, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;round&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;noClip&quot;: false, &quot;opacity&quot;: 1.0, &quot;smoothFactor&quot;: 1.0, &quot;stroke&quot;: true, &quot;weight&quot;: 6}
-            ).addTo(map_5d92125176a452c523fb0c7acbfee86b);
+            ).addTo(map_3200a6ccf32ae448b708e58c056ca893);
 
 
-        var popup_8b0dce7d681582e481ea95daade494ba = L.popup({
+        var popup_1907aef0bf3cce4b882633ac1b44d813 = L.popup({
   &quot;maxWidth&quot;: &quot;100%&quot;,
 });
 
 
 
-                var html_cad7f28f030311da9260387195481fc1 = $(`&lt;div id=&quot;html_cad7f28f030311da9260387195481fc1&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;Tokyo, Japan&lt;/div&gt;`)[0];
-                popup_8b0dce7d681582e481ea95daade494ba.setContent(html_cad7f28f030311da9260387195481fc1);
+                var html_75eb5e419db2413da9efe6686bf9f6cd = $(`&lt;div id=&quot;html_75eb5e419db2413da9efe6686bf9f6cd&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;Tokyo, Japan&lt;/div&gt;`)[0];
+                popup_1907aef0bf3cce4b882633ac1b44d813.setContent(html_75eb5e419db2413da9efe6686bf9f6cd);
 
 
 
-        polygon_b2500cdab25de3bcf1bd1a929c48df9d.bindPopup(popup_8b0dce7d681582e481ea95daade494ba)
+        polygon_98a33f60a18169860d285f7ba00ed7a3.bindPopup(popup_1907aef0bf3cce4b882633ac1b44d813)
         ;
 
 
 
 
-            polygon_b2500cdab25de3bcf1bd1a929c48df9d.bindTooltip(
+            polygon_98a33f60a18169860d285f7ba00ed7a3.bindTooltip(
                 `&lt;div&gt;
                      Click me!
                  &lt;/div&gt;`,
@@ -778,7 +779,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_3b8461a456bffa80a973831869cc9fdb {
+                #map_edd7081f7874b3ef46c5e5caf93d3b37 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -807,14 +808,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_3b8461a456bffa80a973831869cc9fdb&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_edd7081f7874b3ef46c5e5caf93d3b37&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_3b8461a456bffa80a973831869cc9fdb = L.map(
-                &quot;map_3b8461a456bffa80a973831869cc9fdb&quot;,
+            var map_edd7081f7874b3ef46c5e5caf93d3b37 = L.map(
+                &quot;map_edd7081f7874b3ef46c5e5caf93d3b37&quot;,
                 {
                     center: [7.577798113991832, 8.99731110452393],
                     crs: L.CRS.EPSG3857,
@@ -831,7 +832,7 @@
 
 
 
-            var tile_layer_11ad2fb0913cbeb0e71c35e52b91c134 = L.tileLayer(
+            var tile_layer_7ac3c8283caed3f0da8fa3491a7ddfdf = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -848,16 +849,16 @@
             );
 
 
-            tile_layer_11ad2fb0913cbeb0e71c35e52b91c134.addTo(map_3b8461a456bffa80a973831869cc9fdb);
+            tile_layer_7ac3c8283caed3f0da8fa3491a7ddfdf.addTo(map_edd7081f7874b3ef46c5e5caf93d3b37);
 
 
-            var polygon_24e664767bd90256eb4b025155001264 = L.polygon(
+            var polygon_60ee4d2f4b95bd3ab3848e8a0de027d5 = L.polygon(
                 [[[7.577794326946673, 8.998503901433935], [7.577851434795945, 8.998572430673164], [7.577988491475764, 8.998652380403087], [7.578105560723088, 8.998426807051544], [7.577891409660878, 8.998289750371725], [7.577794326946673, 8.998503901433935]], [[7.578139824893071, 8.99929197914156], [7.578359687549607, 8.99941475908389], [7.578456769364435, 8.999266281014116], [7.578471046101925, 8.9991971816047], [7.578247331649095, 8.999094883721964], [7.578139824893071, 8.99929197914156]], [[7.577851730672876, 8.99781126877508], [7.578012579816743, 8.997460464828633], [7.577798113991832, 8.99731110452393], [7.577667902951418, 8.997663440915119], [7.577851730672876, 8.99781126877508]], [[7.578562417221803, 8.999551816663029], [7.578688052511666, 8.999654609172921], [7.578813688700849, 8.999443313458185], [7.578670920426703, 8.99936907352395], [7.578562417221803, 8.999551816663029]], [[7.577865711533433, 8.998252059784761], [7.577989601239152, 8.998002756022402], [7.577648754586391, 8.99778446088419], [7.577545911714481, 8.998069316645683], [7.577865711533433, 8.998252059784761]]],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;crimson&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: false, &quot;fillColor&quot;: &quot;crimson&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;round&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;noClip&quot;: true, &quot;opacity&quot;: 1.0, &quot;smoothFactor&quot;: 2, &quot;stroke&quot;: true, &quot;weight&quot;: 3}
-            ).addTo(map_3b8461a456bffa80a973831869cc9fdb);
+            ).addTo(map_edd7081f7874b3ef46c5e5caf93d3b37);
 
 
-            polygon_24e664767bd90256eb4b025155001264.bindTooltip(
+            polygon_60ee4d2f4b95bd3ab3848e8a0de027d5.bindTooltip(
                 `&lt;div&gt;
                      Hi there!
                  &lt;/div&gt;`,
@@ -932,8 +933,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -963,7 +964,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.22.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
 </p></div>
       
     </div>
@@ -975,7 +976,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.22.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
 </p></div>
       
     </div>
