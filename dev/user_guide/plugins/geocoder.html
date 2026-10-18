@@ -574,7 +574,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_c4f93f81e828d11c91196a0294db654e {
+                #map_909d667973def54b3cf1186793d31481 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -605,14 +605,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_c4f93f81e828d11c91196a0294db654e&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_909d667973def54b3cf1186793d31481&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_c4f93f81e828d11c91196a0294db654e = L.map(
-                &quot;map_c4f93f81e828d11c91196a0294db654e&quot;,
+            var map_909d667973def54b3cf1186793d31481 = L.map(
+                &quot;map_909d667973def54b3cf1186793d31481&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -629,7 +629,7 @@
 
 
 
-            var tile_layer_2a9d1a2d8e5fa75152b07dd322ce8c08 = L.tileLayer(
+            var tile_layer_7d40159100179c287468a3b244cb2d37 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -646,11 +646,11 @@
             );
 
 
-            tile_layer_2a9d1a2d8e5fa75152b07dd322ce8c08.addTo(map_c4f93f81e828d11c91196a0294db654e);
+            tile_layer_7d40159100179c287468a3b244cb2d37.addTo(map_909d667973def54b3cf1186793d31481);
 
 
 
-            var geocoderOpts_geocoder_c55e9f44f1d5d6e424890e4ca3b56941 = {
+            var geocoderOpts_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194 = {
   &quot;collapsed&quot;: false,
   &quot;position&quot;: &quot;topright&quot;,
   &quot;defaultMarkGeocode&quot;: true,
@@ -661,19 +661,19 @@
 };
 
             // note: geocoder name should start with lowercase
-            var geocoderName_geocoder_c55e9f44f1d5d6e424890e4ca3b56941 = geocoderOpts_geocoder_c55e9f44f1d5d6e424890e4ca3b56941[&quot;provider&quot;];
+            var geocoderName_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194 = geocoderOpts_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194[&quot;provider&quot;];
 
-            var customGeocoder_geocoder_c55e9f44f1d5d6e424890e4ca3b56941 = L.Control.Geocoder[ geocoderName_geocoder_c55e9f44f1d5d6e424890e4ca3b56941 ](
-                geocoderOpts_geocoder_c55e9f44f1d5d6e424890e4ca3b56941[&#x27;providerOptions&#x27;]
+            var customGeocoder_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194 = L.Control.Geocoder[ geocoderName_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194 ](
+                geocoderOpts_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194[&#x27;providerOptions&#x27;]
             );
-            geocoderOpts_geocoder_c55e9f44f1d5d6e424890e4ca3b56941[&quot;geocoder&quot;] = customGeocoder_geocoder_c55e9f44f1d5d6e424890e4ca3b56941;
+            geocoderOpts_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194[&quot;geocoder&quot;] = customGeocoder_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194;
 
             L.Control.geocoder(
-                geocoderOpts_geocoder_c55e9f44f1d5d6e424890e4ca3b56941
+                geocoderOpts_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194
             ).on(&#x27;markgeocode&#x27;, function(e) {
-                var zoom = geocoderOpts_geocoder_c55e9f44f1d5d6e424890e4ca3b56941[&#x27;zoom&#x27;] || map_c4f93f81e828d11c91196a0294db654e.getZoom();
-                map_c4f93f81e828d11c91196a0294db654e.setView(e.geocode.center, zoom);
-            }).addTo(map_c4f93f81e828d11c91196a0294db654e);
+                var zoom = geocoderOpts_geocoder_0363e1dabe8296c9c6d4d75c1cd2c194[&#x27;zoom&#x27;] || map_909d667973def54b3cf1186793d31481.getZoom();
+                map_909d667973def54b3cf1186793d31481.setView(e.geocode.center, zoom);
+            }).addTo(map_909d667973def54b3cf1186793d31481);
 
 
 &lt;/script&gt;
