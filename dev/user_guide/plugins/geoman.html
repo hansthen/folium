@@ -589,7 +589,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_cc6e6c9bbd59f9dca6caa5c1bc0aa0dc {
+                #map_e3a7d33401e1a0b25bea3a51f46d7b8f {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -620,14 +620,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_cc6e6c9bbd59f9dca6caa5c1bc0aa0dc&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_e3a7d33401e1a0b25bea3a51f46d7b8f&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_cc6e6c9bbd59f9dca6caa5c1bc0aa0dc = L.map(
-                &quot;map_cc6e6c9bbd59f9dca6caa5c1bc0aa0dc&quot;,
+            var map_e3a7d33401e1a0b25bea3a51f46d7b8f = L.map(
+                &quot;map_e3a7d33401e1a0b25bea3a51f46d7b8f&quot;,
                 {
                     center: [45.5236, -122.675],
                     crs: L.CRS.EPSG3857,
@@ -644,7 +644,7 @@
 
 
 
-            var tile_layer_c4267ff70acb2ce71e096299ea7b3b2a = L.tileLayer(
+            var tile_layer_e34cb0e24d986c41dd3a51e6af138260 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -661,40 +661,40 @@
             );
 
 
-            tile_layer_c4267ff70acb2ce71e096299ea7b3b2a.addTo(map_cc6e6c9bbd59f9dca6caa5c1bc0aa0dc);
+            tile_layer_e34cb0e24d986c41dd3a51e6af138260.addTo(map_e3a7d33401e1a0b25bea3a51f46d7b8f);
 
 
             /* ensure the name is usable */
-            var geo_man_9cc53ba0feee58332abc1c4eee4a9f31 = map_cc6e6c9bbd59f9dca6caa5c1bc0aa0dc.pm;
+            var geo_man_66b099e35991a6a7feecf16f4622f87d = map_e3a7d33401e1a0b25bea3a51f46d7b8f.pm;
                 // FeatureGroup is to store editable layers.
-                var drawnItems_geo_man_9cc53ba0feee58332abc1c4eee4a9f31 =
+                var drawnItems_geo_man_66b099e35991a6a7feecf16f4622f87d =
                     new L.featureGroup().addTo(
-                        map_cc6e6c9bbd59f9dca6caa5c1bc0aa0dc
+                        map_e3a7d33401e1a0b25bea3a51f46d7b8f
                     );
 
             /* The global variable below is needed to prevent streamlit-folium
                from barfing :-(
             */
-            var drawnItems = drawnItems_geo_man_9cc53ba0feee58332abc1c4eee4a9f31;
+            var drawnItems = drawnItems_geo_man_66b099e35991a6a7feecf16f4622f87d;
 
-            geo_man_9cc53ba0feee58332abc1c4eee4a9f31.addControls(
+            geo_man_66b099e35991a6a7feecf16f4622f87d.addControls(
                 {
   &quot;position&quot;: &quot;topleft&quot;,
 }
             )
 
-            drawnItems_geo_man_9cc53ba0feee58332abc1c4eee4a9f31.eachLayer(function(layer){
+            drawnItems_geo_man_66b099e35991a6a7feecf16f4622f87d.eachLayer(function(layer){
                 L.PM.reInitLayer(layer);
             });
 
-            var new_element_handler_geo_man_9cc53ba0feee58332abc1c4eee4a9f31 = function(e) {
+            var new_element_handler_geo_man_66b099e35991a6a7feecf16f4622f87d = function(e) {
                 var layer = e.layer,
                     type = e.layerType;
-                drawnItems_geo_man_9cc53ba0feee58332abc1c4eee4a9f31.addLayer(layer);
+                drawnItems_geo_man_66b099e35991a6a7feecf16f4622f87d.addLayer(layer);
             };
 
-            map_cc6e6c9bbd59f9dca6caa5c1bc0aa0dc.on(&quot;pm:create&quot;, new_element_handler_geo_man_9cc53ba0feee58332abc1c4eee4a9f31);
-            map_cc6e6c9bbd59f9dca6caa5c1bc0aa0dc.on(&quot;pm:cut&quot;, new_element_handler_geo_man_9cc53ba0feee58332abc1c4eee4a9f31);
+            map_e3a7d33401e1a0b25bea3a51f46d7b8f.on(&quot;pm:create&quot;, new_element_handler_geo_man_66b099e35991a6a7feecf16f4622f87d);
+            map_e3a7d33401e1a0b25bea3a51f46d7b8f.on(&quot;pm:cut&quot;, new_element_handler_geo_man_66b099e35991a6a7feecf16f4622f87d);
 
 
 &lt;/script&gt;
@@ -758,7 +758,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_10d655ca0fd73fd06fb065595223877f {
+                #map_f80ff97aaaba2f9c7ec17f581d9ad36c {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -789,14 +789,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_10d655ca0fd73fd06fb065595223877f&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_f80ff97aaaba2f9c7ec17f581d9ad36c&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_10d655ca0fd73fd06fb065595223877f = L.map(
-                &quot;map_10d655ca0fd73fd06fb065595223877f&quot;,
+            var map_f80ff97aaaba2f9c7ec17f581d9ad36c = L.map(
+                &quot;map_f80ff97aaaba2f9c7ec17f581d9ad36c&quot;,
                 {
                     center: [45.5236, -122.675],
                     crs: L.CRS.EPSG3857,
@@ -813,7 +813,7 @@
 
 
 
-            var tile_layer_5abaac56e7831f2dc930b3dbb4f69093 = L.tileLayer(
+            var tile_layer_0721e630dde7740855c5262854068967 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -830,23 +830,23 @@
             );
 
 
-            tile_layer_5abaac56e7831f2dc930b3dbb4f69093.addTo(map_10d655ca0fd73fd06fb065595223877f);
+            tile_layer_0721e630dde7740855c5262854068967.addTo(map_f80ff97aaaba2f9c7ec17f581d9ad36c);
 
 
             /* ensure the name is usable */
-            var geo_man_a83d536c3de0528bbe04a34a2c4489a5 = map_10d655ca0fd73fd06fb065595223877f.pm;
+            var geo_man_d7f44bd04c931b7446923eff9f590f0a = map_f80ff97aaaba2f9c7ec17f581d9ad36c.pm;
                 // FeatureGroup is to store editable layers.
-                var drawnItems_geo_man_a83d536c3de0528bbe04a34a2c4489a5 =
+                var drawnItems_geo_man_d7f44bd04c931b7446923eff9f590f0a =
                     new L.featureGroup().addTo(
-                        map_10d655ca0fd73fd06fb065595223877f
+                        map_f80ff97aaaba2f9c7ec17f581d9ad36c
                     );
 
             /* The global variable below is needed to prevent streamlit-folium
                from barfing :-(
             */
-            var drawnItems = drawnItems_geo_man_a83d536c3de0528bbe04a34a2c4489a5;
+            var drawnItems = drawnItems_geo_man_d7f44bd04c931b7446923eff9f590f0a;
 
-            geo_man_a83d536c3de0528bbe04a34a2c4489a5.addControls(
+            geo_man_d7f44bd04c931b7446923eff9f590f0a.addControls(
                 {
   &quot;position&quot;: &quot;topright&quot;,
   &quot;drawMarker&quot;: true,
@@ -864,18 +864,18 @@
 }
             )
 
-            drawnItems_geo_man_a83d536c3de0528bbe04a34a2c4489a5.eachLayer(function(layer){
+            drawnItems_geo_man_d7f44bd04c931b7446923eff9f590f0a.eachLayer(function(layer){
                 L.PM.reInitLayer(layer);
             });
 
-            var new_element_handler_geo_man_a83d536c3de0528bbe04a34a2c4489a5 = function(e) {
+            var new_element_handler_geo_man_d7f44bd04c931b7446923eff9f590f0a = function(e) {
                 var layer = e.layer,
                     type = e.layerType;
-                drawnItems_geo_man_a83d536c3de0528bbe04a34a2c4489a5.addLayer(layer);
+                drawnItems_geo_man_d7f44bd04c931b7446923eff9f590f0a.addLayer(layer);
             };
 
-            map_10d655ca0fd73fd06fb065595223877f.on(&quot;pm:create&quot;, new_element_handler_geo_man_a83d536c3de0528bbe04a34a2c4489a5);
-            map_10d655ca0fd73fd06fb065595223877f.on(&quot;pm:cut&quot;, new_element_handler_geo_man_a83d536c3de0528bbe04a34a2c4489a5);
+            map_f80ff97aaaba2f9c7ec17f581d9ad36c.on(&quot;pm:create&quot;, new_element_handler_geo_man_d7f44bd04c931b7446923eff9f590f0a);
+            map_f80ff97aaaba2f9c7ec17f581d9ad36c.on(&quot;pm:cut&quot;, new_element_handler_geo_man_d7f44bd04c931b7446923eff9f590f0a);
 
 
 &lt;/script&gt;
@@ -984,7 +984,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
   </p>
 </div>
       

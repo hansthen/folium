@@ -574,7 +574,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_960383fff0f50a3de3b992b323717489 {
+                #map_3e66356e864e7f45f5793c9a354cd6eb {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -605,14 +605,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_960383fff0f50a3de3b992b323717489&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_3e66356e864e7f45f5793c9a354cd6eb&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_960383fff0f50a3de3b992b323717489 = L.map(
-                &quot;map_960383fff0f50a3de3b992b323717489&quot;,
+            var map_3e66356e864e7f45f5793c9a354cd6eb = L.map(
+                &quot;map_3e66356e864e7f45f5793c9a354cd6eb&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -629,7 +629,7 @@
 
 
 
-            var tile_layer_09dcce438c8d750b55f415f63bea9760 = L.tileLayer(
+            var tile_layer_27d22a56fab967718e16c10878657c9e = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -646,11 +646,11 @@
             );
 
 
-            tile_layer_09dcce438c8d750b55f415f63bea9760.addTo(map_960383fff0f50a3de3b992b323717489);
+            tile_layer_27d22a56fab967718e16c10878657c9e.addTo(map_3e66356e864e7f45f5793c9a354cd6eb);
 
 
 
-            var geocoderOpts_geocoder_6281b383e6009bc62909a2e4719a6a30 = {
+            var geocoderOpts_geocoder_9b71a8e169a4c04f7b35f0551cefd20b = {
   &quot;collapsed&quot;: false,
   &quot;position&quot;: &quot;topright&quot;,
   &quot;defaultMarkGeocode&quot;: true,
@@ -661,19 +661,19 @@
 };
 
             // note: geocoder name should start with lowercase
-            var geocoderName_geocoder_6281b383e6009bc62909a2e4719a6a30 = geocoderOpts_geocoder_6281b383e6009bc62909a2e4719a6a30[&quot;provider&quot;];
+            var geocoderName_geocoder_9b71a8e169a4c04f7b35f0551cefd20b = geocoderOpts_geocoder_9b71a8e169a4c04f7b35f0551cefd20b[&quot;provider&quot;];
 
-            var customGeocoder_geocoder_6281b383e6009bc62909a2e4719a6a30 = L.Control.Geocoder[ geocoderName_geocoder_6281b383e6009bc62909a2e4719a6a30 ](
-                geocoderOpts_geocoder_6281b383e6009bc62909a2e4719a6a30[&#x27;providerOptions&#x27;]
+            var customGeocoder_geocoder_9b71a8e169a4c04f7b35f0551cefd20b = L.Control.Geocoder[ geocoderName_geocoder_9b71a8e169a4c04f7b35f0551cefd20b ](
+                geocoderOpts_geocoder_9b71a8e169a4c04f7b35f0551cefd20b[&#x27;providerOptions&#x27;]
             );
-            geocoderOpts_geocoder_6281b383e6009bc62909a2e4719a6a30[&quot;geocoder&quot;] = customGeocoder_geocoder_6281b383e6009bc62909a2e4719a6a30;
+            geocoderOpts_geocoder_9b71a8e169a4c04f7b35f0551cefd20b[&quot;geocoder&quot;] = customGeocoder_geocoder_9b71a8e169a4c04f7b35f0551cefd20b;
 
             L.Control.geocoder(
-                geocoderOpts_geocoder_6281b383e6009bc62909a2e4719a6a30
+                geocoderOpts_geocoder_9b71a8e169a4c04f7b35f0551cefd20b
             ).on(&#x27;markgeocode&#x27;, function(e) {
-                var zoom = geocoderOpts_geocoder_6281b383e6009bc62909a2e4719a6a30[&#x27;zoom&#x27;] || map_960383fff0f50a3de3b992b323717489.getZoom();
-                map_960383fff0f50a3de3b992b323717489.setView(e.geocode.center, zoom);
-            }).addTo(map_960383fff0f50a3de3b992b323717489);
+                var zoom = geocoderOpts_geocoder_9b71a8e169a4c04f7b35f0551cefd20b[&#x27;zoom&#x27;] || map_3e66356e864e7f45f5793c9a354cd6eb.getZoom();
+                map_3e66356e864e7f45f5793c9a354cd6eb.setView(e.geocode.center, zoom);
+            }).addTo(map_3e66356e864e7f45f5793c9a354cd6eb);
 
 
 &lt;/script&gt;
@@ -766,7 +766,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
   </p>
 </div>
       
