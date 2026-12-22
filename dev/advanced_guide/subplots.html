@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Subplots &#8212; Folium 0.1.dev2209+gb40203431 documentation</title>
+    <title>Subplots &#8212; Folium 0.1.dev2351+g9e7e8b169 documentation</title>
   
   
   
@@ -26,20 +26,20 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../_static/nbsphinx-code-cells.css?v=2aa19091" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=924e9346" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../_static/documentation_options.js?v=5dfdd4a5"></script>
+    <script src="../_static/documentation_options.js?v=6e567ace"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
@@ -47,13 +47,14 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'advanced_guide/subplots';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://python-visualization.github.io/folium/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             false;
         </script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="icon" href="../_static/favicon.ico"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Using colormaps" href="colormaps.html" />
@@ -61,7 +62,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.1.dev2209+gb40203431" />
+  <meta name="docsearch:version" content="0.1.dev2351+g9e7e8b169" />
   
     
     <script src="../_static/searchtools.js"></script>
@@ -109,7 +110,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -228,14 +229,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -270,7 +271,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -284,7 +285,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -348,14 +349,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -398,7 +399,8 @@
 <li class="toctree-l1"><a class="reference internal" href="colormaps.html">Using colormaps</a></li>
 <li class="toctree-l1"><a class="reference internal" href="world_copy.html">Scrolling beyond the world edge</a></li>
 <li class="toctree-l1"><a class="reference internal" href="custom_panes.html">Panes and CustomPane</a></li>
-<li class="toctree-l1"><a class="reference internal" href="geodedetic_image_overlay.html">Geodedetic image overlay</a></li>
+<li class="toctree-l1"><a class="reference internal" href="info_box.html">Show feature info in a fixed box</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geodedetic_image_overlay.html">Geodetic image overlay</a></li>
 <li class="toctree-l1"><a class="reference internal" href="custom_tiles.html">Custom tiles</a></li>
 <li class="toctree-l1"><a class="reference internal" href="piechart_icons.html">Piechart icons</a></li>
 <li class="toctree-l1"><a class="reference internal" href="polygons_from_list_of_points.html">Creating a polygon from a list of points</a></li>
@@ -441,7 +443,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -505,7 +507,6 @@
     &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js&quot;&gt;&lt;/script&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css&quot;/&gt;
-    &lt;link rel=&quot;stylesheet&quot; href=&quot;https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css&quot;/&gt;
@@ -513,7 +514,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_33fdb8a0588c077a6a354eddaa120f07 {
+                #map_010b5ee71d41b69ba6509f5151cb365e {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -532,13 +533,226 @@
             }
             &lt;/style&gt;
 
+            &lt;style&gt;/*
+ * Glyphicons Halflings -- the icon font used by folium&#x27;s default Awesome Markers
+ * (Icon(prefix=&quot;glyphicon&quot;)). Extracted from Bootstrap 3&#x27;s glyphicon rules only.
+ *
+ * folium previously loaded netdna&#x27;s bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:&#x27;Glyphicons Halflings&#x27;;src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot&#x27;);src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix&#x27;) format(&#x27;embedded-opentype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff&#x27;) format(&#x27;woff&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf&#x27;) format(&#x27;truetype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular&#x27;) format(&#x27;svg&#x27;);}.glyphicon{position:relative;top:1px;display:inline-block;font-family:&#x27;Glyphicons Halflings&#x27;;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:&quot;\2a&quot;;}
+.glyphicon-plus:before{content:&quot;\2b&quot;;}
+.glyphicon-euro:before{content:&quot;\20ac&quot;;}
+.glyphicon-minus:before{content:&quot;\2212&quot;;}
+.glyphicon-cloud:before{content:&quot;\2601&quot;;}
+.glyphicon-envelope:before{content:&quot;\2709&quot;;}
+.glyphicon-pencil:before{content:&quot;\270f&quot;;}
+.glyphicon-glass:before{content:&quot;\e001&quot;;}
+.glyphicon-music:before{content:&quot;\e002&quot;;}
+.glyphicon-search:before{content:&quot;\e003&quot;;}
+.glyphicon-heart:before{content:&quot;\e005&quot;;}
+.glyphicon-star:before{content:&quot;\e006&quot;;}
+.glyphicon-star-empty:before{content:&quot;\e007&quot;;}
+.glyphicon-user:before{content:&quot;\e008&quot;;}
+.glyphicon-film:before{content:&quot;\e009&quot;;}
+.glyphicon-th-large:before{content:&quot;\e010&quot;;}
+.glyphicon-th:before{content:&quot;\e011&quot;;}
+.glyphicon-th-list:before{content:&quot;\e012&quot;;}
+.glyphicon-ok:before{content:&quot;\e013&quot;;}
+.glyphicon-remove:before{content:&quot;\e014&quot;;}
+.glyphicon-zoom-in:before{content:&quot;\e015&quot;;}
+.glyphicon-zoom-out:before{content:&quot;\e016&quot;;}
+.glyphicon-off:before{content:&quot;\e017&quot;;}
+.glyphicon-signal:before{content:&quot;\e018&quot;;}
+.glyphicon-cog:before{content:&quot;\e019&quot;;}
+.glyphicon-trash:before{content:&quot;\e020&quot;;}
+.glyphicon-home:before{content:&quot;\e021&quot;;}
+.glyphicon-file:before{content:&quot;\e022&quot;;}
+.glyphicon-time:before{content:&quot;\e023&quot;;}
+.glyphicon-road:before{content:&quot;\e024&quot;;}
+.glyphicon-download-alt:before{content:&quot;\e025&quot;;}
+.glyphicon-download:before{content:&quot;\e026&quot;;}
+.glyphicon-upload:before{content:&quot;\e027&quot;;}
+.glyphicon-inbox:before{content:&quot;\e028&quot;;}
+.glyphicon-play-circle:before{content:&quot;\e029&quot;;}
+.glyphicon-repeat:before{content:&quot;\e030&quot;;}
+.glyphicon-refresh:before{content:&quot;\e031&quot;;}
+.glyphicon-list-alt:before{content:&quot;\e032&quot;;}
+.glyphicon-flag:before{content:&quot;\e034&quot;;}
+.glyphicon-headphones:before{content:&quot;\e035&quot;;}
+.glyphicon-volume-off:before{content:&quot;\e036&quot;;}
+.glyphicon-volume-down:before{content:&quot;\e037&quot;;}
+.glyphicon-volume-up:before{content:&quot;\e038&quot;;}
+.glyphicon-qrcode:before{content:&quot;\e039&quot;;}
+.glyphicon-barcode:before{content:&quot;\e040&quot;;}
+.glyphicon-tag:before{content:&quot;\e041&quot;;}
+.glyphicon-tags:before{content:&quot;\e042&quot;;}
+.glyphicon-book:before{content:&quot;\e043&quot;;}
+.glyphicon-print:before{content:&quot;\e045&quot;;}
+.glyphicon-font:before{content:&quot;\e047&quot;;}
+.glyphicon-bold:before{content:&quot;\e048&quot;;}
+.glyphicon-italic:before{content:&quot;\e049&quot;;}
+.glyphicon-text-height:before{content:&quot;\e050&quot;;}
+.glyphicon-text-width:before{content:&quot;\e051&quot;;}
+.glyphicon-align-left:before{content:&quot;\e052&quot;;}
+.glyphicon-align-center:before{content:&quot;\e053&quot;;}
+.glyphicon-align-right:before{content:&quot;\e054&quot;;}
+.glyphicon-align-justify:before{content:&quot;\e055&quot;;}
+.glyphicon-list:before{content:&quot;\e056&quot;;}
+.glyphicon-indent-left:before{content:&quot;\e057&quot;;}
+.glyphicon-indent-right:before{content:&quot;\e058&quot;;}
+.glyphicon-facetime-video:before{content:&quot;\e059&quot;;}
+.glyphicon-picture:before{content:&quot;\e060&quot;;}
+.glyphicon-map-marker:before{content:&quot;\e062&quot;;}
+.glyphicon-adjust:before{content:&quot;\e063&quot;;}
+.glyphicon-tint:before{content:&quot;\e064&quot;;}
+.glyphicon-edit:before{content:&quot;\e065&quot;;}
+.glyphicon-share:before{content:&quot;\e066&quot;;}
+.glyphicon-check:before{content:&quot;\e067&quot;;}
+.glyphicon-move:before{content:&quot;\e068&quot;;}
+.glyphicon-step-backward:before{content:&quot;\e069&quot;;}
+.glyphicon-fast-backward:before{content:&quot;\e070&quot;;}
+.glyphicon-backward:before{content:&quot;\e071&quot;;}
+.glyphicon-play:before{content:&quot;\e072&quot;;}
+.glyphicon-pause:before{content:&quot;\e073&quot;;}
+.glyphicon-stop:before{content:&quot;\e074&quot;;}
+.glyphicon-forward:before{content:&quot;\e075&quot;;}
+.glyphicon-fast-forward:before{content:&quot;\e076&quot;;}
+.glyphicon-step-forward:before{content:&quot;\e077&quot;;}
+.glyphicon-eject:before{content:&quot;\e078&quot;;}
+.glyphicon-chevron-left:before{content:&quot;\e079&quot;;}
+.glyphicon-chevron-right:before{content:&quot;\e080&quot;;}
+.glyphicon-plus-sign:before{content:&quot;\e081&quot;;}
+.glyphicon-minus-sign:before{content:&quot;\e082&quot;;}
+.glyphicon-remove-sign:before{content:&quot;\e083&quot;;}
+.glyphicon-ok-sign:before{content:&quot;\e084&quot;;}
+.glyphicon-question-sign:before{content:&quot;\e085&quot;;}
+.glyphicon-info-sign:before{content:&quot;\e086&quot;;}
+.glyphicon-screenshot:before{content:&quot;\e087&quot;;}
+.glyphicon-remove-circle:before{content:&quot;\e088&quot;;}
+.glyphicon-ok-circle:before{content:&quot;\e089&quot;;}
+.glyphicon-ban-circle:before{content:&quot;\e090&quot;;}
+.glyphicon-arrow-left:before{content:&quot;\e091&quot;;}
+.glyphicon-arrow-right:before{content:&quot;\e092&quot;;}
+.glyphicon-arrow-up:before{content:&quot;\e093&quot;;}
+.glyphicon-arrow-down:before{content:&quot;\e094&quot;;}
+.glyphicon-share-alt:before{content:&quot;\e095&quot;;}
+.glyphicon-resize-full:before{content:&quot;\e096&quot;;}
+.glyphicon-resize-small:before{content:&quot;\e097&quot;;}
+.glyphicon-exclamation-sign:before{content:&quot;\e101&quot;;}
+.glyphicon-gift:before{content:&quot;\e102&quot;;}
+.glyphicon-leaf:before{content:&quot;\e103&quot;;}
+.glyphicon-eye-open:before{content:&quot;\e105&quot;;}
+.glyphicon-eye-close:before{content:&quot;\e106&quot;;}
+.glyphicon-warning-sign:before{content:&quot;\e107&quot;;}
+.glyphicon-plane:before{content:&quot;\e108&quot;;}
+.glyphicon-random:before{content:&quot;\e110&quot;;}
+.glyphicon-comment:before{content:&quot;\e111&quot;;}
+.glyphicon-magnet:before{content:&quot;\e112&quot;;}
+.glyphicon-chevron-up:before{content:&quot;\e113&quot;;}
+.glyphicon-chevron-down:before{content:&quot;\e114&quot;;}
+.glyphicon-retweet:before{content:&quot;\e115&quot;;}
+.glyphicon-shopping-cart:before{content:&quot;\e116&quot;;}
+.glyphicon-folder-close:before{content:&quot;\e117&quot;;}
+.glyphicon-folder-open:before{content:&quot;\e118&quot;;}
+.glyphicon-resize-vertical:before{content:&quot;\e119&quot;;}
+.glyphicon-resize-horizontal:before{content:&quot;\e120&quot;;}
+.glyphicon-hdd:before{content:&quot;\e121&quot;;}
+.glyphicon-bullhorn:before{content:&quot;\e122&quot;;}
+.glyphicon-certificate:before{content:&quot;\e124&quot;;}
+.glyphicon-thumbs-up:before{content:&quot;\e125&quot;;}
+.glyphicon-thumbs-down:before{content:&quot;\e126&quot;;}
+.glyphicon-hand-right:before{content:&quot;\e127&quot;;}
+.glyphicon-hand-left:before{content:&quot;\e128&quot;;}
+.glyphicon-hand-up:before{content:&quot;\e129&quot;;}
+.glyphicon-hand-down:before{content:&quot;\e130&quot;;}
+.glyphicon-circle-arrow-right:before{content:&quot;\e131&quot;;}
+.glyphicon-circle-arrow-left:before{content:&quot;\e132&quot;;}
+.glyphicon-circle-arrow-up:before{content:&quot;\e133&quot;;}
+.glyphicon-circle-arrow-down:before{content:&quot;\e134&quot;;}
+.glyphicon-globe:before{content:&quot;\e135&quot;;}
+.glyphicon-tasks:before{content:&quot;\e137&quot;;}
+.glyphicon-filter:before{content:&quot;\e138&quot;;}
+.glyphicon-fullscreen:before{content:&quot;\e140&quot;;}
+.glyphicon-dashboard:before{content:&quot;\e141&quot;;}
+.glyphicon-heart-empty:before{content:&quot;\e143&quot;;}
+.glyphicon-link:before{content:&quot;\e144&quot;;}
+.glyphicon-phone:before{content:&quot;\e145&quot;;}
+.glyphicon-usd:before{content:&quot;\e148&quot;;}
+.glyphicon-gbp:before{content:&quot;\e149&quot;;}
+.glyphicon-sort:before{content:&quot;\e150&quot;;}
+.glyphicon-sort-by-alphabet:before{content:&quot;\e151&quot;;}
+.glyphicon-sort-by-alphabet-alt:before{content:&quot;\e152&quot;;}
+.glyphicon-sort-by-order:before{content:&quot;\e153&quot;;}
+.glyphicon-sort-by-order-alt:before{content:&quot;\e154&quot;;}
+.glyphicon-sort-by-attributes:before{content:&quot;\e155&quot;;}
+.glyphicon-sort-by-attributes-alt:before{content:&quot;\e156&quot;;}
+.glyphicon-unchecked:before{content:&quot;\e157&quot;;}
+.glyphicon-expand:before{content:&quot;\e158&quot;;}
+.glyphicon-collapse-down:before{content:&quot;\e159&quot;;}
+.glyphicon-collapse-up:before{content:&quot;\e160&quot;;}
+.glyphicon-log-in:before{content:&quot;\e161&quot;;}
+.glyphicon-flash:before{content:&quot;\e162&quot;;}
+.glyphicon-log-out:before{content:&quot;\e163&quot;;}
+.glyphicon-new-window:before{content:&quot;\e164&quot;;}
+.glyphicon-record:before{content:&quot;\e165&quot;;}
+.glyphicon-save:before{content:&quot;\e166&quot;;}
+.glyphicon-open:before{content:&quot;\e167&quot;;}
+.glyphicon-saved:before{content:&quot;\e168&quot;;}
+.glyphicon-import:before{content:&quot;\e169&quot;;}
+.glyphicon-export:before{content:&quot;\e170&quot;;}
+.glyphicon-send:before{content:&quot;\e171&quot;;}
+.glyphicon-floppy-disk:before{content:&quot;\e172&quot;;}
+.glyphicon-floppy-saved:before{content:&quot;\e173&quot;;}
+.glyphicon-floppy-remove:before{content:&quot;\e174&quot;;}
+.glyphicon-floppy-save:before{content:&quot;\e175&quot;;}
+.glyphicon-floppy-open:before{content:&quot;\e176&quot;;}
+.glyphicon-credit-card:before{content:&quot;\e177&quot;;}
+.glyphicon-transfer:before{content:&quot;\e178&quot;;}
+.glyphicon-cutlery:before{content:&quot;\e179&quot;;}
+.glyphicon-header:before{content:&quot;\e180&quot;;}
+.glyphicon-compressed:before{content:&quot;\e181&quot;;}
+.glyphicon-earphone:before{content:&quot;\e182&quot;;}
+.glyphicon-phone-alt:before{content:&quot;\e183&quot;;}
+.glyphicon-tower:before{content:&quot;\e184&quot;;}
+.glyphicon-stats:before{content:&quot;\e185&quot;;}
+.glyphicon-sd-video:before{content:&quot;\e186&quot;;}
+.glyphicon-hd-video:before{content:&quot;\e187&quot;;}
+.glyphicon-subtitles:before{content:&quot;\e188&quot;;}
+.glyphicon-sound-stereo:before{content:&quot;\e189&quot;;}
+.glyphicon-sound-dolby:before{content:&quot;\e190&quot;;}
+.glyphicon-sound-5-1:before{content:&quot;\e191&quot;;}
+.glyphicon-sound-6-1:before{content:&quot;\e192&quot;;}
+.glyphicon-sound-7-1:before{content:&quot;\e193&quot;;}
+.glyphicon-copyright-mark:before{content:&quot;\e194&quot;;}
+.glyphicon-registration-mark:before{content:&quot;\e195&quot;;}
+.glyphicon-cloud-download:before{content:&quot;\e197&quot;;}
+.glyphicon-cloud-upload:before{content:&quot;\e198&quot;;}
+.glyphicon-tree-conifer:before{content:&quot;\e199&quot;;}
+.glyphicon-tree-deciduous:before{content:&quot;\e200&quot;;}
+.glyphicon-briefcase:before{content:&quot;\1f4bc&quot;;}
+.glyphicon-calendar:before{content:&quot;\1f4c5&quot;;}
+.glyphicon-pushpin:before{content:&quot;\1f4cc&quot;;}
+.glyphicon-paperclip:before{content:&quot;\1f4ce&quot;;}
+.glyphicon-camera:before{content:&quot;\1f4f7&quot;;}
+.glyphicon-lock:before{content:&quot;\1f512&quot;;}
+.glyphicon-bell:before{content:&quot;\1f514&quot;;}
+.glyphicon-bookmark:before{content:&quot;\1f516&quot;;}
+.glyphicon-fire:before{content:&quot;\1f525&quot;;}
+.glyphicon-wrench:before{content:&quot;\1f527&quot;;}
+&lt;/style&gt;
+
             &lt;script&gt;
                 L_NO_TOUCH = false;
                 L_DISABLE_3D = false;
             &lt;/script&gt;
 
 
-    &lt;style&gt; #div_0ea68477a0b898894e2b28786fc3a0f4 {
+    &lt;style&gt; #div_48297a898f1ce2a49a4ebf75a9141222 {
         position : absolute;
         width : 45.0%;
         height: 90.0%;
@@ -549,7 +763,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_09151f7fe7b2f9c63492cb6827db4c28 {
+                #map_1fa19d36ad46764fb5c0c7465dc72204 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -568,13 +782,226 @@
             }
             &lt;/style&gt;
 
+            &lt;style&gt;/*
+ * Glyphicons Halflings -- the icon font used by folium&#x27;s default Awesome Markers
+ * (Icon(prefix=&quot;glyphicon&quot;)). Extracted from Bootstrap 3&#x27;s glyphicon rules only.
+ *
+ * folium previously loaded netdna&#x27;s bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:&#x27;Glyphicons Halflings&#x27;;src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot&#x27;);src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix&#x27;) format(&#x27;embedded-opentype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff&#x27;) format(&#x27;woff&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf&#x27;) format(&#x27;truetype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular&#x27;) format(&#x27;svg&#x27;);}.glyphicon{position:relative;top:1px;display:inline-block;font-family:&#x27;Glyphicons Halflings&#x27;;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:&quot;\2a&quot;;}
+.glyphicon-plus:before{content:&quot;\2b&quot;;}
+.glyphicon-euro:before{content:&quot;\20ac&quot;;}
+.glyphicon-minus:before{content:&quot;\2212&quot;;}
+.glyphicon-cloud:before{content:&quot;\2601&quot;;}
+.glyphicon-envelope:before{content:&quot;\2709&quot;;}
+.glyphicon-pencil:before{content:&quot;\270f&quot;;}
+.glyphicon-glass:before{content:&quot;\e001&quot;;}
+.glyphicon-music:before{content:&quot;\e002&quot;;}
+.glyphicon-search:before{content:&quot;\e003&quot;;}
+.glyphicon-heart:before{content:&quot;\e005&quot;;}
+.glyphicon-star:before{content:&quot;\e006&quot;;}
+.glyphicon-star-empty:before{content:&quot;\e007&quot;;}
+.glyphicon-user:before{content:&quot;\e008&quot;;}
+.glyphicon-film:before{content:&quot;\e009&quot;;}
+.glyphicon-th-large:before{content:&quot;\e010&quot;;}
+.glyphicon-th:before{content:&quot;\e011&quot;;}
+.glyphicon-th-list:before{content:&quot;\e012&quot;;}
+.glyphicon-ok:before{content:&quot;\e013&quot;;}
+.glyphicon-remove:before{content:&quot;\e014&quot;;}
+.glyphicon-zoom-in:before{content:&quot;\e015&quot;;}
+.glyphicon-zoom-out:before{content:&quot;\e016&quot;;}
+.glyphicon-off:before{content:&quot;\e017&quot;;}
+.glyphicon-signal:before{content:&quot;\e018&quot;;}
+.glyphicon-cog:before{content:&quot;\e019&quot;;}
+.glyphicon-trash:before{content:&quot;\e020&quot;;}
+.glyphicon-home:before{content:&quot;\e021&quot;;}
+.glyphicon-file:before{content:&quot;\e022&quot;;}
+.glyphicon-time:before{content:&quot;\e023&quot;;}
+.glyphicon-road:before{content:&quot;\e024&quot;;}
+.glyphicon-download-alt:before{content:&quot;\e025&quot;;}
+.glyphicon-download:before{content:&quot;\e026&quot;;}
+.glyphicon-upload:before{content:&quot;\e027&quot;;}
+.glyphicon-inbox:before{content:&quot;\e028&quot;;}
+.glyphicon-play-circle:before{content:&quot;\e029&quot;;}
+.glyphicon-repeat:before{content:&quot;\e030&quot;;}
+.glyphicon-refresh:before{content:&quot;\e031&quot;;}
+.glyphicon-list-alt:before{content:&quot;\e032&quot;;}
+.glyphicon-flag:before{content:&quot;\e034&quot;;}
+.glyphicon-headphones:before{content:&quot;\e035&quot;;}
+.glyphicon-volume-off:before{content:&quot;\e036&quot;;}
+.glyphicon-volume-down:before{content:&quot;\e037&quot;;}
+.glyphicon-volume-up:before{content:&quot;\e038&quot;;}
+.glyphicon-qrcode:before{content:&quot;\e039&quot;;}
+.glyphicon-barcode:before{content:&quot;\e040&quot;;}
+.glyphicon-tag:before{content:&quot;\e041&quot;;}
+.glyphicon-tags:before{content:&quot;\e042&quot;;}
+.glyphicon-book:before{content:&quot;\e043&quot;;}
+.glyphicon-print:before{content:&quot;\e045&quot;;}
+.glyphicon-font:before{content:&quot;\e047&quot;;}
+.glyphicon-bold:before{content:&quot;\e048&quot;;}
+.glyphicon-italic:before{content:&quot;\e049&quot;;}
+.glyphicon-text-height:before{content:&quot;\e050&quot;;}
+.glyphicon-text-width:before{content:&quot;\e051&quot;;}
+.glyphicon-align-left:before{content:&quot;\e052&quot;;}
+.glyphicon-align-center:before{content:&quot;\e053&quot;;}
+.glyphicon-align-right:before{content:&quot;\e054&quot;;}
+.glyphicon-align-justify:before{content:&quot;\e055&quot;;}
+.glyphicon-list:before{content:&quot;\e056&quot;;}
+.glyphicon-indent-left:before{content:&quot;\e057&quot;;}
+.glyphicon-indent-right:before{content:&quot;\e058&quot;;}
+.glyphicon-facetime-video:before{content:&quot;\e059&quot;;}
+.glyphicon-picture:before{content:&quot;\e060&quot;;}
+.glyphicon-map-marker:before{content:&quot;\e062&quot;;}
+.glyphicon-adjust:before{content:&quot;\e063&quot;;}
+.glyphicon-tint:before{content:&quot;\e064&quot;;}
+.glyphicon-edit:before{content:&quot;\e065&quot;;}
+.glyphicon-share:before{content:&quot;\e066&quot;;}
+.glyphicon-check:before{content:&quot;\e067&quot;;}
+.glyphicon-move:before{content:&quot;\e068&quot;;}
+.glyphicon-step-backward:before{content:&quot;\e069&quot;;}
+.glyphicon-fast-backward:before{content:&quot;\e070&quot;;}
+.glyphicon-backward:before{content:&quot;\e071&quot;;}
+.glyphicon-play:before{content:&quot;\e072&quot;;}
+.glyphicon-pause:before{content:&quot;\e073&quot;;}
+.glyphicon-stop:before{content:&quot;\e074&quot;;}
+.glyphicon-forward:before{content:&quot;\e075&quot;;}
+.glyphicon-fast-forward:before{content:&quot;\e076&quot;;}
+.glyphicon-step-forward:before{content:&quot;\e077&quot;;}
+.glyphicon-eject:before{content:&quot;\e078&quot;;}
+.glyphicon-chevron-left:before{content:&quot;\e079&quot;;}
+.glyphicon-chevron-right:before{content:&quot;\e080&quot;;}
+.glyphicon-plus-sign:before{content:&quot;\e081&quot;;}
+.glyphicon-minus-sign:before{content:&quot;\e082&quot;;}
+.glyphicon-remove-sign:before{content:&quot;\e083&quot;;}
+.glyphicon-ok-sign:before{content:&quot;\e084&quot;;}
+.glyphicon-question-sign:before{content:&quot;\e085&quot;;}
+.glyphicon-info-sign:before{content:&quot;\e086&quot;;}
+.glyphicon-screenshot:before{content:&quot;\e087&quot;;}
+.glyphicon-remove-circle:before{content:&quot;\e088&quot;;}
+.glyphicon-ok-circle:before{content:&quot;\e089&quot;;}
+.glyphicon-ban-circle:before{content:&quot;\e090&quot;;}
+.glyphicon-arrow-left:before{content:&quot;\e091&quot;;}
+.glyphicon-arrow-right:before{content:&quot;\e092&quot;;}
+.glyphicon-arrow-up:before{content:&quot;\e093&quot;;}
+.glyphicon-arrow-down:before{content:&quot;\e094&quot;;}
+.glyphicon-share-alt:before{content:&quot;\e095&quot;;}
+.glyphicon-resize-full:before{content:&quot;\e096&quot;;}
+.glyphicon-resize-small:before{content:&quot;\e097&quot;;}
+.glyphicon-exclamation-sign:before{content:&quot;\e101&quot;;}
+.glyphicon-gift:before{content:&quot;\e102&quot;;}
+.glyphicon-leaf:before{content:&quot;\e103&quot;;}
+.glyphicon-eye-open:before{content:&quot;\e105&quot;;}
+.glyphicon-eye-close:before{content:&quot;\e106&quot;;}
+.glyphicon-warning-sign:before{content:&quot;\e107&quot;;}
+.glyphicon-plane:before{content:&quot;\e108&quot;;}
+.glyphicon-random:before{content:&quot;\e110&quot;;}
+.glyphicon-comment:before{content:&quot;\e111&quot;;}
+.glyphicon-magnet:before{content:&quot;\e112&quot;;}
+.glyphicon-chevron-up:before{content:&quot;\e113&quot;;}
+.glyphicon-chevron-down:before{content:&quot;\e114&quot;;}
+.glyphicon-retweet:before{content:&quot;\e115&quot;;}
+.glyphicon-shopping-cart:before{content:&quot;\e116&quot;;}
+.glyphicon-folder-close:before{content:&quot;\e117&quot;;}
+.glyphicon-folder-open:before{content:&quot;\e118&quot;;}
+.glyphicon-resize-vertical:before{content:&quot;\e119&quot;;}
+.glyphicon-resize-horizontal:before{content:&quot;\e120&quot;;}
+.glyphicon-hdd:before{content:&quot;\e121&quot;;}
+.glyphicon-bullhorn:before{content:&quot;\e122&quot;;}
+.glyphicon-certificate:before{content:&quot;\e124&quot;;}
+.glyphicon-thumbs-up:before{content:&quot;\e125&quot;;}
+.glyphicon-thumbs-down:before{content:&quot;\e126&quot;;}
+.glyphicon-hand-right:before{content:&quot;\e127&quot;;}
+.glyphicon-hand-left:before{content:&quot;\e128&quot;;}
+.glyphicon-hand-up:before{content:&quot;\e129&quot;;}
+.glyphicon-hand-down:before{content:&quot;\e130&quot;;}
+.glyphicon-circle-arrow-right:before{content:&quot;\e131&quot;;}
+.glyphicon-circle-arrow-left:before{content:&quot;\e132&quot;;}
+.glyphicon-circle-arrow-up:before{content:&quot;\e133&quot;;}
+.glyphicon-circle-arrow-down:before{content:&quot;\e134&quot;;}
+.glyphicon-globe:before{content:&quot;\e135&quot;;}
+.glyphicon-tasks:before{content:&quot;\e137&quot;;}
+.glyphicon-filter:before{content:&quot;\e138&quot;;}
+.glyphicon-fullscreen:before{content:&quot;\e140&quot;;}
+.glyphicon-dashboard:before{content:&quot;\e141&quot;;}
+.glyphicon-heart-empty:before{content:&quot;\e143&quot;;}
+.glyphicon-link:before{content:&quot;\e144&quot;;}
+.glyphicon-phone:before{content:&quot;\e145&quot;;}
+.glyphicon-usd:before{content:&quot;\e148&quot;;}
+.glyphicon-gbp:before{content:&quot;\e149&quot;;}
+.glyphicon-sort:before{content:&quot;\e150&quot;;}
+.glyphicon-sort-by-alphabet:before{content:&quot;\e151&quot;;}
+.glyphicon-sort-by-alphabet-alt:before{content:&quot;\e152&quot;;}
+.glyphicon-sort-by-order:before{content:&quot;\e153&quot;;}
+.glyphicon-sort-by-order-alt:before{content:&quot;\e154&quot;;}
+.glyphicon-sort-by-attributes:before{content:&quot;\e155&quot;;}
+.glyphicon-sort-by-attributes-alt:before{content:&quot;\e156&quot;;}
+.glyphicon-unchecked:before{content:&quot;\e157&quot;;}
+.glyphicon-expand:before{content:&quot;\e158&quot;;}
+.glyphicon-collapse-down:before{content:&quot;\e159&quot;;}
+.glyphicon-collapse-up:before{content:&quot;\e160&quot;;}
+.glyphicon-log-in:before{content:&quot;\e161&quot;;}
+.glyphicon-flash:before{content:&quot;\e162&quot;;}
+.glyphicon-log-out:before{content:&quot;\e163&quot;;}
+.glyphicon-new-window:before{content:&quot;\e164&quot;;}
+.glyphicon-record:before{content:&quot;\e165&quot;;}
+.glyphicon-save:before{content:&quot;\e166&quot;;}
+.glyphicon-open:before{content:&quot;\e167&quot;;}
+.glyphicon-saved:before{content:&quot;\e168&quot;;}
+.glyphicon-import:before{content:&quot;\e169&quot;;}
+.glyphicon-export:before{content:&quot;\e170&quot;;}
+.glyphicon-send:before{content:&quot;\e171&quot;;}
+.glyphicon-floppy-disk:before{content:&quot;\e172&quot;;}
+.glyphicon-floppy-saved:before{content:&quot;\e173&quot;;}
+.glyphicon-floppy-remove:before{content:&quot;\e174&quot;;}
+.glyphicon-floppy-save:before{content:&quot;\e175&quot;;}
+.glyphicon-floppy-open:before{content:&quot;\e176&quot;;}
+.glyphicon-credit-card:before{content:&quot;\e177&quot;;}
+.glyphicon-transfer:before{content:&quot;\e178&quot;;}
+.glyphicon-cutlery:before{content:&quot;\e179&quot;;}
+.glyphicon-header:before{content:&quot;\e180&quot;;}
+.glyphicon-compressed:before{content:&quot;\e181&quot;;}
+.glyphicon-earphone:before{content:&quot;\e182&quot;;}
+.glyphicon-phone-alt:before{content:&quot;\e183&quot;;}
+.glyphicon-tower:before{content:&quot;\e184&quot;;}
+.glyphicon-stats:before{content:&quot;\e185&quot;;}
+.glyphicon-sd-video:before{content:&quot;\e186&quot;;}
+.glyphicon-hd-video:before{content:&quot;\e187&quot;;}
+.glyphicon-subtitles:before{content:&quot;\e188&quot;;}
+.glyphicon-sound-stereo:before{content:&quot;\e189&quot;;}
+.glyphicon-sound-dolby:before{content:&quot;\e190&quot;;}
+.glyphicon-sound-5-1:before{content:&quot;\e191&quot;;}
+.glyphicon-sound-6-1:before{content:&quot;\e192&quot;;}
+.glyphicon-sound-7-1:before{content:&quot;\e193&quot;;}
+.glyphicon-copyright-mark:before{content:&quot;\e194&quot;;}
+.glyphicon-registration-mark:before{content:&quot;\e195&quot;;}
+.glyphicon-cloud-download:before{content:&quot;\e197&quot;;}
+.glyphicon-cloud-upload:before{content:&quot;\e198&quot;;}
+.glyphicon-tree-conifer:before{content:&quot;\e199&quot;;}
+.glyphicon-tree-deciduous:before{content:&quot;\e200&quot;;}
+.glyphicon-briefcase:before{content:&quot;\1f4bc&quot;;}
+.glyphicon-calendar:before{content:&quot;\1f4c5&quot;;}
+.glyphicon-pushpin:before{content:&quot;\1f4cc&quot;;}
+.glyphicon-paperclip:before{content:&quot;\1f4ce&quot;;}
+.glyphicon-camera:before{content:&quot;\1f4f7&quot;;}
+.glyphicon-lock:before{content:&quot;\1f512&quot;;}
+.glyphicon-bell:before{content:&quot;\1f514&quot;;}
+.glyphicon-bookmark:before{content:&quot;\1f516&quot;;}
+.glyphicon-fire:before{content:&quot;\1f525&quot;;}
+.glyphicon-wrench:before{content:&quot;\1f527&quot;;}
+&lt;/style&gt;
+
             &lt;script&gt;
                 L_NO_TOUCH = false;
                 L_DISABLE_3D = false;
             &lt;/script&gt;
 
 
-    &lt;style&gt; #div_eb08a3b9350a3019c2f1a5f5ff6c3192 {
+    &lt;style&gt; #div_799aab8bb48e9000cf2286933e175a06 {
         position : absolute;
         width : 45.0%;
         height: 90.0%;
@@ -584,18 +1011,18 @@
 &lt;/head&gt;
 &lt;body&gt;
 
-    &lt;div id=&quot;div_0ea68477a0b898894e2b28786fc3a0f4&quot;&gt;
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_33fdb8a0588c077a6a354eddaa120f07&quot; &gt;&lt;/div&gt;
+    &lt;div id=&quot;div_48297a898f1ce2a49a4ebf75a9141222&quot;&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_010b5ee71d41b69ba6509f5151cb365e&quot; &gt;&lt;/div&gt;
         &lt;/div&gt;
-    &lt;div id=&quot;div_eb08a3b9350a3019c2f1a5f5ff6c3192&quot;&gt;
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_09151f7fe7b2f9c63492cb6827db4c28&quot; &gt;&lt;/div&gt;
+    &lt;div id=&quot;div_799aab8bb48e9000cf2286933e175a06&quot;&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_1fa19d36ad46764fb5c0c7465dc72204&quot; &gt;&lt;/div&gt;
         &lt;/div&gt;
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_33fdb8a0588c077a6a354eddaa120f07 = L.map(
-                &quot;map_33fdb8a0588c077a6a354eddaa120f07&quot;,
+            var map_010b5ee71d41b69ba6509f5151cb365e = L.map(
+                &quot;map_010b5ee71d41b69ba6509f5151cb365e&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -612,7 +1039,7 @@
 
 
 
-            var tile_layer_daa3d7ecabe57bf2746782071742951e = L.tileLayer(
+            var tile_layer_cf9ffa799396aca5540475ee7690ffd4 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -629,11 +1056,11 @@
             );
 
 
-            tile_layer_daa3d7ecabe57bf2746782071742951e.addTo(map_33fdb8a0588c077a6a354eddaa120f07);
+            tile_layer_cf9ffa799396aca5540475ee7690ffd4.addTo(map_010b5ee71d41b69ba6509f5151cb365e);
 
 
-            var map_09151f7fe7b2f9c63492cb6827db4c28 = L.map(
-                &quot;map_09151f7fe7b2f9c63492cb6827db4c28&quot;,
+            var map_1fa19d36ad46764fb5c0c7465dc72204 = L.map(
+                &quot;map_1fa19d36ad46764fb5c0c7465dc72204&quot;,
                 {
                     center: [46.0, 3.0],
                     crs: L.CRS.EPSG3857,
@@ -650,7 +1077,7 @@
 
 
 
-            var tile_layer_351a8143dce81c2ea90ccaf7da44bb37 = L.tileLayer(
+            var tile_layer_0f8051a9a1a4fee7cc91dab2eb898052 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -667,7 +1094,7 @@
             );
 
 
-            tile_layer_351a8143dce81c2ea90ccaf7da44bb37.addTo(map_09151f7fe7b2f9c63492cb6827db4c28);
+            tile_layer_0f8051a9a1a4fee7cc91dab2eb898052.addTo(map_1fa19d36ad46764fb5c0c7465dc72204);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -757,7 +1184,6 @@
     &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js&quot;&gt;&lt;/script&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css&quot;/&gt;
-    &lt;link rel=&quot;stylesheet&quot; href=&quot;https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css&quot;/&gt;
@@ -765,7 +1191,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_e28770cc127aba9ea0b567d68ad0ecb8 {
+                #map_6fb4ce1195c4add2e1175fd2bf34a850 {
                     position: absolute;
                     width: 50.0vw;
                     height: 50.0vh;
@@ -784,6 +1210,219 @@
             }
             &lt;/style&gt;
 
+            &lt;style&gt;/*
+ * Glyphicons Halflings -- the icon font used by folium&#x27;s default Awesome Markers
+ * (Icon(prefix=&quot;glyphicon&quot;)). Extracted from Bootstrap 3&#x27;s glyphicon rules only.
+ *
+ * folium previously loaded netdna&#x27;s bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:&#x27;Glyphicons Halflings&#x27;;src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot&#x27;);src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix&#x27;) format(&#x27;embedded-opentype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff&#x27;) format(&#x27;woff&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf&#x27;) format(&#x27;truetype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular&#x27;) format(&#x27;svg&#x27;);}.glyphicon{position:relative;top:1px;display:inline-block;font-family:&#x27;Glyphicons Halflings&#x27;;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:&quot;\2a&quot;;}
+.glyphicon-plus:before{content:&quot;\2b&quot;;}
+.glyphicon-euro:before{content:&quot;\20ac&quot;;}
+.glyphicon-minus:before{content:&quot;\2212&quot;;}
+.glyphicon-cloud:before{content:&quot;\2601&quot;;}
+.glyphicon-envelope:before{content:&quot;\2709&quot;;}
+.glyphicon-pencil:before{content:&quot;\270f&quot;;}
+.glyphicon-glass:before{content:&quot;\e001&quot;;}
+.glyphicon-music:before{content:&quot;\e002&quot;;}
+.glyphicon-search:before{content:&quot;\e003&quot;;}
+.glyphicon-heart:before{content:&quot;\e005&quot;;}
+.glyphicon-star:before{content:&quot;\e006&quot;;}
+.glyphicon-star-empty:before{content:&quot;\e007&quot;;}
+.glyphicon-user:before{content:&quot;\e008&quot;;}
+.glyphicon-film:before{content:&quot;\e009&quot;;}
+.glyphicon-th-large:before{content:&quot;\e010&quot;;}
+.glyphicon-th:before{content:&quot;\e011&quot;;}
+.glyphicon-th-list:before{content:&quot;\e012&quot;;}
+.glyphicon-ok:before{content:&quot;\e013&quot;;}
+.glyphicon-remove:before{content:&quot;\e014&quot;;}
+.glyphicon-zoom-in:before{content:&quot;\e015&quot;;}
+.glyphicon-zoom-out:before{content:&quot;\e016&quot;;}
+.glyphicon-off:before{content:&quot;\e017&quot;;}
+.glyphicon-signal:before{content:&quot;\e018&quot;;}
+.glyphicon-cog:before{content:&quot;\e019&quot;;}
+.glyphicon-trash:before{content:&quot;\e020&quot;;}
+.glyphicon-home:before{content:&quot;\e021&quot;;}
+.glyphicon-file:before{content:&quot;\e022&quot;;}
+.glyphicon-time:before{content:&quot;\e023&quot;;}
+.glyphicon-road:before{content:&quot;\e024&quot;;}
+.glyphicon-download-alt:before{content:&quot;\e025&quot;;}
+.glyphicon-download:before{content:&quot;\e026&quot;;}
+.glyphicon-upload:before{content:&quot;\e027&quot;;}
+.glyphicon-inbox:before{content:&quot;\e028&quot;;}
+.glyphicon-play-circle:before{content:&quot;\e029&quot;;}
+.glyphicon-repeat:before{content:&quot;\e030&quot;;}
+.glyphicon-refresh:before{content:&quot;\e031&quot;;}
+.glyphicon-list-alt:before{content:&quot;\e032&quot;;}
+.glyphicon-flag:before{content:&quot;\e034&quot;;}
+.glyphicon-headphones:before{content:&quot;\e035&quot;;}
+.glyphicon-volume-off:before{content:&quot;\e036&quot;;}
+.glyphicon-volume-down:before{content:&quot;\e037&quot;;}
+.glyphicon-volume-up:before{content:&quot;\e038&quot;;}
+.glyphicon-qrcode:before{content:&quot;\e039&quot;;}
+.glyphicon-barcode:before{content:&quot;\e040&quot;;}
+.glyphicon-tag:before{content:&quot;\e041&quot;;}
+.glyphicon-tags:before{content:&quot;\e042&quot;;}
+.glyphicon-book:before{content:&quot;\e043&quot;;}
+.glyphicon-print:before{content:&quot;\e045&quot;;}
+.glyphicon-font:before{content:&quot;\e047&quot;;}
+.glyphicon-bold:before{content:&quot;\e048&quot;;}
+.glyphicon-italic:before{content:&quot;\e049&quot;;}
+.glyphicon-text-height:before{content:&quot;\e050&quot;;}
+.glyphicon-text-width:before{content:&quot;\e051&quot;;}
+.glyphicon-align-left:before{content:&quot;\e052&quot;;}
+.glyphicon-align-center:before{content:&quot;\e053&quot;;}
+.glyphicon-align-right:before{content:&quot;\e054&quot;;}
+.glyphicon-align-justify:before{content:&quot;\e055&quot;;}
+.glyphicon-list:before{content:&quot;\e056&quot;;}
+.glyphicon-indent-left:before{content:&quot;\e057&quot;;}
+.glyphicon-indent-right:before{content:&quot;\e058&quot;;}
+.glyphicon-facetime-video:before{content:&quot;\e059&quot;;}
+.glyphicon-picture:before{content:&quot;\e060&quot;;}
+.glyphicon-map-marker:before{content:&quot;\e062&quot;;}
+.glyphicon-adjust:before{content:&quot;\e063&quot;;}
+.glyphicon-tint:before{content:&quot;\e064&quot;;}
+.glyphicon-edit:before{content:&quot;\e065&quot;;}
+.glyphicon-share:before{content:&quot;\e066&quot;;}
+.glyphicon-check:before{content:&quot;\e067&quot;;}
+.glyphicon-move:before{content:&quot;\e068&quot;;}
+.glyphicon-step-backward:before{content:&quot;\e069&quot;;}
+.glyphicon-fast-backward:before{content:&quot;\e070&quot;;}
+.glyphicon-backward:before{content:&quot;\e071&quot;;}
+.glyphicon-play:before{content:&quot;\e072&quot;;}
+.glyphicon-pause:before{content:&quot;\e073&quot;;}
+.glyphicon-stop:before{content:&quot;\e074&quot;;}
+.glyphicon-forward:before{content:&quot;\e075&quot;;}
+.glyphicon-fast-forward:before{content:&quot;\e076&quot;;}
+.glyphicon-step-forward:before{content:&quot;\e077&quot;;}
+.glyphicon-eject:before{content:&quot;\e078&quot;;}
+.glyphicon-chevron-left:before{content:&quot;\e079&quot;;}
+.glyphicon-chevron-right:before{content:&quot;\e080&quot;;}
+.glyphicon-plus-sign:before{content:&quot;\e081&quot;;}
+.glyphicon-minus-sign:before{content:&quot;\e082&quot;;}
+.glyphicon-remove-sign:before{content:&quot;\e083&quot;;}
+.glyphicon-ok-sign:before{content:&quot;\e084&quot;;}
+.glyphicon-question-sign:before{content:&quot;\e085&quot;;}
+.glyphicon-info-sign:before{content:&quot;\e086&quot;;}
+.glyphicon-screenshot:before{content:&quot;\e087&quot;;}
+.glyphicon-remove-circle:before{content:&quot;\e088&quot;;}
+.glyphicon-ok-circle:before{content:&quot;\e089&quot;;}
+.glyphicon-ban-circle:before{content:&quot;\e090&quot;;}
+.glyphicon-arrow-left:before{content:&quot;\e091&quot;;}
+.glyphicon-arrow-right:before{content:&quot;\e092&quot;;}
+.glyphicon-arrow-up:before{content:&quot;\e093&quot;;}
+.glyphicon-arrow-down:before{content:&quot;\e094&quot;;}
+.glyphicon-share-alt:before{content:&quot;\e095&quot;;}
+.glyphicon-resize-full:before{content:&quot;\e096&quot;;}
+.glyphicon-resize-small:before{content:&quot;\e097&quot;;}
+.glyphicon-exclamation-sign:before{content:&quot;\e101&quot;;}
+.glyphicon-gift:before{content:&quot;\e102&quot;;}
+.glyphicon-leaf:before{content:&quot;\e103&quot;;}
+.glyphicon-eye-open:before{content:&quot;\e105&quot;;}
+.glyphicon-eye-close:before{content:&quot;\e106&quot;;}
+.glyphicon-warning-sign:before{content:&quot;\e107&quot;;}
+.glyphicon-plane:before{content:&quot;\e108&quot;;}
+.glyphicon-random:before{content:&quot;\e110&quot;;}
+.glyphicon-comment:before{content:&quot;\e111&quot;;}
+.glyphicon-magnet:before{content:&quot;\e112&quot;;}
+.glyphicon-chevron-up:before{content:&quot;\e113&quot;;}
+.glyphicon-chevron-down:before{content:&quot;\e114&quot;;}
+.glyphicon-retweet:before{content:&quot;\e115&quot;;}
+.glyphicon-shopping-cart:before{content:&quot;\e116&quot;;}
+.glyphicon-folder-close:before{content:&quot;\e117&quot;;}
+.glyphicon-folder-open:before{content:&quot;\e118&quot;;}
+.glyphicon-resize-vertical:before{content:&quot;\e119&quot;;}
+.glyphicon-resize-horizontal:before{content:&quot;\e120&quot;;}
+.glyphicon-hdd:before{content:&quot;\e121&quot;;}
+.glyphicon-bullhorn:before{content:&quot;\e122&quot;;}
+.glyphicon-certificate:before{content:&quot;\e124&quot;;}
+.glyphicon-thumbs-up:before{content:&quot;\e125&quot;;}
+.glyphicon-thumbs-down:before{content:&quot;\e126&quot;;}
+.glyphicon-hand-right:before{content:&quot;\e127&quot;;}
+.glyphicon-hand-left:before{content:&quot;\e128&quot;;}
+.glyphicon-hand-up:before{content:&quot;\e129&quot;;}
+.glyphicon-hand-down:before{content:&quot;\e130&quot;;}
+.glyphicon-circle-arrow-right:before{content:&quot;\e131&quot;;}
+.glyphicon-circle-arrow-left:before{content:&quot;\e132&quot;;}
+.glyphicon-circle-arrow-up:before{content:&quot;\e133&quot;;}
+.glyphicon-circle-arrow-down:before{content:&quot;\e134&quot;;}
+.glyphicon-globe:before{content:&quot;\e135&quot;;}
+.glyphicon-tasks:before{content:&quot;\e137&quot;;}
+.glyphicon-filter:before{content:&quot;\e138&quot;;}
+.glyphicon-fullscreen:before{content:&quot;\e140&quot;;}
+.glyphicon-dashboard:before{content:&quot;\e141&quot;;}
+.glyphicon-heart-empty:before{content:&quot;\e143&quot;;}
+.glyphicon-link:before{content:&quot;\e144&quot;;}
+.glyphicon-phone:before{content:&quot;\e145&quot;;}
+.glyphicon-usd:before{content:&quot;\e148&quot;;}
+.glyphicon-gbp:before{content:&quot;\e149&quot;;}
+.glyphicon-sort:before{content:&quot;\e150&quot;;}
+.glyphicon-sort-by-alphabet:before{content:&quot;\e151&quot;;}
+.glyphicon-sort-by-alphabet-alt:before{content:&quot;\e152&quot;;}
+.glyphicon-sort-by-order:before{content:&quot;\e153&quot;;}
+.glyphicon-sort-by-order-alt:before{content:&quot;\e154&quot;;}
+.glyphicon-sort-by-attributes:before{content:&quot;\e155&quot;;}
+.glyphicon-sort-by-attributes-alt:before{content:&quot;\e156&quot;;}
+.glyphicon-unchecked:before{content:&quot;\e157&quot;;}
+.glyphicon-expand:before{content:&quot;\e158&quot;;}
+.glyphicon-collapse-down:before{content:&quot;\e159&quot;;}
+.glyphicon-collapse-up:before{content:&quot;\e160&quot;;}
+.glyphicon-log-in:before{content:&quot;\e161&quot;;}
+.glyphicon-flash:before{content:&quot;\e162&quot;;}
+.glyphicon-log-out:before{content:&quot;\e163&quot;;}
+.glyphicon-new-window:before{content:&quot;\e164&quot;;}
+.glyphicon-record:before{content:&quot;\e165&quot;;}
+.glyphicon-save:before{content:&quot;\e166&quot;;}
+.glyphicon-open:before{content:&quot;\e167&quot;;}
+.glyphicon-saved:before{content:&quot;\e168&quot;;}
+.glyphicon-import:before{content:&quot;\e169&quot;;}
+.glyphicon-export:before{content:&quot;\e170&quot;;}
+.glyphicon-send:before{content:&quot;\e171&quot;;}
+.glyphicon-floppy-disk:before{content:&quot;\e172&quot;;}
+.glyphicon-floppy-saved:before{content:&quot;\e173&quot;;}
+.glyphicon-floppy-remove:before{content:&quot;\e174&quot;;}
+.glyphicon-floppy-save:before{content:&quot;\e175&quot;;}
+.glyphicon-floppy-open:before{content:&quot;\e176&quot;;}
+.glyphicon-credit-card:before{content:&quot;\e177&quot;;}
+.glyphicon-transfer:before{content:&quot;\e178&quot;;}
+.glyphicon-cutlery:before{content:&quot;\e179&quot;;}
+.glyphicon-header:before{content:&quot;\e180&quot;;}
+.glyphicon-compressed:before{content:&quot;\e181&quot;;}
+.glyphicon-earphone:before{content:&quot;\e182&quot;;}
+.glyphicon-phone-alt:before{content:&quot;\e183&quot;;}
+.glyphicon-tower:before{content:&quot;\e184&quot;;}
+.glyphicon-stats:before{content:&quot;\e185&quot;;}
+.glyphicon-sd-video:before{content:&quot;\e186&quot;;}
+.glyphicon-hd-video:before{content:&quot;\e187&quot;;}
+.glyphicon-subtitles:before{content:&quot;\e188&quot;;}
+.glyphicon-sound-stereo:before{content:&quot;\e189&quot;;}
+.glyphicon-sound-dolby:before{content:&quot;\e190&quot;;}
+.glyphicon-sound-5-1:before{content:&quot;\e191&quot;;}
+.glyphicon-sound-6-1:before{content:&quot;\e192&quot;;}
+.glyphicon-sound-7-1:before{content:&quot;\e193&quot;;}
+.glyphicon-copyright-mark:before{content:&quot;\e194&quot;;}
+.glyphicon-registration-mark:before{content:&quot;\e195&quot;;}
+.glyphicon-cloud-download:before{content:&quot;\e197&quot;;}
+.glyphicon-cloud-upload:before{content:&quot;\e198&quot;;}
+.glyphicon-tree-conifer:before{content:&quot;\e199&quot;;}
+.glyphicon-tree-deciduous:before{content:&quot;\e200&quot;;}
+.glyphicon-briefcase:before{content:&quot;\1f4bc&quot;;}
+.glyphicon-calendar:before{content:&quot;\1f4c5&quot;;}
+.glyphicon-pushpin:before{content:&quot;\1f4cc&quot;;}
+.glyphicon-paperclip:before{content:&quot;\1f4ce&quot;;}
+.glyphicon-camera:before{content:&quot;\1f4f7&quot;;}
+.glyphicon-lock:before{content:&quot;\1f512&quot;;}
+.glyphicon-bell:before{content:&quot;\1f514&quot;;}
+.glyphicon-bookmark:before{content:&quot;\1f516&quot;;}
+.glyphicon-fire:before{content:&quot;\1f525&quot;;}
+.glyphicon-wrench:before{content:&quot;\1f527&quot;;}
+&lt;/style&gt;
+
             &lt;script&gt;
                 L_NO_TOUCH = false;
                 L_DISABLE_3D = false;
@@ -794,7 +1433,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_e6f0ef576221503be33ce6d2203f4844 {
+                #map_db4720fddbed63380f786a5faa8a50dc {
                     position: absolute;
                     width: 50.0vw;
                     height: 50.0vh;
@@ -813,6 +1452,219 @@
             }
             &lt;/style&gt;
 
+            &lt;style&gt;/*
+ * Glyphicons Halflings -- the icon font used by folium&#x27;s default Awesome Markers
+ * (Icon(prefix=&quot;glyphicon&quot;)). Extracted from Bootstrap 3&#x27;s glyphicon rules only.
+ *
+ * folium previously loaded netdna&#x27;s bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:&#x27;Glyphicons Halflings&#x27;;src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot&#x27;);src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix&#x27;) format(&#x27;embedded-opentype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff&#x27;) format(&#x27;woff&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf&#x27;) format(&#x27;truetype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular&#x27;) format(&#x27;svg&#x27;);}.glyphicon{position:relative;top:1px;display:inline-block;font-family:&#x27;Glyphicons Halflings&#x27;;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:&quot;\2a&quot;;}
+.glyphicon-plus:before{content:&quot;\2b&quot;;}
+.glyphicon-euro:before{content:&quot;\20ac&quot;;}
+.glyphicon-minus:before{content:&quot;\2212&quot;;}
+.glyphicon-cloud:before{content:&quot;\2601&quot;;}
+.glyphicon-envelope:before{content:&quot;\2709&quot;;}
+.glyphicon-pencil:before{content:&quot;\270f&quot;;}
+.glyphicon-glass:before{content:&quot;\e001&quot;;}
+.glyphicon-music:before{content:&quot;\e002&quot;;}
+.glyphicon-search:before{content:&quot;\e003&quot;;}
+.glyphicon-heart:before{content:&quot;\e005&quot;;}
+.glyphicon-star:before{content:&quot;\e006&quot;;}
+.glyphicon-star-empty:before{content:&quot;\e007&quot;;}
+.glyphicon-user:before{content:&quot;\e008&quot;;}
+.glyphicon-film:before{content:&quot;\e009&quot;;}
+.glyphicon-th-large:before{content:&quot;\e010&quot;;}
+.glyphicon-th:before{content:&quot;\e011&quot;;}
+.glyphicon-th-list:before{content:&quot;\e012&quot;;}
+.glyphicon-ok:before{content:&quot;\e013&quot;;}
+.glyphicon-remove:before{content:&quot;\e014&quot;;}
+.glyphicon-zoom-in:before{content:&quot;\e015&quot;;}
+.glyphicon-zoom-out:before{content:&quot;\e016&quot;;}
+.glyphicon-off:before{content:&quot;\e017&quot;;}
+.glyphicon-signal:before{content:&quot;\e018&quot;;}
+.glyphicon-cog:before{content:&quot;\e019&quot;;}
+.glyphicon-trash:before{content:&quot;\e020&quot;;}
+.glyphicon-home:before{content:&quot;\e021&quot;;}
+.glyphicon-file:before{content:&quot;\e022&quot;;}
+.glyphicon-time:before{content:&quot;\e023&quot;;}
+.glyphicon-road:before{content:&quot;\e024&quot;;}
+.glyphicon-download-alt:before{content:&quot;\e025&quot;;}
+.glyphicon-download:before{content:&quot;\e026&quot;;}
+.glyphicon-upload:before{content:&quot;\e027&quot;;}
+.glyphicon-inbox:before{content:&quot;\e028&quot;;}
+.glyphicon-play-circle:before{content:&quot;\e029&quot;;}
+.glyphicon-repeat:before{content:&quot;\e030&quot;;}
+.glyphicon-refresh:before{content:&quot;\e031&quot;;}
+.glyphicon-list-alt:before{content:&quot;\e032&quot;;}
+.glyphicon-flag:before{content:&quot;\e034&quot;;}
+.glyphicon-headphones:before{content:&quot;\e035&quot;;}
+.glyphicon-volume-off:before{content:&quot;\e036&quot;;}
+.glyphicon-volume-down:before{content:&quot;\e037&quot;;}
+.glyphicon-volume-up:before{content:&quot;\e038&quot;;}
+.glyphicon-qrcode:before{content:&quot;\e039&quot;;}
+.glyphicon-barcode:before{content:&quot;\e040&quot;;}
+.glyphicon-tag:before{content:&quot;\e041&quot;;}
+.glyphicon-tags:before{content:&quot;\e042&quot;;}
+.glyphicon-book:before{content:&quot;\e043&quot;;}
+.glyphicon-print:before{content:&quot;\e045&quot;;}
+.glyphicon-font:before{content:&quot;\e047&quot;;}
+.glyphicon-bold:before{content:&quot;\e048&quot;;}
+.glyphicon-italic:before{content:&quot;\e049&quot;;}
+.glyphicon-text-height:before{content:&quot;\e050&quot;;}
+.glyphicon-text-width:before{content:&quot;\e051&quot;;}
+.glyphicon-align-left:before{content:&quot;\e052&quot;;}
+.glyphicon-align-center:before{content:&quot;\e053&quot;;}
+.glyphicon-align-right:before{content:&quot;\e054&quot;;}
+.glyphicon-align-justify:before{content:&quot;\e055&quot;;}
+.glyphicon-list:before{content:&quot;\e056&quot;;}
+.glyphicon-indent-left:before{content:&quot;\e057&quot;;}
+.glyphicon-indent-right:before{content:&quot;\e058&quot;;}
+.glyphicon-facetime-video:before{content:&quot;\e059&quot;;}
+.glyphicon-picture:before{content:&quot;\e060&quot;;}
+.glyphicon-map-marker:before{content:&quot;\e062&quot;;}
+.glyphicon-adjust:before{content:&quot;\e063&quot;;}
+.glyphicon-tint:before{content:&quot;\e064&quot;;}
+.glyphicon-edit:before{content:&quot;\e065&quot;;}
+.glyphicon-share:before{content:&quot;\e066&quot;;}
+.glyphicon-check:before{content:&quot;\e067&quot;;}
+.glyphicon-move:before{content:&quot;\e068&quot;;}
+.glyphicon-step-backward:before{content:&quot;\e069&quot;;}
+.glyphicon-fast-backward:before{content:&quot;\e070&quot;;}
+.glyphicon-backward:before{content:&quot;\e071&quot;;}
+.glyphicon-play:before{content:&quot;\e072&quot;;}
+.glyphicon-pause:before{content:&quot;\e073&quot;;}
+.glyphicon-stop:before{content:&quot;\e074&quot;;}
+.glyphicon-forward:before{content:&quot;\e075&quot;;}
+.glyphicon-fast-forward:before{content:&quot;\e076&quot;;}
+.glyphicon-step-forward:before{content:&quot;\e077&quot;;}
+.glyphicon-eject:before{content:&quot;\e078&quot;;}
+.glyphicon-chevron-left:before{content:&quot;\e079&quot;;}
+.glyphicon-chevron-right:before{content:&quot;\e080&quot;;}
+.glyphicon-plus-sign:before{content:&quot;\e081&quot;;}
+.glyphicon-minus-sign:before{content:&quot;\e082&quot;;}
+.glyphicon-remove-sign:before{content:&quot;\e083&quot;;}
+.glyphicon-ok-sign:before{content:&quot;\e084&quot;;}
+.glyphicon-question-sign:before{content:&quot;\e085&quot;;}
+.glyphicon-info-sign:before{content:&quot;\e086&quot;;}
+.glyphicon-screenshot:before{content:&quot;\e087&quot;;}
+.glyphicon-remove-circle:before{content:&quot;\e088&quot;;}
+.glyphicon-ok-circle:before{content:&quot;\e089&quot;;}
+.glyphicon-ban-circle:before{content:&quot;\e090&quot;;}
+.glyphicon-arrow-left:before{content:&quot;\e091&quot;;}
+.glyphicon-arrow-right:before{content:&quot;\e092&quot;;}
+.glyphicon-arrow-up:before{content:&quot;\e093&quot;;}
+.glyphicon-arrow-down:before{content:&quot;\e094&quot;;}
+.glyphicon-share-alt:before{content:&quot;\e095&quot;;}
+.glyphicon-resize-full:before{content:&quot;\e096&quot;;}
+.glyphicon-resize-small:before{content:&quot;\e097&quot;;}
+.glyphicon-exclamation-sign:before{content:&quot;\e101&quot;;}
+.glyphicon-gift:before{content:&quot;\e102&quot;;}
+.glyphicon-leaf:before{content:&quot;\e103&quot;;}
+.glyphicon-eye-open:before{content:&quot;\e105&quot;;}
+.glyphicon-eye-close:before{content:&quot;\e106&quot;;}
+.glyphicon-warning-sign:before{content:&quot;\e107&quot;;}
+.glyphicon-plane:before{content:&quot;\e108&quot;;}
+.glyphicon-random:before{content:&quot;\e110&quot;;}
+.glyphicon-comment:before{content:&quot;\e111&quot;;}
+.glyphicon-magnet:before{content:&quot;\e112&quot;;}
+.glyphicon-chevron-up:before{content:&quot;\e113&quot;;}
+.glyphicon-chevron-down:before{content:&quot;\e114&quot;;}
+.glyphicon-retweet:before{content:&quot;\e115&quot;;}
+.glyphicon-shopping-cart:before{content:&quot;\e116&quot;;}
+.glyphicon-folder-close:before{content:&quot;\e117&quot;;}
+.glyphicon-folder-open:before{content:&quot;\e118&quot;;}
+.glyphicon-resize-vertical:before{content:&quot;\e119&quot;;}
+.glyphicon-resize-horizontal:before{content:&quot;\e120&quot;;}
+.glyphicon-hdd:before{content:&quot;\e121&quot;;}
+.glyphicon-bullhorn:before{content:&quot;\e122&quot;;}
+.glyphicon-certificate:before{content:&quot;\e124&quot;;}
+.glyphicon-thumbs-up:before{content:&quot;\e125&quot;;}
+.glyphicon-thumbs-down:before{content:&quot;\e126&quot;;}
+.glyphicon-hand-right:before{content:&quot;\e127&quot;;}
+.glyphicon-hand-left:before{content:&quot;\e128&quot;;}
+.glyphicon-hand-up:before{content:&quot;\e129&quot;;}
+.glyphicon-hand-down:before{content:&quot;\e130&quot;;}
+.glyphicon-circle-arrow-right:before{content:&quot;\e131&quot;;}
+.glyphicon-circle-arrow-left:before{content:&quot;\e132&quot;;}
+.glyphicon-circle-arrow-up:before{content:&quot;\e133&quot;;}
+.glyphicon-circle-arrow-down:before{content:&quot;\e134&quot;;}
+.glyphicon-globe:before{content:&quot;\e135&quot;;}
+.glyphicon-tasks:before{content:&quot;\e137&quot;;}
+.glyphicon-filter:before{content:&quot;\e138&quot;;}
+.glyphicon-fullscreen:before{content:&quot;\e140&quot;;}
+.glyphicon-dashboard:before{content:&quot;\e141&quot;;}
+.glyphicon-heart-empty:before{content:&quot;\e143&quot;;}
+.glyphicon-link:before{content:&quot;\e144&quot;;}
+.glyphicon-phone:before{content:&quot;\e145&quot;;}
+.glyphicon-usd:before{content:&quot;\e148&quot;;}
+.glyphicon-gbp:before{content:&quot;\e149&quot;;}
+.glyphicon-sort:before{content:&quot;\e150&quot;;}
+.glyphicon-sort-by-alphabet:before{content:&quot;\e151&quot;;}
+.glyphicon-sort-by-alphabet-alt:before{content:&quot;\e152&quot;;}
+.glyphicon-sort-by-order:before{content:&quot;\e153&quot;;}
+.glyphicon-sort-by-order-alt:before{content:&quot;\e154&quot;;}
+.glyphicon-sort-by-attributes:before{content:&quot;\e155&quot;;}
+.glyphicon-sort-by-attributes-alt:before{content:&quot;\e156&quot;;}
+.glyphicon-unchecked:before{content:&quot;\e157&quot;;}
+.glyphicon-expand:before{content:&quot;\e158&quot;;}
+.glyphicon-collapse-down:before{content:&quot;\e159&quot;;}
+.glyphicon-collapse-up:before{content:&quot;\e160&quot;;}
+.glyphicon-log-in:before{content:&quot;\e161&quot;;}
+.glyphicon-flash:before{content:&quot;\e162&quot;;}
+.glyphicon-log-out:before{content:&quot;\e163&quot;;}
+.glyphicon-new-window:before{content:&quot;\e164&quot;;}
+.glyphicon-record:before{content:&quot;\e165&quot;;}
+.glyphicon-save:before{content:&quot;\e166&quot;;}
+.glyphicon-open:before{content:&quot;\e167&quot;;}
+.glyphicon-saved:before{content:&quot;\e168&quot;;}
+.glyphicon-import:before{content:&quot;\e169&quot;;}
+.glyphicon-export:before{content:&quot;\e170&quot;;}
+.glyphicon-send:before{content:&quot;\e171&quot;;}
+.glyphicon-floppy-disk:before{content:&quot;\e172&quot;;}
+.glyphicon-floppy-saved:before{content:&quot;\e173&quot;;}
+.glyphicon-floppy-remove:before{content:&quot;\e174&quot;;}
+.glyphicon-floppy-save:before{content:&quot;\e175&quot;;}
+.glyphicon-floppy-open:before{content:&quot;\e176&quot;;}
+.glyphicon-credit-card:before{content:&quot;\e177&quot;;}
+.glyphicon-transfer:before{content:&quot;\e178&quot;;}
+.glyphicon-cutlery:before{content:&quot;\e179&quot;;}
+.glyphicon-header:before{content:&quot;\e180&quot;;}
+.glyphicon-compressed:before{content:&quot;\e181&quot;;}
+.glyphicon-earphone:before{content:&quot;\e182&quot;;}
+.glyphicon-phone-alt:before{content:&quot;\e183&quot;;}
+.glyphicon-tower:before{content:&quot;\e184&quot;;}
+.glyphicon-stats:before{content:&quot;\e185&quot;;}
+.glyphicon-sd-video:before{content:&quot;\e186&quot;;}
+.glyphicon-hd-video:before{content:&quot;\e187&quot;;}
+.glyphicon-subtitles:before{content:&quot;\e188&quot;;}
+.glyphicon-sound-stereo:before{content:&quot;\e189&quot;;}
+.glyphicon-sound-dolby:before{content:&quot;\e190&quot;;}
+.glyphicon-sound-5-1:before{content:&quot;\e191&quot;;}
+.glyphicon-sound-6-1:before{content:&quot;\e192&quot;;}
+.glyphicon-sound-7-1:before{content:&quot;\e193&quot;;}
+.glyphicon-copyright-mark:before{content:&quot;\e194&quot;;}
+.glyphicon-registration-mark:before{content:&quot;\e195&quot;;}
+.glyphicon-cloud-download:before{content:&quot;\e197&quot;;}
+.glyphicon-cloud-upload:before{content:&quot;\e198&quot;;}
+.glyphicon-tree-conifer:before{content:&quot;\e199&quot;;}
+.glyphicon-tree-deciduous:before{content:&quot;\e200&quot;;}
+.glyphicon-briefcase:before{content:&quot;\1f4bc&quot;;}
+.glyphicon-calendar:before{content:&quot;\1f4c5&quot;;}
+.glyphicon-pushpin:before{content:&quot;\1f4cc&quot;;}
+.glyphicon-paperclip:before{content:&quot;\1f4ce&quot;;}
+.glyphicon-camera:before{content:&quot;\1f4f7&quot;;}
+.glyphicon-lock:before{content:&quot;\1f512&quot;;}
+.glyphicon-bell:before{content:&quot;\1f514&quot;;}
+.glyphicon-bookmark:before{content:&quot;\1f516&quot;;}
+.glyphicon-fire:before{content:&quot;\1f525&quot;;}
+.glyphicon-wrench:before{content:&quot;\1f527&quot;;}
+&lt;/style&gt;
+
             &lt;script&gt;
                 L_NO_TOUCH = false;
                 L_DISABLE_3D = false;
@@ -822,7 +1674,7 @@
     &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.5/d3.min.js&quot;&gt;&lt;/script&gt;
     &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/vega/1.4.3/vega.min.js&quot;&gt;&lt;/script&gt;
 
-            &lt;style&gt; #vega_1a98d0b9b6a66c1308971277d26b81c2 {
+            &lt;style&gt; #vega_0917e09d5f71976746c31e136224b9f4 {
                 position : absolute;
                 width : 50.0%;
                 height: 50.0%;
@@ -831,7 +1683,7 @@
             &lt;/style&gt;
 
 
-            &lt;style&gt; #vega_b1aeb6f0009faae8d9cc1389edf7e5cc {
+            &lt;style&gt; #vega_715baf19d6d1d572d41b3826987ed1ed {
                 position : absolute;
                 width : 50.0%;
                 height: 50.0%;
@@ -843,23 +1695,23 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_e28770cc127aba9ea0b567d68ad0ecb8&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_6fb4ce1195c4add2e1175fd2bf34a850&quot; &gt;&lt;/div&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_e6f0ef576221503be33ce6d2203f4844&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_db4720fddbed63380f786a5faa8a50dc&quot; &gt;&lt;/div&gt;
 
 
-            &lt;div id=&quot;vega_1a98d0b9b6a66c1308971277d26b81c2&quot;&gt;&lt;/div&gt;
+            &lt;div id=&quot;vega_0917e09d5f71976746c31e136224b9f4&quot;&gt;&lt;/div&gt;
 
 
-            &lt;div id=&quot;vega_b1aeb6f0009faae8d9cc1389edf7e5cc&quot;&gt;&lt;/div&gt;
+            &lt;div id=&quot;vega_715baf19d6d1d572d41b3826987ed1ed&quot;&gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_e28770cc127aba9ea0b567d68ad0ecb8 = L.map(
-                &quot;map_e28770cc127aba9ea0b567d68ad0ecb8&quot;,
+            var map_6fb4ce1195c4add2e1175fd2bf34a850 = L.map(
+                &quot;map_6fb4ce1195c4add2e1175fd2bf34a850&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -876,7 +1728,7 @@
 
 
 
-            var tile_layer_712cb7f3c02dc429238e13b1e7b248b9 = L.tileLayer(
+            var tile_layer_4ea4f618913fa8ccec7d1fbf1822e766 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -893,11 +1745,11 @@
             );
 
 
-            tile_layer_712cb7f3c02dc429238e13b1e7b248b9.addTo(map_e28770cc127aba9ea0b567d68ad0ecb8);
+            tile_layer_4ea4f618913fa8ccec7d1fbf1822e766.addTo(map_6fb4ce1195c4add2e1175fd2bf34a850);
 
 
-            var map_e6f0ef576221503be33ce6d2203f4844 = L.map(
-                &quot;map_e6f0ef576221503be33ce6d2203f4844&quot;,
+            var map_db4720fddbed63380f786a5faa8a50dc = L.map(
+                &quot;map_db4720fddbed63380f786a5faa8a50dc&quot;,
                 {
                     center: [46.0, 3.0],
                     crs: L.CRS.EPSG3857,
@@ -914,7 +1766,7 @@
 
 
 
-            var tile_layer_e5f8f2b435b5cdd74fefd443f478af41 = L.tileLayer(
+            var tile_layer_b16173d8d838a4cc4ed86fbffbcd23df = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -931,15 +1783,15 @@
             );
 
 
-            tile_layer_e5f8f2b435b5cdd74fefd443f478af41.addTo(map_e6f0ef576221503be33ce6d2203f4844);
+            tile_layer_b16173d8d838a4cc4ed86fbffbcd23df.addTo(map_db4720fddbed63380f786a5faa8a50dc);
 
 
-            vega_parse({&quot;axes&quot;: [{&quot;scale&quot;: &quot;x&quot;, &quot;type&quot;: &quot;x&quot;}, {&quot;scale&quot;: &quot;y&quot;, &quot;type&quot;: &quot;y&quot;}], &quot;data&quot;: [{&quot;name&quot;: &quot;table&quot;, &quot;values&quot;: [{&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.43922704331927664, &quot;val&quot;: 0.11280421563505794}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.0034360814580602916, &quot;val&quot;: 0.1874729092724322}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.32307767422984257, &quot;val&quot;: 0.7433001291602547}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8150076321471345, &quot;val&quot;: 0.6707642726013295}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.15852815822659116, &quot;val&quot;: 0.7675479662826982}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1021595258744884, &quot;val&quot;: 0.8713622512829059}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8154463409957977, &quot;val&quot;: 0.4994284500676882}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1344501689229649, &quot;val&quot;: 0.8574814131172955}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8556464475389891, &quot;val&quot;: 0.27385304394722576}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9684055842679355, &quot;val&quot;: 0.26089113901568817}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.964689183581628, &quot;val&quot;: 0.20913597495828973}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7869766838850666, &quot;val&quot;: 0.0585900315238872}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.08850462062507514, &quot;val&quot;: 0.6661807394484837}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7077009327165166, &quot;val&quot;: 0.6807131077802894}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4304737950088028, &quot;val&quot;: 0.8609732916746343}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4998308947815141, &quot;val&quot;: 0.13023518270560053}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8422656793664556, &quot;val&quot;: 0.04192951817494406}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7397609210779691, &quot;val&quot;: 0.05879468648023867}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4001193445669915, &quot;val&quot;: 0.7919465885255801}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.694114712283611, &quot;val&quot;: 0.19907515276180698}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9955761814952494, &quot;val&quot;: 0.8461984458997216}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4876323646845001, &quot;val&quot;: 0.25735056610044393}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7299782094732593, &quot;val&quot;: 0.655263180695503}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9401470037794519, &quot;val&quot;: 0.18817309287308992}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.24055326986364134, &quot;val&quot;: 0.38597259175300824}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.822577244026996, &quot;val&quot;: 0.7700033743518515}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.26013859989059795, &quot;val&quot;: 0.17294326055460119}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.13091575096248842, &quot;val&quot;: 0.010437022022991571}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5693472614828571, &quot;val&quot;: 0.10782925558454937}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8171285486613141, &quot;val&quot;: 0.05708799079290694}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7222724516669045, &quot;val&quot;: 0.360408127780119}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.39868067297222587, &quot;val&quot;: 0.41109501512127833}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22357410199556282, &quot;val&quot;: 0.7006869321084864}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7852127493882127, &quot;val&quot;: 0.43443213160902483}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.07819446626669957, &quot;val&quot;: 0.6014729779287814}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7050580616233507, &quot;val&quot;: 0.1527347792326561}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.382589597062181, &quot;val&quot;: 0.12792976818752244}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6642671426923783, &quot;val&quot;: 0.9016498732983272}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4327687643840319, &quot;val&quot;: 0.5201956131488534}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2838144354371599, &quot;val&quot;: 0.8037786979821929}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5111262088049083, &quot;val&quot;: 0.3133644729032099}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9103675863901308, &quot;val&quot;: 0.14535339076266696}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9173364634011765, &quot;val&quot;: 0.9487086298648549}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5848567690175979, &quot;val&quot;: 0.5411694158200129}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.24588972955327348, &quot;val&quot;: 0.13784408853000107}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9616731045269823, &quot;val&quot;: 0.8183899893821608}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7224378753898973, &quot;val&quot;: 0.629330986531361}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8471482096169557, &quot;val&quot;: 0.5253219113279136}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.23945499986022512, &quot;val&quot;: 0.8693673102434321}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.12310361384177493, &quot;val&quot;: 0.07738441651395866}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8860214206498981, &quot;val&quot;: 0.15829541743513154}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.40398815203419514, &quot;val&quot;: 0.1936048424795459}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5621834970893264, &quot;val&quot;: 0.9234530797195777}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8077542939854753, &quot;val&quot;: 0.8859001297081079}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7146909016874304, &quot;val&quot;: 0.582118538865914}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.34892487680045603, &quot;val&quot;: 0.6229867032731689}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9432895854733359, &quot;val&quot;: 0.14507979846553143}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1873220693414709, &quot;val&quot;: 0.03508258507213324}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9533928316244823, &quot;val&quot;: 0.3271205406000546}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2256324110152942, &quot;val&quot;: 0.1459891162287552}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.057040745171984986, &quot;val&quot;: 0.9326071234256381}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2928552634364915, &quot;val&quot;: 0.5324175370094784}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8513082489810051, &quot;val&quot;: 0.701554050224188}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3451288514500388, &quot;val&quot;: 0.19300882458898994}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5869681199584944, &quot;val&quot;: 0.5355370055259477}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7874694821059463, &quot;val&quot;: 0.39423731777970383}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3662496427919214, &quot;val&quot;: 0.22358406486062932}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.25941808442272607, &quot;val&quot;: 0.5121116972459414}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.10429623914984965, &quot;val&quot;: 0.04030689184733138}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7471349285335185, &quot;val&quot;: 0.519431328960539}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7064492207088459, &quot;val&quot;: 0.43100320263219605}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.32592050411196416, &quot;val&quot;: 0.23268138247468217}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22492705307998861, &quot;val&quot;: 0.7476347036212743}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.15500520801350948, &quot;val&quot;: 0.902665692990291}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.09130933990076073, &quot;val&quot;: 0.1821427481639154}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6340626740941087, &quot;val&quot;: 0.044365228070028406}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5318907343275646, &quot;val&quot;: 0.1563708365184051}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5779994420599056, &quot;val&quot;: 0.9751707048063601}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2784557341927759, &quot;val&quot;: 0.0786748437301873}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.00530849712252357, &quot;val&quot;: 0.9584272334983344}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9578075076083981, &quot;val&quot;: 0.43202326640197064}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.14894641192678593, &quot;val&quot;: 0.511090888649494}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.41208204227644807, &quot;val&quot;: 0.6769119893140604}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5967096585164663, &quot;val&quot;: 0.5855680969142418}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.10748423741982083, &quot;val&quot;: 0.501022904912655}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7382057592441568, &quot;val&quot;: 0.27154675736132716}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6855938819036088, &quot;val&quot;: 0.5441794856830037}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.699250058635358, &quot;val&quot;: 0.8963150745860773}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8744462401135037, &quot;val&quot;: 0.32953694636259634}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7679339233257282, &quot;val&quot;: 0.39159457013750165}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22167590826883032, &quot;val&quot;: 0.06758020418427946}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.20027752396549392, &quot;val&quot;: 0.9884589340672351}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3056380913905815, &quot;val&quot;: 0.28862328889562217}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9910243672991035, &quot;val&quot;: 0.6941013184527528}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5728060445709907, &quot;val&quot;: 0.32511289823510225}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.038522491453002905, &quot;val&quot;: 0.7841114201929673}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8503822584647375, &quot;val&quot;: 0.8575711146051823}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9861489765155491, &quot;val&quot;: 0.5914389097516335}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.03500801589640956, &quot;val&quot;: 0.9133380828094646}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5294371291324005, &quot;val&quot;: 0.4400749107161137}]}], &quot;height&quot;: 250, &quot;legends&quot;: [], &quot;marks&quot;: [{&quot;from&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;transform&quot;: [{&quot;keys&quot;: [&quot;data.col&quot;], &quot;type&quot;: &quot;facet&quot;}]}, &quot;marks&quot;: [{&quot;properties&quot;: {&quot;enter&quot;: {&quot;fill&quot;: {&quot;field&quot;: &quot;data.col&quot;, &quot;scale&quot;: &quot;color&quot;}, &quot;size&quot;: {&quot;value&quot;: 100}, &quot;x&quot;: {&quot;field&quot;: &quot;data.idx&quot;, &quot;scale&quot;: &quot;x&quot;}, &quot;y&quot;: {&quot;field&quot;: &quot;data.val&quot;, &quot;scale&quot;: &quot;y&quot;}}}, &quot;type&quot;: &quot;symbol&quot;}], &quot;type&quot;: &quot;group&quot;}], &quot;padding&quot;: &quot;auto&quot;, &quot;scales&quot;: [{&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.idx&quot;}, &quot;name&quot;: &quot;x&quot;, &quot;range&quot;: &quot;width&quot;, &quot;type&quot;: &quot;linear&quot;}, {&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.val&quot;}, &quot;name&quot;: &quot;y&quot;, &quot;nice&quot;: true, &quot;range&quot;: &quot;height&quot;}, {&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.col&quot;}, &quot;name&quot;: &quot;color&quot;, &quot;range&quot;: &quot;category20&quot;, &quot;type&quot;: &quot;ordinal&quot;}], &quot;width&quot;: 420},vega_1a98d0b9b6a66c1308971277d26b81c2);
+            vega_parse({&quot;axes&quot;: [{&quot;scale&quot;: &quot;x&quot;, &quot;type&quot;: &quot;x&quot;}, {&quot;scale&quot;: &quot;y&quot;, &quot;type&quot;: &quot;y&quot;}], &quot;data&quot;: [{&quot;name&quot;: &quot;table&quot;, &quot;values&quot;: [{&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.16413958113862626, &quot;val&quot;: 0.44031850775815373}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7772422822697087, &quot;val&quot;: 0.9990851716024919}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5288464968837631, &quot;val&quot;: 0.6087981220263516}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.19986411648356261, &quot;val&quot;: 0.4746004960552854}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.025793100442977668, &quot;val&quot;: 0.9154144897208192}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6586182621775186, &quot;val&quot;: 0.24753999290658746}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3195890609942784, &quot;val&quot;: 0.11938765065740398}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6890216986660571, &quot;val&quot;: 0.3704837794633824}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1400456090692893, &quot;val&quot;: 0.6834571027608038}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4146736593279001, &quot;val&quot;: 0.4422359761344875}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3389037408431075, &quot;val&quot;: 0.34187719757416646}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5027950306802714, &quot;val&quot;: 0.5289930715076016}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.801328768796608, &quot;val&quot;: 0.24046606075198274}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9546875035893676, &quot;val&quot;: 0.6474728671254782}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22571771969598797, &quot;val&quot;: 0.37968690225305135}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.31240671428782263, &quot;val&quot;: 0.19718724549723987}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.07527494840035642, &quot;val&quot;: 0.39736764730043783}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2645171372611581, &quot;val&quot;: 0.7912258298952145}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.0014201043594209706, &quot;val&quot;: 0.4683354944303436}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1407228159757251, &quot;val&quot;: 0.38381349566087797}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.07426886750021733, &quot;val&quot;: 0.7653268713813368}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9658846754222701, &quot;val&quot;: 0.26587128419348405}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9553670391436414, &quot;val&quot;: 0.10872794337406055}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6732648901445474, &quot;val&quot;: 0.2230792502734944}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.921153617359795, &quot;val&quot;: 0.858259087212464}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.14437204611322496, &quot;val&quot;: 0.19137064298718953}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.42286641388014434, &quot;val&quot;: 0.41794138516809687}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4594564243976418, &quot;val&quot;: 0.12201308248733023}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7860976062943832, &quot;val&quot;: 0.9980346862122961}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9441043478234267, &quot;val&quot;: 0.3840116023776815}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3874625790069045, &quot;val&quot;: 0.6002794992306467}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8207060841339114, &quot;val&quot;: 0.19907403806093749}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.16392603311020215, &quot;val&quot;: 0.45047766793344557}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9245894709260332, &quot;val&quot;: 0.8537526822572197}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3411892816930169, &quot;val&quot;: 0.9429014488820825}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.12444211740378863, &quot;val&quot;: 0.6155202115030511}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5130763290663349, &quot;val&quot;: 0.5405368726055345}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6974092769602768, &quot;val&quot;: 0.13583887742364287}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6718800514775981, &quot;val&quot;: 0.921538735873078}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.951939227665018, &quot;val&quot;: 0.6833190256155119}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8322229887649902, &quot;val&quot;: 0.5399419226651255}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9137231254036484, &quot;val&quot;: 0.45320177543845697}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6630279534693513, &quot;val&quot;: 0.021028085214448877}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8958524543982112, &quot;val&quot;: 0.22119608793386047}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.396863653587616, &quot;val&quot;: 0.4261873424660638}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9478989953294925, &quot;val&quot;: 0.6874206239769597}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7738103013725545, &quot;val&quot;: 0.23189159326882192}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.48988259876247653, &quot;val&quot;: 0.23922651469609046}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9736898405621701, &quot;val&quot;: 0.19671821080051732}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9719330136543972, &quot;val&quot;: 0.1353669943782546}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.35444684465942244, &quot;val&quot;: 0.5722297400692733}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6166937343180773, &quot;val&quot;: 0.5479194572172631}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8165132035448918, &quot;val&quot;: 0.54033694408054}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5299421563429123, &quot;val&quot;: 0.37879953161428104}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.21809827840388785, &quot;val&quot;: 0.5255554149725765}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2365224109101941, &quot;val&quot;: 0.4963689452844363}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6399806974648834, &quot;val&quot;: 0.9343913067821428}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.07519641898954443, &quot;val&quot;: 0.7992061921385029}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4520333470451391, &quot;val&quot;: 0.8232449723164708}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2111343674453673, &quot;val&quot;: 0.43139594141781656}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.034782740157447645, &quot;val&quot;: 0.04757145568839283}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.041331133398048725, &quot;val&quot;: 0.026899683904961114}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8380729405747767, &quot;val&quot;: 0.4527734173946546}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6180616330438832, &quot;val&quot;: 0.41005615548425967}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22057530010581705, &quot;val&quot;: 0.7664377011426852}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.40980209813178425, &quot;val&quot;: 0.21081311496791122}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6902238588899393, &quot;val&quot;: 0.7419953853323111}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9072205927668201, &quot;val&quot;: 0.4682883135073568}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8083318633285095, &quot;val&quot;: 0.9583062855999485}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.11514207773152019, &quot;val&quot;: 0.4919927140425787}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8759995270505915, &quot;val&quot;: 0.6316159263865071}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.060980224718197085, &quot;val&quot;: 0.41636781898685804}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6524307643217215, &quot;val&quot;: 0.993585118797596}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3086211047147891, &quot;val&quot;: 0.06621886099637952}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5689573148004481, &quot;val&quot;: 0.5758172256584027}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.92387239307611, &quot;val&quot;: 0.7763940526571048}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.721041818335212, &quot;val&quot;: 0.0014203082386698984}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.08356488964966802, &quot;val&quot;: 0.721964720435553}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2574276702024435, &quot;val&quot;: 0.7255667836579895}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5563665921829003, &quot;val&quot;: 0.6206810361223752}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.21576877890208623, &quot;val&quot;: 0.7303018109558744}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9699546054547463, &quot;val&quot;: 0.39425051673039047}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7018743136897765, &quot;val&quot;: 0.9646415722811871}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.93328189923376, &quot;val&quot;: 0.3639586880700927}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.08413426906272115, &quot;val&quot;: 0.235158941925101}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.37324518066581713, &quot;val&quot;: 0.6324044585137105}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5055052820312532, &quot;val&quot;: 0.8551548502472027}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7059457468517379, &quot;val&quot;: 0.004722338442306628}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7142414192400457, &quot;val&quot;: 0.940570764685589}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.04486730096253555, &quot;val&quot;: 0.7376660422961344}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3007458350969662, &quot;val&quot;: 0.6038745237391864}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4905800439943072, &quot;val&quot;: 0.6449246295528631}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6839995618088952, &quot;val&quot;: 0.6510720405291229}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.03779686115483738, &quot;val&quot;: 0.08453214632165584}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.21418380498032652, &quot;val&quot;: 0.6288955532340171}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.39899305787488204, &quot;val&quot;: 0.16007411332199073}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3854411917907993, &quot;val&quot;: 0.3969370650235523}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7430380351835163, &quot;val&quot;: 0.5232831520170392}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8422037409706733, &quot;val&quot;: 0.7835355985790063}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8675232506378969, &quot;val&quot;: 0.6837414932872089}]}], &quot;height&quot;: 250, &quot;legends&quot;: [], &quot;marks&quot;: [{&quot;from&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;transform&quot;: [{&quot;keys&quot;: [&quot;data.col&quot;], &quot;type&quot;: &quot;facet&quot;}]}, &quot;marks&quot;: [{&quot;properties&quot;: {&quot;enter&quot;: {&quot;fill&quot;: {&quot;field&quot;: &quot;data.col&quot;, &quot;scale&quot;: &quot;color&quot;}, &quot;size&quot;: {&quot;value&quot;: 100}, &quot;x&quot;: {&quot;field&quot;: &quot;data.idx&quot;, &quot;scale&quot;: &quot;x&quot;}, &quot;y&quot;: {&quot;field&quot;: &quot;data.val&quot;, &quot;scale&quot;: &quot;y&quot;}}}, &quot;type&quot;: &quot;symbol&quot;}], &quot;type&quot;: &quot;group&quot;}], &quot;padding&quot;: &quot;auto&quot;, &quot;scales&quot;: [{&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.idx&quot;}, &quot;name&quot;: &quot;x&quot;, &quot;range&quot;: &quot;width&quot;, &quot;type&quot;: &quot;linear&quot;}, {&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.val&quot;}, &quot;name&quot;: &quot;y&quot;, &quot;nice&quot;: true, &quot;range&quot;: &quot;height&quot;}, {&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.col&quot;}, &quot;name&quot;: &quot;color&quot;, &quot;range&quot;: &quot;category20&quot;, &quot;type&quot;: &quot;ordinal&quot;}], &quot;width&quot;: 420},vega_0917e09d5f71976746c31e136224b9f4);
 
     function vega_parse(spec, div) {
             vg.parse.spec(spec, function(chart) { chart({el:div}).update(); });}
 
-            vega_parse({&quot;axes&quot;: [{&quot;scale&quot;: &quot;x&quot;, &quot;type&quot;: &quot;x&quot;}, {&quot;scale&quot;: &quot;y&quot;, &quot;type&quot;: &quot;y&quot;}], &quot;data&quot;: [{&quot;name&quot;: &quot;table&quot;, &quot;values&quot;: [{&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.43922704331927664, &quot;val&quot;: 0.11280421563505794}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.0034360814580602916, &quot;val&quot;: 0.1874729092724322}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.32307767422984257, &quot;val&quot;: 0.7433001291602547}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8150076321471345, &quot;val&quot;: 0.6707642726013295}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.15852815822659116, &quot;val&quot;: 0.7675479662826982}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1021595258744884, &quot;val&quot;: 0.8713622512829059}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8154463409957977, &quot;val&quot;: 0.4994284500676882}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1344501689229649, &quot;val&quot;: 0.8574814131172955}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8556464475389891, &quot;val&quot;: 0.27385304394722576}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9684055842679355, &quot;val&quot;: 0.26089113901568817}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.964689183581628, &quot;val&quot;: 0.20913597495828973}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7869766838850666, &quot;val&quot;: 0.0585900315238872}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.08850462062507514, &quot;val&quot;: 0.6661807394484837}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7077009327165166, &quot;val&quot;: 0.6807131077802894}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4304737950088028, &quot;val&quot;: 0.8609732916746343}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4998308947815141, &quot;val&quot;: 0.13023518270560053}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8422656793664556, &quot;val&quot;: 0.04192951817494406}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7397609210779691, &quot;val&quot;: 0.05879468648023867}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4001193445669915, &quot;val&quot;: 0.7919465885255801}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.694114712283611, &quot;val&quot;: 0.19907515276180698}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9955761814952494, &quot;val&quot;: 0.8461984458997216}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4876323646845001, &quot;val&quot;: 0.25735056610044393}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7299782094732593, &quot;val&quot;: 0.655263180695503}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9401470037794519, &quot;val&quot;: 0.18817309287308992}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.24055326986364134, &quot;val&quot;: 0.38597259175300824}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.822577244026996, &quot;val&quot;: 0.7700033743518515}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.26013859989059795, &quot;val&quot;: 0.17294326055460119}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.13091575096248842, &quot;val&quot;: 0.010437022022991571}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5693472614828571, &quot;val&quot;: 0.10782925558454937}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8171285486613141, &quot;val&quot;: 0.05708799079290694}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7222724516669045, &quot;val&quot;: 0.360408127780119}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.39868067297222587, &quot;val&quot;: 0.41109501512127833}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22357410199556282, &quot;val&quot;: 0.7006869321084864}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7852127493882127, &quot;val&quot;: 0.43443213160902483}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.07819446626669957, &quot;val&quot;: 0.6014729779287814}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7050580616233507, &quot;val&quot;: 0.1527347792326561}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.382589597062181, &quot;val&quot;: 0.12792976818752244}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6642671426923783, &quot;val&quot;: 0.9016498732983272}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4327687643840319, &quot;val&quot;: 0.5201956131488534}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2838144354371599, &quot;val&quot;: 0.8037786979821929}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5111262088049083, &quot;val&quot;: 0.3133644729032099}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9103675863901308, &quot;val&quot;: 0.14535339076266696}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9173364634011765, &quot;val&quot;: 0.9487086298648549}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5848567690175979, &quot;val&quot;: 0.5411694158200129}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.24588972955327348, &quot;val&quot;: 0.13784408853000107}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9616731045269823, &quot;val&quot;: 0.8183899893821608}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7224378753898973, &quot;val&quot;: 0.629330986531361}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8471482096169557, &quot;val&quot;: 0.5253219113279136}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.23945499986022512, &quot;val&quot;: 0.8693673102434321}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.12310361384177493, &quot;val&quot;: 0.07738441651395866}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8860214206498981, &quot;val&quot;: 0.15829541743513154}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.40398815203419514, &quot;val&quot;: 0.1936048424795459}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5621834970893264, &quot;val&quot;: 0.9234530797195777}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8077542939854753, &quot;val&quot;: 0.8859001297081079}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7146909016874304, &quot;val&quot;: 0.582118538865914}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.34892487680045603, &quot;val&quot;: 0.6229867032731689}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9432895854733359, &quot;val&quot;: 0.14507979846553143}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1873220693414709, &quot;val&quot;: 0.03508258507213324}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9533928316244823, &quot;val&quot;: 0.3271205406000546}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2256324110152942, &quot;val&quot;: 0.1459891162287552}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.057040745171984986, &quot;val&quot;: 0.9326071234256381}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2928552634364915, &quot;val&quot;: 0.5324175370094784}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8513082489810051, &quot;val&quot;: 0.701554050224188}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3451288514500388, &quot;val&quot;: 0.19300882458898994}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5869681199584944, &quot;val&quot;: 0.5355370055259477}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7874694821059463, &quot;val&quot;: 0.39423731777970383}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3662496427919214, &quot;val&quot;: 0.22358406486062932}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.25941808442272607, &quot;val&quot;: 0.5121116972459414}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.10429623914984965, &quot;val&quot;: 0.04030689184733138}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7471349285335185, &quot;val&quot;: 0.519431328960539}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7064492207088459, &quot;val&quot;: 0.43100320263219605}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.32592050411196416, &quot;val&quot;: 0.23268138247468217}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22492705307998861, &quot;val&quot;: 0.7476347036212743}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.15500520801350948, &quot;val&quot;: 0.902665692990291}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.09130933990076073, &quot;val&quot;: 0.1821427481639154}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6340626740941087, &quot;val&quot;: 0.044365228070028406}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5318907343275646, &quot;val&quot;: 0.1563708365184051}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5779994420599056, &quot;val&quot;: 0.9751707048063601}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2784557341927759, &quot;val&quot;: 0.0786748437301873}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.00530849712252357, &quot;val&quot;: 0.9584272334983344}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9578075076083981, &quot;val&quot;: 0.43202326640197064}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.14894641192678593, &quot;val&quot;: 0.511090888649494}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.41208204227644807, &quot;val&quot;: 0.6769119893140604}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5967096585164663, &quot;val&quot;: 0.5855680969142418}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.10748423741982083, &quot;val&quot;: 0.501022904912655}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7382057592441568, &quot;val&quot;: 0.27154675736132716}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6855938819036088, &quot;val&quot;: 0.5441794856830037}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.699250058635358, &quot;val&quot;: 0.8963150745860773}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8744462401135037, &quot;val&quot;: 0.32953694636259634}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7679339233257282, &quot;val&quot;: 0.39159457013750165}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22167590826883032, &quot;val&quot;: 0.06758020418427946}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.20027752396549392, &quot;val&quot;: 0.9884589340672351}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3056380913905815, &quot;val&quot;: 0.28862328889562217}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9910243672991035, &quot;val&quot;: 0.6941013184527528}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5728060445709907, &quot;val&quot;: 0.32511289823510225}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.038522491453002905, &quot;val&quot;: 0.7841114201929673}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8503822584647375, &quot;val&quot;: 0.8575711146051823}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9861489765155491, &quot;val&quot;: 0.5914389097516335}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.03500801589640956, &quot;val&quot;: 0.9133380828094646}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5294371291324005, &quot;val&quot;: 0.4400749107161137}]}], &quot;height&quot;: 250, &quot;legends&quot;: [], &quot;marks&quot;: [{&quot;from&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;transform&quot;: [{&quot;keys&quot;: [&quot;data.col&quot;], &quot;type&quot;: &quot;facet&quot;}]}, &quot;marks&quot;: [{&quot;properties&quot;: {&quot;enter&quot;: {&quot;fill&quot;: {&quot;field&quot;: &quot;data.col&quot;, &quot;scale&quot;: &quot;color&quot;}, &quot;size&quot;: {&quot;value&quot;: 100}, &quot;x&quot;: {&quot;field&quot;: &quot;data.idx&quot;, &quot;scale&quot;: &quot;x&quot;}, &quot;y&quot;: {&quot;field&quot;: &quot;data.val&quot;, &quot;scale&quot;: &quot;y&quot;}}}, &quot;type&quot;: &quot;symbol&quot;}], &quot;type&quot;: &quot;group&quot;}], &quot;padding&quot;: &quot;auto&quot;, &quot;scales&quot;: [{&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.idx&quot;}, &quot;name&quot;: &quot;x&quot;, &quot;range&quot;: &quot;width&quot;, &quot;type&quot;: &quot;linear&quot;}, {&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.val&quot;}, &quot;name&quot;: &quot;y&quot;, &quot;nice&quot;: true, &quot;range&quot;: &quot;height&quot;}, {&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.col&quot;}, &quot;name&quot;: &quot;color&quot;, &quot;range&quot;: &quot;category20&quot;, &quot;type&quot;: &quot;ordinal&quot;}], &quot;width&quot;: 420},vega_b1aeb6f0009faae8d9cc1389edf7e5cc);
+            vega_parse({&quot;axes&quot;: [{&quot;scale&quot;: &quot;x&quot;, &quot;type&quot;: &quot;x&quot;}, {&quot;scale&quot;: &quot;y&quot;, &quot;type&quot;: &quot;y&quot;}], &quot;data&quot;: [{&quot;name&quot;: &quot;table&quot;, &quot;values&quot;: [{&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.16413958113862626, &quot;val&quot;: 0.44031850775815373}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7772422822697087, &quot;val&quot;: 0.9990851716024919}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5288464968837631, &quot;val&quot;: 0.6087981220263516}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.19986411648356261, &quot;val&quot;: 0.4746004960552854}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.025793100442977668, &quot;val&quot;: 0.9154144897208192}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6586182621775186, &quot;val&quot;: 0.24753999290658746}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3195890609942784, &quot;val&quot;: 0.11938765065740398}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6890216986660571, &quot;val&quot;: 0.3704837794633824}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1400456090692893, &quot;val&quot;: 0.6834571027608038}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4146736593279001, &quot;val&quot;: 0.4422359761344875}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3389037408431075, &quot;val&quot;: 0.34187719757416646}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5027950306802714, &quot;val&quot;: 0.5289930715076016}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.801328768796608, &quot;val&quot;: 0.24046606075198274}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9546875035893676, &quot;val&quot;: 0.6474728671254782}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22571771969598797, &quot;val&quot;: 0.37968690225305135}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.31240671428782263, &quot;val&quot;: 0.19718724549723987}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.07527494840035642, &quot;val&quot;: 0.39736764730043783}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2645171372611581, &quot;val&quot;: 0.7912258298952145}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.0014201043594209706, &quot;val&quot;: 0.4683354944303436}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.1407228159757251, &quot;val&quot;: 0.38381349566087797}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.07426886750021733, &quot;val&quot;: 0.7653268713813368}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9658846754222701, &quot;val&quot;: 0.26587128419348405}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9553670391436414, &quot;val&quot;: 0.10872794337406055}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6732648901445474, &quot;val&quot;: 0.2230792502734944}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.921153617359795, &quot;val&quot;: 0.858259087212464}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.14437204611322496, &quot;val&quot;: 0.19137064298718953}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.42286641388014434, &quot;val&quot;: 0.41794138516809687}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4594564243976418, &quot;val&quot;: 0.12201308248733023}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7860976062943832, &quot;val&quot;: 0.9980346862122961}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9441043478234267, &quot;val&quot;: 0.3840116023776815}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3874625790069045, &quot;val&quot;: 0.6002794992306467}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8207060841339114, &quot;val&quot;: 0.19907403806093749}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.16392603311020215, &quot;val&quot;: 0.45047766793344557}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9245894709260332, &quot;val&quot;: 0.8537526822572197}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3411892816930169, &quot;val&quot;: 0.9429014488820825}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.12444211740378863, &quot;val&quot;: 0.6155202115030511}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5130763290663349, &quot;val&quot;: 0.5405368726055345}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6974092769602768, &quot;val&quot;: 0.13583887742364287}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6718800514775981, &quot;val&quot;: 0.921538735873078}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.951939227665018, &quot;val&quot;: 0.6833190256155119}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8322229887649902, &quot;val&quot;: 0.5399419226651255}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9137231254036484, &quot;val&quot;: 0.45320177543845697}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6630279534693513, &quot;val&quot;: 0.021028085214448877}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8958524543982112, &quot;val&quot;: 0.22119608793386047}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.396863653587616, &quot;val&quot;: 0.4261873424660638}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9478989953294925, &quot;val&quot;: 0.6874206239769597}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7738103013725545, &quot;val&quot;: 0.23189159326882192}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.48988259876247653, &quot;val&quot;: 0.23922651469609046}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9736898405621701, &quot;val&quot;: 0.19671821080051732}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9719330136543972, &quot;val&quot;: 0.1353669943782546}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.35444684465942244, &quot;val&quot;: 0.5722297400692733}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6166937343180773, &quot;val&quot;: 0.5479194572172631}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8165132035448918, &quot;val&quot;: 0.54033694408054}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5299421563429123, &quot;val&quot;: 0.37879953161428104}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.21809827840388785, &quot;val&quot;: 0.5255554149725765}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2365224109101941, &quot;val&quot;: 0.4963689452844363}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6399806974648834, &quot;val&quot;: 0.9343913067821428}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.07519641898954443, &quot;val&quot;: 0.7992061921385029}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4520333470451391, &quot;val&quot;: 0.8232449723164708}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2111343674453673, &quot;val&quot;: 0.43139594141781656}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.034782740157447645, &quot;val&quot;: 0.04757145568839283}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.041331133398048725, &quot;val&quot;: 0.026899683904961114}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8380729405747767, &quot;val&quot;: 0.4527734173946546}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6180616330438832, &quot;val&quot;: 0.41005615548425967}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.22057530010581705, &quot;val&quot;: 0.7664377011426852}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.40980209813178425, &quot;val&quot;: 0.21081311496791122}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6902238588899393, &quot;val&quot;: 0.7419953853323111}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9072205927668201, &quot;val&quot;: 0.4682883135073568}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8083318633285095, &quot;val&quot;: 0.9583062855999485}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.11514207773152019, &quot;val&quot;: 0.4919927140425787}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8759995270505915, &quot;val&quot;: 0.6316159263865071}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.060980224718197085, &quot;val&quot;: 0.41636781898685804}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6524307643217215, &quot;val&quot;: 0.993585118797596}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3086211047147891, &quot;val&quot;: 0.06621886099637952}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5689573148004481, &quot;val&quot;: 0.5758172256584027}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.92387239307611, &quot;val&quot;: 0.7763940526571048}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.721041818335212, &quot;val&quot;: 0.0014203082386698984}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.08356488964966802, &quot;val&quot;: 0.721964720435553}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.2574276702024435, &quot;val&quot;: 0.7255667836579895}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5563665921829003, &quot;val&quot;: 0.6206810361223752}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.21576877890208623, &quot;val&quot;: 0.7303018109558744}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.9699546054547463, &quot;val&quot;: 0.39425051673039047}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7018743136897765, &quot;val&quot;: 0.9646415722811871}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.93328189923376, &quot;val&quot;: 0.3639586880700927}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.08413426906272115, &quot;val&quot;: 0.235158941925101}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.37324518066581713, &quot;val&quot;: 0.6324044585137105}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.5055052820312532, &quot;val&quot;: 0.8551548502472027}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7059457468517379, &quot;val&quot;: 0.004722338442306628}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7142414192400457, &quot;val&quot;: 0.940570764685589}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.04486730096253555, &quot;val&quot;: 0.7376660422961344}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3007458350969662, &quot;val&quot;: 0.6038745237391864}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.4905800439943072, &quot;val&quot;: 0.6449246295528631}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.6839995618088952, &quot;val&quot;: 0.6510720405291229}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.03779686115483738, &quot;val&quot;: 0.08453214632165584}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.21418380498032652, &quot;val&quot;: 0.6288955532340171}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.39899305787488204, &quot;val&quot;: 0.16007411332199073}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.3854411917907993, &quot;val&quot;: 0.3969370650235523}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.7430380351835163, &quot;val&quot;: 0.5232831520170392}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8422037409706733, &quot;val&quot;: 0.7835355985790063}, {&quot;col&quot;: &quot;y&quot;, &quot;idx&quot;: 0.8675232506378969, &quot;val&quot;: 0.6837414932872089}]}], &quot;height&quot;: 250, &quot;legends&quot;: [], &quot;marks&quot;: [{&quot;from&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;transform&quot;: [{&quot;keys&quot;: [&quot;data.col&quot;], &quot;type&quot;: &quot;facet&quot;}]}, &quot;marks&quot;: [{&quot;properties&quot;: {&quot;enter&quot;: {&quot;fill&quot;: {&quot;field&quot;: &quot;data.col&quot;, &quot;scale&quot;: &quot;color&quot;}, &quot;size&quot;: {&quot;value&quot;: 100}, &quot;x&quot;: {&quot;field&quot;: &quot;data.idx&quot;, &quot;scale&quot;: &quot;x&quot;}, &quot;y&quot;: {&quot;field&quot;: &quot;data.val&quot;, &quot;scale&quot;: &quot;y&quot;}}}, &quot;type&quot;: &quot;symbol&quot;}], &quot;type&quot;: &quot;group&quot;}], &quot;padding&quot;: &quot;auto&quot;, &quot;scales&quot;: [{&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.idx&quot;}, &quot;name&quot;: &quot;x&quot;, &quot;range&quot;: &quot;width&quot;, &quot;type&quot;: &quot;linear&quot;}, {&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.val&quot;}, &quot;name&quot;: &quot;y&quot;, &quot;nice&quot;: true, &quot;range&quot;: &quot;height&quot;}, {&quot;domain&quot;: {&quot;data&quot;: &quot;table&quot;, &quot;field&quot;: &quot;data.col&quot;}, &quot;name&quot;: &quot;color&quot;, &quot;range&quot;: &quot;category20&quot;, &quot;type&quot;: &quot;ordinal&quot;}], &quot;width&quot;: 420},vega_715baf19d6d1d572d41b3826987ed1ed);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -982,7 +1834,7 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1021,8 +1873,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1030,7 +1882,7 @@
     <div class="footer-items__start">
       
         <div class="footer-item"><!-- This will display the version of the docs -->
-Folium version 0.1.dev2209+gb40203431</div>
+Folium version 0.1.dev2351+g9e7e8b169</div>
       
         <div class="footer-item">
 
@@ -1052,7 +1904,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
 </p></div>
       
     </div>
@@ -1064,7 +1916,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
 </p></div>
       
     </div>

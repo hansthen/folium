@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>TagFilterButton &#8212; Folium 0.1.dev2209+gb40203431 documentation</title>
+    <title>TagFilterButton &#8212; Folium 0.1.dev2351+g9e7e8b169 documentation</title>
   
   
   
@@ -26,20 +26,20 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/nbsphinx-code-cells.css?v=2aa19091" />
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=924e9346" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../_static/documentation_options.js?v=5dfdd4a5"></script>
+    <script src="../../_static/documentation_options.js?v=6e567ace"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
@@ -47,13 +47,14 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user_guide/plugins/tag_filter_button';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://python-visualization.github.io/folium/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             false;
         </script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="icon" href="../../_static/favicon.ico"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="Terminator" href="terminator.html" />
@@ -61,7 +62,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.1.dev2209+gb40203431" />
+  <meta name="docsearch:version" content="0.1.dev2351+g9e7e8b169" />
   
     
     <script src="../../_static/searchtools.js"></script>
@@ -109,7 +110,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -228,14 +229,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -270,7 +271,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -284,7 +285,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -348,14 +349,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -453,6 +454,7 @@
 <li class="toctree-l2"><a class="reference internal" href="pattern.html">Pattern plugins</a></li>
 <li class="toctree-l2"><a class="reference internal" href="polygon_encoded.html">PolygonFromEncoded</a></li>
 <li class="toctree-l2"><a class="reference internal" href="polyline_encoded.html">PolyLineFromEncoded</a></li>
+<li class="toctree-l2"><a class="reference internal" href="polyline_decorator.html">PolyLineDecorator</a></li>
 <li class="toctree-l2"><a class="reference internal" href="polyline_offset.html">PolylineOffset</a></li>
 <li class="toctree-l2"><a class="reference internal" href="polyline_textpath.html">PolyLineTextPath</a></li>
 <li class="toctree-l2"><a class="reference internal" href="realtime.html">Realtime</a></li>
@@ -462,6 +464,7 @@
 <li class="toctree-l2"><a class="reference internal" href="side_by_side_layers.html">SideBySideLayers</a></li>
 <li class="toctree-l2 current active"><a aria-current="page" class="current reference internal" href="#">TagFilterButton</a></li>
 <li class="toctree-l2"><a class="reference internal" href="terminator.html">Terminator</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tile_layer_color_filter.html">Tile Layer Color Filter</a></li>
 <li class="toctree-l2"><a class="reference internal" href="timeline.html">Timeline and TimelineSlider</a></li>
 <li class="toctree-l2"><a class="reference internal" href="timeslider_choropleth.html">TimeSliderChoropleth</a></li>
 <li class="toctree-l2"><a class="reference internal" href="timestamped_geojson.html">TimestampedGeoJson</a></li>
@@ -508,7 +511,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -600,7 +603,6 @@
     &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js&quot;&gt;&lt;/script&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css&quot;/&gt;
-    &lt;link rel=&quot;stylesheet&quot; href=&quot;https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css&quot;/&gt;
@@ -608,7 +610,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_a5dc2a2ae71e493c7e1ed69e3882c0f2 {
+                #map_fb8b989e78ec5aa6c28dbbcb85e4e74a {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -627,15 +629,228 @@
             }
             &lt;/style&gt;
 
+            &lt;style&gt;/*
+ * Glyphicons Halflings -- the icon font used by folium&#x27;s default Awesome Markers
+ * (Icon(prefix=&quot;glyphicon&quot;)). Extracted from Bootstrap 3&#x27;s glyphicon rules only.
+ *
+ * folium previously loaded netdna&#x27;s bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:&#x27;Glyphicons Halflings&#x27;;src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot&#x27;);src:url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix&#x27;) format(&#x27;embedded-opentype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff&#x27;) format(&#x27;woff&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf&#x27;) format(&#x27;truetype&#x27;),url(&#x27;https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular&#x27;) format(&#x27;svg&#x27;);}.glyphicon{position:relative;top:1px;display:inline-block;font-family:&#x27;Glyphicons Halflings&#x27;;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:&quot;\2a&quot;;}
+.glyphicon-plus:before{content:&quot;\2b&quot;;}
+.glyphicon-euro:before{content:&quot;\20ac&quot;;}
+.glyphicon-minus:before{content:&quot;\2212&quot;;}
+.glyphicon-cloud:before{content:&quot;\2601&quot;;}
+.glyphicon-envelope:before{content:&quot;\2709&quot;;}
+.glyphicon-pencil:before{content:&quot;\270f&quot;;}
+.glyphicon-glass:before{content:&quot;\e001&quot;;}
+.glyphicon-music:before{content:&quot;\e002&quot;;}
+.glyphicon-search:before{content:&quot;\e003&quot;;}
+.glyphicon-heart:before{content:&quot;\e005&quot;;}
+.glyphicon-star:before{content:&quot;\e006&quot;;}
+.glyphicon-star-empty:before{content:&quot;\e007&quot;;}
+.glyphicon-user:before{content:&quot;\e008&quot;;}
+.glyphicon-film:before{content:&quot;\e009&quot;;}
+.glyphicon-th-large:before{content:&quot;\e010&quot;;}
+.glyphicon-th:before{content:&quot;\e011&quot;;}
+.glyphicon-th-list:before{content:&quot;\e012&quot;;}
+.glyphicon-ok:before{content:&quot;\e013&quot;;}
+.glyphicon-remove:before{content:&quot;\e014&quot;;}
+.glyphicon-zoom-in:before{content:&quot;\e015&quot;;}
+.glyphicon-zoom-out:before{content:&quot;\e016&quot;;}
+.glyphicon-off:before{content:&quot;\e017&quot;;}
+.glyphicon-signal:before{content:&quot;\e018&quot;;}
+.glyphicon-cog:before{content:&quot;\e019&quot;;}
+.glyphicon-trash:before{content:&quot;\e020&quot;;}
+.glyphicon-home:before{content:&quot;\e021&quot;;}
+.glyphicon-file:before{content:&quot;\e022&quot;;}
+.glyphicon-time:before{content:&quot;\e023&quot;;}
+.glyphicon-road:before{content:&quot;\e024&quot;;}
+.glyphicon-download-alt:before{content:&quot;\e025&quot;;}
+.glyphicon-download:before{content:&quot;\e026&quot;;}
+.glyphicon-upload:before{content:&quot;\e027&quot;;}
+.glyphicon-inbox:before{content:&quot;\e028&quot;;}
+.glyphicon-play-circle:before{content:&quot;\e029&quot;;}
+.glyphicon-repeat:before{content:&quot;\e030&quot;;}
+.glyphicon-refresh:before{content:&quot;\e031&quot;;}
+.glyphicon-list-alt:before{content:&quot;\e032&quot;;}
+.glyphicon-flag:before{content:&quot;\e034&quot;;}
+.glyphicon-headphones:before{content:&quot;\e035&quot;;}
+.glyphicon-volume-off:before{content:&quot;\e036&quot;;}
+.glyphicon-volume-down:before{content:&quot;\e037&quot;;}
+.glyphicon-volume-up:before{content:&quot;\e038&quot;;}
+.glyphicon-qrcode:before{content:&quot;\e039&quot;;}
+.glyphicon-barcode:before{content:&quot;\e040&quot;;}
+.glyphicon-tag:before{content:&quot;\e041&quot;;}
+.glyphicon-tags:before{content:&quot;\e042&quot;;}
+.glyphicon-book:before{content:&quot;\e043&quot;;}
+.glyphicon-print:before{content:&quot;\e045&quot;;}
+.glyphicon-font:before{content:&quot;\e047&quot;;}
+.glyphicon-bold:before{content:&quot;\e048&quot;;}
+.glyphicon-italic:before{content:&quot;\e049&quot;;}
+.glyphicon-text-height:before{content:&quot;\e050&quot;;}
+.glyphicon-text-width:before{content:&quot;\e051&quot;;}
+.glyphicon-align-left:before{content:&quot;\e052&quot;;}
+.glyphicon-align-center:before{content:&quot;\e053&quot;;}
+.glyphicon-align-right:before{content:&quot;\e054&quot;;}
+.glyphicon-align-justify:before{content:&quot;\e055&quot;;}
+.glyphicon-list:before{content:&quot;\e056&quot;;}
+.glyphicon-indent-left:before{content:&quot;\e057&quot;;}
+.glyphicon-indent-right:before{content:&quot;\e058&quot;;}
+.glyphicon-facetime-video:before{content:&quot;\e059&quot;;}
+.glyphicon-picture:before{content:&quot;\e060&quot;;}
+.glyphicon-map-marker:before{content:&quot;\e062&quot;;}
+.glyphicon-adjust:before{content:&quot;\e063&quot;;}
+.glyphicon-tint:before{content:&quot;\e064&quot;;}
+.glyphicon-edit:before{content:&quot;\e065&quot;;}
+.glyphicon-share:before{content:&quot;\e066&quot;;}
+.glyphicon-check:before{content:&quot;\e067&quot;;}
+.glyphicon-move:before{content:&quot;\e068&quot;;}
+.glyphicon-step-backward:before{content:&quot;\e069&quot;;}
+.glyphicon-fast-backward:before{content:&quot;\e070&quot;;}
+.glyphicon-backward:before{content:&quot;\e071&quot;;}
+.glyphicon-play:before{content:&quot;\e072&quot;;}
+.glyphicon-pause:before{content:&quot;\e073&quot;;}
+.glyphicon-stop:before{content:&quot;\e074&quot;;}
+.glyphicon-forward:before{content:&quot;\e075&quot;;}
+.glyphicon-fast-forward:before{content:&quot;\e076&quot;;}
+.glyphicon-step-forward:before{content:&quot;\e077&quot;;}
+.glyphicon-eject:before{content:&quot;\e078&quot;;}
+.glyphicon-chevron-left:before{content:&quot;\e079&quot;;}
+.glyphicon-chevron-right:before{content:&quot;\e080&quot;;}
+.glyphicon-plus-sign:before{content:&quot;\e081&quot;;}
+.glyphicon-minus-sign:before{content:&quot;\e082&quot;;}
+.glyphicon-remove-sign:before{content:&quot;\e083&quot;;}
+.glyphicon-ok-sign:before{content:&quot;\e084&quot;;}
+.glyphicon-question-sign:before{content:&quot;\e085&quot;;}
+.glyphicon-info-sign:before{content:&quot;\e086&quot;;}
+.glyphicon-screenshot:before{content:&quot;\e087&quot;;}
+.glyphicon-remove-circle:before{content:&quot;\e088&quot;;}
+.glyphicon-ok-circle:before{content:&quot;\e089&quot;;}
+.glyphicon-ban-circle:before{content:&quot;\e090&quot;;}
+.glyphicon-arrow-left:before{content:&quot;\e091&quot;;}
+.glyphicon-arrow-right:before{content:&quot;\e092&quot;;}
+.glyphicon-arrow-up:before{content:&quot;\e093&quot;;}
+.glyphicon-arrow-down:before{content:&quot;\e094&quot;;}
+.glyphicon-share-alt:before{content:&quot;\e095&quot;;}
+.glyphicon-resize-full:before{content:&quot;\e096&quot;;}
+.glyphicon-resize-small:before{content:&quot;\e097&quot;;}
+.glyphicon-exclamation-sign:before{content:&quot;\e101&quot;;}
+.glyphicon-gift:before{content:&quot;\e102&quot;;}
+.glyphicon-leaf:before{content:&quot;\e103&quot;;}
+.glyphicon-eye-open:before{content:&quot;\e105&quot;;}
+.glyphicon-eye-close:before{content:&quot;\e106&quot;;}
+.glyphicon-warning-sign:before{content:&quot;\e107&quot;;}
+.glyphicon-plane:before{content:&quot;\e108&quot;;}
+.glyphicon-random:before{content:&quot;\e110&quot;;}
+.glyphicon-comment:before{content:&quot;\e111&quot;;}
+.glyphicon-magnet:before{content:&quot;\e112&quot;;}
+.glyphicon-chevron-up:before{content:&quot;\e113&quot;;}
+.glyphicon-chevron-down:before{content:&quot;\e114&quot;;}
+.glyphicon-retweet:before{content:&quot;\e115&quot;;}
+.glyphicon-shopping-cart:before{content:&quot;\e116&quot;;}
+.glyphicon-folder-close:before{content:&quot;\e117&quot;;}
+.glyphicon-folder-open:before{content:&quot;\e118&quot;;}
+.glyphicon-resize-vertical:before{content:&quot;\e119&quot;;}
+.glyphicon-resize-horizontal:before{content:&quot;\e120&quot;;}
+.glyphicon-hdd:before{content:&quot;\e121&quot;;}
+.glyphicon-bullhorn:before{content:&quot;\e122&quot;;}
+.glyphicon-certificate:before{content:&quot;\e124&quot;;}
+.glyphicon-thumbs-up:before{content:&quot;\e125&quot;;}
+.glyphicon-thumbs-down:before{content:&quot;\e126&quot;;}
+.glyphicon-hand-right:before{content:&quot;\e127&quot;;}
+.glyphicon-hand-left:before{content:&quot;\e128&quot;;}
+.glyphicon-hand-up:before{content:&quot;\e129&quot;;}
+.glyphicon-hand-down:before{content:&quot;\e130&quot;;}
+.glyphicon-circle-arrow-right:before{content:&quot;\e131&quot;;}
+.glyphicon-circle-arrow-left:before{content:&quot;\e132&quot;;}
+.glyphicon-circle-arrow-up:before{content:&quot;\e133&quot;;}
+.glyphicon-circle-arrow-down:before{content:&quot;\e134&quot;;}
+.glyphicon-globe:before{content:&quot;\e135&quot;;}
+.glyphicon-tasks:before{content:&quot;\e137&quot;;}
+.glyphicon-filter:before{content:&quot;\e138&quot;;}
+.glyphicon-fullscreen:before{content:&quot;\e140&quot;;}
+.glyphicon-dashboard:before{content:&quot;\e141&quot;;}
+.glyphicon-heart-empty:before{content:&quot;\e143&quot;;}
+.glyphicon-link:before{content:&quot;\e144&quot;;}
+.glyphicon-phone:before{content:&quot;\e145&quot;;}
+.glyphicon-usd:before{content:&quot;\e148&quot;;}
+.glyphicon-gbp:before{content:&quot;\e149&quot;;}
+.glyphicon-sort:before{content:&quot;\e150&quot;;}
+.glyphicon-sort-by-alphabet:before{content:&quot;\e151&quot;;}
+.glyphicon-sort-by-alphabet-alt:before{content:&quot;\e152&quot;;}
+.glyphicon-sort-by-order:before{content:&quot;\e153&quot;;}
+.glyphicon-sort-by-order-alt:before{content:&quot;\e154&quot;;}
+.glyphicon-sort-by-attributes:before{content:&quot;\e155&quot;;}
+.glyphicon-sort-by-attributes-alt:before{content:&quot;\e156&quot;;}
+.glyphicon-unchecked:before{content:&quot;\e157&quot;;}
+.glyphicon-expand:before{content:&quot;\e158&quot;;}
+.glyphicon-collapse-down:before{content:&quot;\e159&quot;;}
+.glyphicon-collapse-up:before{content:&quot;\e160&quot;;}
+.glyphicon-log-in:before{content:&quot;\e161&quot;;}
+.glyphicon-flash:before{content:&quot;\e162&quot;;}
+.glyphicon-log-out:before{content:&quot;\e163&quot;;}
+.glyphicon-new-window:before{content:&quot;\e164&quot;;}
+.glyphicon-record:before{content:&quot;\e165&quot;;}
+.glyphicon-save:before{content:&quot;\e166&quot;;}
+.glyphicon-open:before{content:&quot;\e167&quot;;}
+.glyphicon-saved:before{content:&quot;\e168&quot;;}
+.glyphicon-import:before{content:&quot;\e169&quot;;}
+.glyphicon-export:before{content:&quot;\e170&quot;;}
+.glyphicon-send:before{content:&quot;\e171&quot;;}
+.glyphicon-floppy-disk:before{content:&quot;\e172&quot;;}
+.glyphicon-floppy-saved:before{content:&quot;\e173&quot;;}
+.glyphicon-floppy-remove:before{content:&quot;\e174&quot;;}
+.glyphicon-floppy-save:before{content:&quot;\e175&quot;;}
+.glyphicon-floppy-open:before{content:&quot;\e176&quot;;}
+.glyphicon-credit-card:before{content:&quot;\e177&quot;;}
+.glyphicon-transfer:before{content:&quot;\e178&quot;;}
+.glyphicon-cutlery:before{content:&quot;\e179&quot;;}
+.glyphicon-header:before{content:&quot;\e180&quot;;}
+.glyphicon-compressed:before{content:&quot;\e181&quot;;}
+.glyphicon-earphone:before{content:&quot;\e182&quot;;}
+.glyphicon-phone-alt:before{content:&quot;\e183&quot;;}
+.glyphicon-tower:before{content:&quot;\e184&quot;;}
+.glyphicon-stats:before{content:&quot;\e185&quot;;}
+.glyphicon-sd-video:before{content:&quot;\e186&quot;;}
+.glyphicon-hd-video:before{content:&quot;\e187&quot;;}
+.glyphicon-subtitles:before{content:&quot;\e188&quot;;}
+.glyphicon-sound-stereo:before{content:&quot;\e189&quot;;}
+.glyphicon-sound-dolby:before{content:&quot;\e190&quot;;}
+.glyphicon-sound-5-1:before{content:&quot;\e191&quot;;}
+.glyphicon-sound-6-1:before{content:&quot;\e192&quot;;}
+.glyphicon-sound-7-1:before{content:&quot;\e193&quot;;}
+.glyphicon-copyright-mark:before{content:&quot;\e194&quot;;}
+.glyphicon-registration-mark:before{content:&quot;\e195&quot;;}
+.glyphicon-cloud-download:before{content:&quot;\e197&quot;;}
+.glyphicon-cloud-upload:before{content:&quot;\e198&quot;;}
+.glyphicon-tree-conifer:before{content:&quot;\e199&quot;;}
+.glyphicon-tree-deciduous:before{content:&quot;\e200&quot;;}
+.glyphicon-briefcase:before{content:&quot;\1f4bc&quot;;}
+.glyphicon-calendar:before{content:&quot;\1f4c5&quot;;}
+.glyphicon-pushpin:before{content:&quot;\1f4cc&quot;;}
+.glyphicon-paperclip:before{content:&quot;\1f4ce&quot;;}
+.glyphicon-camera:before{content:&quot;\1f4f7&quot;;}
+.glyphicon-lock:before{content:&quot;\1f512&quot;;}
+.glyphicon-bell:before{content:&quot;\1f514&quot;;}
+.glyphicon-bookmark:before{content:&quot;\1f516&quot;;}
+.glyphicon-fire:before{content:&quot;\1f525&quot;;}
+.glyphicon-wrench:before{content:&quot;\1f527&quot;;}
+&lt;/style&gt;
+
             &lt;script&gt;
                 L_NO_TOUCH = false;
                 L_DISABLE_3D = false;
             &lt;/script&gt;
 
 
-    &lt;script src=&quot;https://cdn.jsdelivr.net/npm/leaflet-tag-filter-button/src/leaflet-tag-filter-button.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;https://cdn.jsdelivr.net/npm/leaflet-tag-filter-button@0.0.5/src/leaflet-tag-filter-button.js&quot;&gt;&lt;/script&gt;
     &lt;script src=&quot;https://cdn.jsdelivr.net/npm/leaflet-easybutton@2/src/easy-button.js&quot;&gt;&lt;/script&gt;
-    &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/leaflet-tag-filter-button/src/leaflet-tag-filter-button.css&quot;/&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/leaflet-tag-filter-button@0.0.5/src/leaflet-tag-filter-button.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/leaflet-easybutton@2/src/easy-button.css&quot;/&gt;
     &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/css-ripple-effect@1.0.5/dist/ripple.min.css&quot;/&gt;
 
@@ -653,14 +868,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_a5dc2a2ae71e493c7e1ed69e3882c0f2&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_fb8b989e78ec5aa6c28dbbcb85e4e74a&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_a5dc2a2ae71e493c7e1ed69e3882c0f2 = L.map(
-                &quot;map_a5dc2a2ae71e493c7e1ed69e3882c0f2&quot;,
+            var map_fb8b989e78ec5aa6c28dbbcb85e4e74a = L.map(
+                &quot;map_fb8b989e78ec5aa6c28dbbcb85e4e74a&quot;,
                 {
                     center: [48.0, 5.0],
                     crs: L.CRS.EPSG3857,
@@ -677,7 +892,7 @@
 
 
 
-            var tile_layer_cbf7ec4122256312f6f767e1d71c4066 = L.tileLayer(
+            var tile_layer_2fd2bf1d0507908e4f18eca1767ae061 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -694,1010 +909,1010 @@
             );
 
 
-            tile_layer_cbf7ec4122256312f6f767e1d71c4066.addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            tile_layer_2fd2bf1d0507908e4f18eca1767ae061.addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_a3c6f6559ae6f83e08bc8fff2b3facec = L.marker(
-                [48.11582123327482, 6.2619537807898],
+            var marker_7c12761fa5174b65ac2bd710e8c52020 = L.marker(
+                [49.014006960795186, 6.267296747747998],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_55e0fab73ba515b553bc428b2542f5dc = L.marker(
+                [49.027604285687154, 5.651228299217834],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_b283f8cbdade50293ebddd36b99f37cb = L.marker(
+                [47.809635109906786, 5.0120307295853],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_f28b62177096342ef8e6601b6a0698a4 = L.marker(
+                [48.89814927222533, 5.2328474393920965],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_1338d8239c0614ac97fb7bbe3bf3bd80 = L.marker(
-                [49.13727696764688, 4.423067414092013],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_08454658c8c7fcaf03604fbf879edbd1 = L.marker(
-                [48.17832550819754, 4.742156525006672],
+            var marker_fccecebeea8d8437a953469a1fa82166 = L.marker(
+                [48.28836894626155, 5.721268846341359],
                 {
   &quot;tags&quot;: [
 &quot;category5&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_7165837e9ecc9f1c4b312a4f1a4498a3 = L.marker(
-                [46.6396662304273, 4.590443125663752],
+            var marker_ee4497d91bd09ab3d4c7d36b49d1dca5 = L.marker(
+                [48.2897187331692, 4.205595379296782],
                 {
   &quot;tags&quot;: [
-&quot;category5&quot;,
+&quot;category4&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_65e3c09b1958fe2495db52afa041e8d9 = L.marker(
-                [46.745200688179, 5.256884040418662],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_f6684da18c4e4913f4143445819f03c3 = L.marker(
-                [47.19969290456123, 3.3587602767244396],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_d928e447c2dc433de4a82b033f2e35ae = L.marker(
-                [47.001987964686094, 5.220822231530795],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_39e4bb27085c2f98e7ac166fc886ba48 = L.marker(
-                [48.76150658649735, 6.0886791794512245],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_20b5cb84644cdf0a244252c0c1090753 = L.marker(
-                [49.17662147717395, 4.853643880137102],
+            var marker_e1f2f1aaadeb343df76fcf662758c294 = L.marker(
+                [48.41523748162637, 4.979088935990439],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_769b232f55ab0d93c87f2d8e05575029 = L.marker(
-                [48.39794807632414, 4.950929442975391],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_f847a628b58d907437ef2e22e84ca458 = L.marker(
-                [46.39130563596548, 7.860497428697035],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_5a06004177f9daab79b101eec0913b54 = L.marker(
-                [48.83748537970787, 5.957635146659058],
+            var marker_8e7011fd897dc68b36a2720c83f59195 = L.marker(
+                [48.81473017540165, 4.655976144661909],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_1e0b9d44c7efb241c174a9aac0852641 = L.marker(
-                [48.82601741367284, 4.379090924467048],
+            var marker_e109ab0d4e2d017eb505cd0b0ab7b45c = L.marker(
+                [46.92733587596845, 5.70953321347997],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_09559f54f3561408e144fa465bee16e2 = L.marker(
-                [46.33133133871606, 4.14829117956608],
+            var marker_b6ebcfa7ca82b5bccd0a871cd73ac77d = L.marker(
+                [48.433230064963794, 4.6903236868996645],
                 {
   &quot;tags&quot;: [
 &quot;category2&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_472d2ca8b4e1b9c1ee7a4dba729218c6 = L.marker(
-                [48.44087592927107, 4.767787089165766],
+            var marker_8642022097117b0b92c405121c1bcf6c = L.marker(
+                [47.702232778840965, 4.513522625226964],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_fda8800fcc0e9f4976795c9cae4dbb79 = L.marker(
+                [46.490916901871415, 4.782726690089468],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_f5f5f5ab9ace9e0ce359352625eecf64 = L.marker(
+                [47.37312684996571, 4.669865715360103],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_2ad3a31d5287b383f318bdf70e035e48 = L.marker(
+                [49.29827516490843, 5.142052448914041],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_0f26eb525c0f77cde1ce4d9ca1b8f9fa = L.marker(
+                [48.47266792181746, 3.6987722359368522],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_a5ad72d05cfa2623ba3061bff1997a4b = L.marker(
+                [48.73729351718278, 6.37535855618539],
                 {
   &quot;tags&quot;: [
 &quot;category4&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_d86113f956a475f19de3c23875331787 = L.marker(
-                [45.986672454431485, 5.817908170382488],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_515ee32066de743b3c2b6a4de28933a2 = L.marker(
-                [49.14372133382548, 5.745094633335487],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_df73f36f1f38e996468e4c54a753f4d7 = L.marker(
-                [47.42001817302618, 3.7839481114130384],
+            var marker_7df12cae416c90631739d9cab303064b = L.marker(
+                [46.730971450186296, 4.108552472333284],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_6fb327898673e312443e9d0ad03fb93a = L.marker(
-                [47.52234712709188, 6.009690479224133],
+            var marker_a7f2cbc785ea4ccce3bf07dee98732ad = L.marker(
+                [48.694974326699665, 5.353493023243385],
                 {
   &quot;tags&quot;: [
 &quot;category5&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_07cc1cddcf0f9b87f86c6fb2e18b5838 = L.marker(
-                [45.7910628306057, 6.8310819909153775],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_86b61ea281f5b044426c1705bbebd9b8 = L.marker(
-                [46.35297768376508, 5.587392070347706],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_8e95f8a130a8e31a53550cf0ba4da1d4 = L.marker(
-                [49.36293893472835, 3.533253439203989],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_a05e54e725471d2604263b18f4fb42fa = L.marker(
-                [48.75180654420096, 5.008514784795848],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_8a9ff62445f664b31d734ecdde4e8165 = L.marker(
-                [46.35982020704235, 5.676109417824593],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_6a85f414a1ebdf49ed61849104098dee = L.marker(
-                [49.826439704211076, 5.810929098369665],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_25fa6addc52fa8650b5ceb3761ce260a = L.marker(
-                [47.84262056510073, 5.340022768340312],
+            var marker_b434a6af8e2e35962acb6b6aba06d30e = L.marker(
+                [47.71708801488186, 5.3330714728677435],
                 {
   &quot;tags&quot;: [
 &quot;category4&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_408654d288127d4024be943c06626758 = L.marker(
-                [46.01964247731641, 4.56438177389362],
+            var marker_c360a42708cda5de0c4128a1519a4ed4 = L.marker(
+                [45.722136057956604, 5.062675720267627],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_958c71759e71317821e0d74fee628048 = L.marker(
+                [47.32841127828514, 4.422280667951524],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_cee68ddba60e3e67b4c33af8b880fc82 = L.marker(
+                [47.80940921131028, 5.105110241618837],
                 {
   &quot;tags&quot;: [
 &quot;category2&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_b8cb55a40eefcc3dc951cf78835ca6b1 = L.marker(
-                [47.654087253750504, 4.651477521253657],
+            var marker_487341a34564495d05628affe5ae5996 = L.marker(
+                [47.52467314976868, 3.020934689206716],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_2aa45fd2ba94134a2d4c1e7f209af6b5 = L.marker(
+                [50.38478077235438, 4.430894511085418],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_072e53e544f521a955f6abf06ef8e341 = L.marker(
+                [49.59583219847747, 5.72809610210653],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_105d1d59141b86ea22e69ba897b0931a = L.marker(
+                [48.27248302622879, 4.831975394095252],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_12b200ea9a0a12bc1e86673d1e274684 = L.marker(
+                [49.6394557681926, 4.1759774750844],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_f1fde8f4ac85a5229c7d3599976bb67f = L.marker(
+                [46.498052313186136, 4.267949600381687],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_d44c764e37133b2fb7821e816dd4c8c8 = L.marker(
+                [47.57056427944826, 4.379388253164831],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_467dab5b214b0cb7eeaf104f06512ca6 = L.marker(
+                [46.765492431707074, 5.326553816851248],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_dbd330f3cb3344da504b380926fb9ce4 = L.marker(
+                [45.82064049473568, 6.153350948583225],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_f3f8c137453371b4df730d0475a1130f = L.marker(
+                [48.658545425883, 5.6551363551562766],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_63f88c9e46acee756c88f5d60c7c826a = L.marker(
+                [49.28964279076159, 3.650867058200999],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_775e7455ae36dfc50f65e2972da6fdc0 = L.marker(
+                [48.34682716638681, 5.994781140507532],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_993ed2b02a49bed9d5735f4957c6703f = L.marker(
+                [48.08811360452208, 7.550375504697033],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_583a3fa5579a8449f936a4bd1f48612c = L.marker(
+                [47.501963995653895, 6.003483392869288],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_7f72d19a31ce70b50a23a1e076fdc929 = L.marker(
+                [48.561152567328506, 4.645264620851371],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_f805498c90322ec1648ff5f8cbbe727d = L.marker(
+                [49.19876601516935, 6.445883795113848],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_35ee78b15b771e6271e16e17e47b2038 = L.marker(
+                [46.059762915892755, 3.5184505356244706],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_1293a0d47ffc6c2292e22fed66e67282 = L.marker(
-                [47.54241130456647, 6.002985774171037],
+            var marker_a981370b575c430be9c85818d1fd6931 = L.marker(
+                [48.05360554568499, 6.340087525653368],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_9af19a709b609a758b9eeeaccd039f0a = L.marker(
-                [48.19434896505988, 6.7047556583782875],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_5f58c1be88c11cee76c7fd8d808cb107 = L.marker(
-                [48.185006123549336, 4.316545866406947],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_30ca455eb1e952f6ca5f8f1159b09f6d = L.marker(
-                [47.19757030082014, 4.762171704557862],
+            var marker_89f15dfa430ca293d1449253d5fe394f = L.marker(
+                [48.095846018484295, 4.406499852667587],
                 {
   &quot;tags&quot;: [
 &quot;category1&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_af2ce97758ca48682290af52b269b055 = L.marker(
-                [48.43349773608941, 4.677318590934904],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_cb0f97214c09976179d6599d0e1f23c8 = L.marker(
-                [49.97817011707486, 6.404489855444304],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_599657f1ac922fcb82c78fe9b6e30dfb = L.marker(
-                [49.37846074015206, 5.209199826123344],
+            var marker_509c08f41a79e81638d98ab98d4cf6b1 = L.marker(
+                [49.77646415589438, 6.1075367018271045],
                 {
   &quot;tags&quot;: [
 &quot;category1&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_2eb10385e6410df41ca36b904a6354f1 = L.marker(
-                [48.84517681499663, 4.112939186185514],
+            var marker_3a45e78e057790c7f56c7ee7aaa547de = L.marker(
+                [48.805107899782165, 4.803873877562279],
                 {
   &quot;tags&quot;: [
-&quot;category5&quot;,
+&quot;category4&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_200d11d68b78f53bd747370b2ae03f8a = L.marker(
-                [45.88842783989762, 2.7585988841231996],
+            var marker_3e203f6919204c4f5674cb942993e526 = L.marker(
+                [46.26467537013715, 3.595622705526574],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_bd3dd8c87d41d6f998c29c7570191872 = L.marker(
-                [46.82973622287253, 4.197939238946031],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_7faf2b40e6c4ba2ff21ed201c7f2316a = L.marker(
-                [45.259690249463084, 4.856459859699074],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_f9305c9b154d3b5df67fab198af7dbed = L.marker(
-                [47.85628301757278, 5.515673039893805],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_20fdc1d4df9e20d923cab8f285a7f6b5 = L.marker(
-                [47.480743609551205, 4.1001744166216465],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_d92d7e00c39ff07ca896665f71799102 = L.marker(
-                [46.554083784668755, 6.137069833887622],
+            var marker_a9df451ba8304b6e7aadd3819088737f = L.marker(
+                [49.57602068144673, 4.473275462809793],
                 {
   &quot;tags&quot;: [
 &quot;category5&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_10a51673aa62dbba13231bb7cd4fb119 = L.marker(
-                [47.70210037141891, 5.060572911468234],
+            var marker_d9de4c3081781a3b93efa6c234c3c024 = L.marker(
+                [47.11864176452612, 6.803008942102512],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_4f323d39a19b2e30b73c28d4115a2320 = L.marker(
+                [49.893628648616065, 4.593535901370936],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_dd2e6322213617f84e02c91be9cfb792 = L.marker(
+                [46.62005897604188, 5.191552824316924],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_11fae3e5ef716a0b28c2d7b7814d5b9d = L.marker(
+                [49.081988442990465, 7.388086481122574],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_6138205a482e280f819e03fb4c9e9b80 = L.marker(
+                [48.10238822453334, 5.079346311678684],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_27cee878ea4a3280a6bf80791a5616fa = L.marker(
+                [47.626116603050406, 5.984392724619005],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_db32083882ff161bbc69024ecd1b69e7 = L.marker(
+                [47.9513355922845, 5.009220986339716],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_2f148f1522b121372292cf2a4be255dd = L.marker(
+                [47.63381178145606, 5.88190126324132],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_944bc8eec2f00c67a1568951054a5bc6 = L.marker(
+                [47.63705582707783, 6.205194960005043],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_38621da02483c54934377c9ebc085733 = L.marker(
+                [47.06471035138442, 4.802433233579076],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_27cc83c25475c810a4904cbfaf22d62b = L.marker(
+                [46.38620752316956, 3.7736075320797395],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_e760b7e12c546809292fcf0ad1aae6ba = L.marker(
-                [48.20681133844512, 5.095135150114968],
+            var marker_8cf8dae3c135db48d5808d029cfaa279 = L.marker(
+                [46.49952086327513, 3.0456867513821777],
                 {
   &quot;tags&quot;: [
-&quot;category4&quot;,
+&quot;category5&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_e1ae0353fef0087c19d40648e0f7b8bb = L.marker(
-                [47.16230337321155, 3.8353919439849733],
+            var marker_3298073d770f3834d934f6ecc9b4a386 = L.marker(
+                [49.43086186889916, 5.182009242111816],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_607a7b22d45840c6cec57a0dee2db1b1 = L.marker(
+                [47.750773154248186, 5.96430590841506],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_8224dc4d2ff11c46ea354ef08e4f45fc = L.marker(
+                [47.92906026478824, 6.712102157646443],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_dd2d6f27c1fd550f31c873fc24318e23 = L.marker(
+                [47.945396172737354, 5.910942281725156],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_ea28ee2983170c0baea39e49800961ab = L.marker(
+                [48.23688758721293, 4.9236076833920315],
+                {
+  &quot;tags&quot;: [
+&quot;category2&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_df9eaa57688e53c244a8016323cb6266 = L.marker(
+                [46.63061021476023, 6.7636510743259635],
                 {
   &quot;tags&quot;: [
 &quot;category1&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_bf38cd9da7414709fc9751d791994e8e = L.marker(
-                [48.42423894069787, 1.8789840496750427],
+            var marker_4f8a9ec162e64b90e0533eceaf309bb3 = L.marker(
+                [46.748373389310366, 4.781421386897102],
                 {
   &quot;tags&quot;: [
-&quot;category2&quot;,
+&quot;category1&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_e1604e6d899824c3843b1574b1c01dcc = L.marker(
-                [48.39191883371021, 5.1565015538449925],
+            var marker_dd69678274a9404d944183df422d875b = L.marker(
+                [50.100891803209194, 5.5697528200429325],
                 {
   &quot;tags&quot;: [
-&quot;category2&quot;,
+&quot;category5&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_d9734e1ee3221b684e5e8711e1ca31a2 = L.marker(
-                [48.436281817389506, 5.148233971428656],
+            var marker_fcdc98cafc341f4093fa2162df1c21fa = L.marker(
+                [46.645903239180264, 5.3831647496514865],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_2f749fe9ddb35d25ce6a77de78963af1 = L.marker(
-                [48.57475756073966, 5.360292091013755],
+            var marker_6b79f74e14c54bf0e4f9158122c36435 = L.marker(
+                [48.36370614550883, 6.566415065167446],
                 {
   &quot;tags&quot;: [
 &quot;category4&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_74060d8634ee0e17554788866ebaf050 = L.marker(
-                [48.06956572826781, 6.30855328563023],
+            var marker_15869f60960137f448d6587eb374f47b = L.marker(
+                [46.34322117907695, 5.757829688498188],
                 {
   &quot;tags&quot;: [
 &quot;category1&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_f85bb8f541d96a0b006194c11d4ce1c3 = L.marker(
-                [48.48087920510312, 5.682585730299596],
+            var marker_cbe0149d3d16a5da3038fe75b8571846 = L.marker(
+                [46.95230165545429, 4.224130496479558],
                 {
   &quot;tags&quot;: [
-&quot;category2&quot;,
+&quot;category4&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_e5fa19eb682b04bbaaa6008c1fa697e5 = L.marker(
-                [48.27041425542972, 6.341065908339898],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_e87ab86c8f12d59bf626f18715ad5bcd = L.marker(
-                [48.19243781084552, 4.3750794602009515],
+            var marker_8c7fa6d9443a8dd2821a41bc1e272790 = L.marker(
+                [47.303216785020396, 5.343266954517091],
                 {
   &quot;tags&quot;: [
 &quot;category5&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_d83dc34af2a6d82131cb4d0eb1b6a32a = L.marker(
-                [46.20370853660805, 2.7041254061780644],
+            var marker_44194a9dc9829032389e8eb1978e6d03 = L.marker(
+                [46.46032243631175, 4.238060043490503],
                 {
   &quot;tags&quot;: [
 &quot;category3&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_f372cc7286e4057cebebd649788392c2 = L.marker(
-                [47.20349588805823, 4.0019952542528925],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_65a4a1e8380372b13b8e0374677667ce = L.marker(
-                [47.51957754833208, 3.9720077558180185],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_2791a7d0074c790891717d629678f268 = L.marker(
-                [46.49144493491016, 7.015730320257273],
+            var marker_9f702f074c38c6cc2a4a65b967899394 = L.marker(
+                [48.059155116070585, 2.820596767393236],
                 {
   &quot;tags&quot;: [
 &quot;category2&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_577fc8345371d421e304c332de93ce0c = L.marker(
-                [49.92791457248402, 5.096847756665458],
+            var marker_bd63b77955c4f50c35b2376943694efe = L.marker(
+                [46.80968907411578, 4.2759214779715355],
                 {
   &quot;tags&quot;: [
-&quot;category1&quot;,
+&quot;category5&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_426080d2bd43eb40309cceb05057fded = L.marker(
-                [47.31339584589741, 3.2083912462729223],
+            var marker_e230f0baf64604b61188778575565555 = L.marker(
+                [47.1903629542071, 4.163036069263135],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_fcb8f696cb91a8ba548f4d2c6b19cf3b = L.marker(
+                [47.9852870620167, 6.214009306665848],
+                {
+  &quot;tags&quot;: [
+&quot;category3&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_d912a0a40cd5557f590ec6ff3c9b9a3c = L.marker(
+                [46.89021623943548, 4.516773260770531],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_e02a392f57cbcc1511f626338522c165 = L.marker(
+                [47.16420741888302, 3.470068789242048],
                 {
   &quot;tags&quot;: [
 &quot;category2&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_65ba09c7f9a708f151b12baf869c4d1c = L.marker(
-                [48.66450148766886, 7.34620847925283],
+            var marker_2c5b3285b27162ac9dac175dd659ff82 = L.marker(
+                [48.79210728763268, 4.210925307877341],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_47778ec1c6691ba3d9634ef08c7b0a08 = L.marker(
+                [47.900303047184394, 5.493968799559239],
+                {
+  &quot;tags&quot;: [
+&quot;category3&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_6eec1a4fc2c91e32ebe2b8b410b2217c = L.marker(
+                [49.27858684038343, 5.896256638071547],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_d9223c7810ed622571944d4533baa5e2 = L.marker(
+                [48.504104471218874, 6.619875124003462],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_60e11891acfcbb32e5523ba6063fb9e6 = L.marker(
+                [47.68770222157369, 6.2003751030496765],
+                {
+  &quot;tags&quot;: [
+&quot;category1&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_44b1a2dbc5eebb4a5cd2a09c0f9e485d = L.marker(
+                [47.051896049854285, 3.906746266441041],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_f2a302678f35af37ca7dcfd3ec3dcc0d = L.marker(
+                [46.44571784602103, 5.251130938582414],
                 {
   &quot;tags&quot;: [
 &quot;category2&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_2d2406a17c28da76ad37912679f0e6d3 = L.marker(
-                [48.881987292989464, 5.546407510704351],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_e8d68f0d6219ec17b93a73351374ed90 = L.marker(
-                [48.58467121817984, 5.661152704443648],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_158b6cfcbdc80ca004ce6f1d993b106b = L.marker(
-                [48.0522149882386, 5.504479695964623],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_20ce7b749caff82934860f30c1ce60cf = L.marker(
-                [47.423887968860704, 3.906053471552309],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_f371c9e91e1063ce64a66de947d1d51e = L.marker(
-                [47.240349432238254, 5.416997030223996],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_fe6c7b603c3aff8bc014f98275b76ac6 = L.marker(
-                [48.900318242064486, 4.760056927794615],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_9c4328a535eb08dc2cba8bee060f4699 = L.marker(
-                [47.56396761560708, 3.698309064015628],
-                {
-  &quot;tags&quot;: [
-&quot;category1&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_4646cd92179a66a03152063dbefb0342 = L.marker(
-                [46.85734441556415, 5.142142287783775],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_1f84a8e9acd39a780e112ac49e2fead2 = L.marker(
-                [48.093723988055764, 4.717148725093122],
+            var marker_59f883d4b854cd1a03206403ba8d01ae = L.marker(
+                [47.98401833020986, 5.764721964281751],
                 {
   &quot;tags&quot;: [
 &quot;category2&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_230665e1d7b8e03a308a9b93fcf34c36 = L.marker(
-                [48.78782333699514, 4.515020287888384],
+            var marker_da2e41fb9fa15cb86bc1bbbf09de870c = L.marker(
+                [47.52984104331578, 4.920790730908799],
                 {
   &quot;tags&quot;: [
 &quot;category5&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_a282efef261ea1f93a89310908102cc4 = L.marker(
-                [47.86663021124804, 5.709853050504064],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_56f4e46d80cde5eecaf253b2d1fcf622 = L.marker(
-                [47.48840509978457, 5.732767275598578],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_6aad9681c6ca9bbf30f2fc3ea24e80bb = L.marker(
-                [47.36095234132457, 5.737226449931902],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_de7f81e72da462b800bb0e6af2d642db = L.marker(
-                [47.11750573830443, 6.093666937133595],
-                {
-  &quot;tags&quot;: [
-&quot;category2&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_a8c8a72632d98b4cd8374ea1ff7700fd = L.marker(
-                [48.200261513706906, 4.195652956654693],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_d759afa72076bf0ff19bd4054f3470fe = L.marker(
-                [47.54454768240841, 5.349139968116022],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_4f9c3bc5f4ccd31fb89abcb8e7fc0068 = L.marker(
-                [47.93807522698066, 6.1923773966803575],
-                {
-  &quot;tags&quot;: [
-&quot;category3&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_2055d6251c04531599419dfc3928ac4e = L.marker(
-                [48.49746427535227, 3.699704623561748],
+            var marker_4ff0d89f334e67feca637b91cd7cfbb9 = L.marker(
+                [47.96867251619815, 4.784860739944671],
                 {
   &quot;tags&quot;: [
 &quot;category1&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_f3f7abf736165f2951548ada6cc9a263 = L.marker(
-                [46.38689630417922, 6.0563816088532345],
+            var marker_9c4c12198a243cd5cd5dca3025126b7f = L.marker(
+                [47.21174374769991, 4.723755363151262],
+                {
+  &quot;tags&quot;: [
+&quot;category3&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_3030bfc0b1825a09c1568956488b7c79 = L.marker(
+                [47.597762774834166, 6.529174067817523],
                 {
   &quot;tags&quot;: [
 &quot;category5&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_4510eda29829510a275357442f074825 = L.marker(
-                [47.82132219728426, 4.6795283663219385],
+            var marker_0c773a9b927b5e7f34af721a55ef4212 = L.marker(
+                [47.57980026974599, 6.657649322185486],
+                {
+  &quot;tags&quot;: [
+&quot;category4&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_5e334bba6eb4097d90b268726e5ac1cf = L.marker(
+                [48.04352826746871, 6.017761492898536],
+                {
+  &quot;tags&quot;: [
+&quot;category5&quot;,
+],
+}
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
+
+
+            var marker_bdc40b3e01ae3d66a9ffa702c838d91c = L.marker(
+                [47.63777553946119, 5.523851131573706],
                 {
   &quot;tags&quot;: [
 &quot;category1&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_041eb2fcf8a43f1b39438a4850e40849 = L.marker(
-                [49.96911105765193, 4.412361211696519],
+            var marker_6f01e71b0df4d8aafcb8777b57051b0c = L.marker(
+                [50.452597317424384, 3.6905610362231336],
                 {
   &quot;tags&quot;: [
-&quot;category5&quot;,
+&quot;category2&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_f04133a5773a2ce82485aa6bbcc6dcfe = L.marker(
-                [47.2045736044454, 3.8248447295509025],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_87803e595e33f167f46180f4efd6addb = L.marker(
-                [48.08290392534292, 4.5067238456521705],
-                {
-  &quot;tags&quot;: [
-&quot;category3&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_97b6d1f89505385041b6b459c7356b8d = L.marker(
-                [47.02859566263246, 4.534327000097836],
+            var marker_fcc788dfe9ddaac4964d63124785a584 = L.marker(
+                [48.69961235827136, 6.0819972183781505],
                 {
   &quot;tags&quot;: [
 &quot;category4&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_370ba696f5fdabc207b5437835a9a63f = L.marker(
-                [47.77567672669729, 3.663485778300611],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_9494010842c96430740ac683b6509879 = L.marker(
-                [47.856804286691364, 3.0262751092288642],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_559c9128b4d6c2154b6cac556f94f1a9 = L.marker(
-                [48.093833399109805, 7.000478636002535],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_4ef182dbb2696e4f88bb80c793b726f0 = L.marker(
-                [48.434775841726726, 3.536594129856243],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_d2a4df9d988d4ff9843e4a74feb42731 = L.marker(
-                [49.44442210412264, 5.1220040136881995],
-                {
-  &quot;tags&quot;: [
-&quot;category3&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_b721dca9286bc6e10f084e85fbb7f2d5 = L.marker(
-                [48.37440265045093, 4.655155140840756],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_7dc76f70e644111f3563b5dfdc39f6df = L.marker(
-                [49.66309156260039, 5.397983537048992],
-                {
-  &quot;tags&quot;: [
-&quot;category3&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_28483fdeadd3d5b9bed15a9d7e46a1dc = L.marker(
-                [47.67499203734287, 6.674261097294388],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_314062f407f8c66f9fd5909960d22dab = L.marker(
-                [47.21564024892014, 5.551206348553817],
-                {
-  &quot;tags&quot;: [
-&quot;category4&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_a321b52149bbf2f7956c3358d02cc65c = L.marker(
-                [47.02290551028582, 5.367825136546997],
+            var marker_2900b679aa1f89e3e84834da9b82d562 = L.marker(
+                [49.214421158724974, 6.020057711519548],
                 {
   &quot;tags&quot;: [
 &quot;category1&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_a6c203f7d8483061e97ec822bc030a47 = L.marker(
-                [46.71103688295307, 5.823068318835301],
+            var marker_8925eaa87b4d8e999a29cea267e6d33b = L.marker(
+                [48.67314610942046, 6.550836055901554],
                 {
   &quot;tags&quot;: [
-&quot;category3&quot;,
+&quot;category2&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_087fbe33f6f99e4927a106ce6b8a64ae = L.marker(
-                [50.028144865477785, 4.734527232619389],
+            var marker_71bb08488cfe20dd7bc628e815b62261 = L.marker(
+                [48.24618391698214, 4.701951279117273],
                 {
   &quot;tags&quot;: [
-&quot;category5&quot;,
+&quot;category2&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_f44bcb4686dc45b1f7f05c70e3cfa165 = L.marker(
-                [49.118969740341846, 7.023826985509535],
+            var marker_9d9758b2e779e4464272d236ac29276d = L.marker(
+                [46.493685130469004, 4.885802089620252],
                 {
   &quot;tags&quot;: [
-&quot;category3&quot;,
+&quot;category1&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_a0f93078655fd94ea2993d52e8ff4c05 = L.marker(
-                [47.821660865467265, 5.889164838625723],
-                {
-  &quot;tags&quot;: [
-&quot;category5&quot;,
-],
-}
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
-
-
-            var marker_05935a160c85ea22d81fc70d25690f4f = L.marker(
-                [48.56423736080163, 4.918688147232351],
+            var marker_ea982b0861e34766ba1a2f45c5112cbb = L.marker(
+                [48.69460681632508, 5.398978568796552],
                 {
   &quot;tags&quot;: [
 &quot;category4&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var marker_18b8e98b27ddff0a2445e6720076f490 = L.marker(
-                [50.08421745472257, 4.165213830150463],
+            var marker_8169ba7f5e6ab86b7c60ecd20ae98e05 = L.marker(
+                [47.33667513687369, 3.922398523313454],
                 {
   &quot;tags&quot;: [
-&quot;category3&quot;,
+&quot;category4&quot;,
 ],
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 
-            var tag_filter_button_1cb77ff66e689783887f6c63ab82e6c7 = L.control.tagFilterButton(
+            var tag_filter_button_e71e52eee665aa164ee892a6005c4080 = L.control.tagFilterButton(
                 {
   &quot;data&quot;: [
 &quot;category1&quot;,
@@ -1711,7 +1926,7 @@
   &quot;filterOnEveryClick&quot;: true,
   &quot;openPopupOnHover&quot;: false,
 }
-            ).addTo(map_a5dc2a2ae71e493c7e1ed69e3882c0f2);
+            ).addTo(map_fb8b989e78ec5aa6c28dbbcb85e4e74a);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -1753,7 +1968,7 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1779,8 +1994,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1788,7 +2003,7 @@
     <div class="footer-items__start">
       
         <div class="footer-item"><!-- This will display the version of the docs -->
-Folium version 0.1.dev2209+gb40203431</div>
+Folium version 0.1.dev2351+g9e7e8b169</div>
       
         <div class="footer-item">
 
@@ -1810,7 +2025,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
 </p></div>
       
     </div>
@@ -1822,7 +2037,7 @@ Folium version 0.1.dev2209+gb40203431</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
 </p></div>
       
     </div>
