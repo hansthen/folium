@@ -587,7 +587,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_5a41d54ae9023dd9e1e03e1a35bb988c {
+                #map_e0c4478cc5a2858e44a245b7e5e1bb6f {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -828,10 +828,10 @@
     &lt;script src=&quot;https://www.webglearth.com/v2/api.js&quot;&gt;&lt;/script&gt;
 
             &lt;style&gt;
-                #map_5a41d54ae9023dd9e1e03e1a35bb988c {
+                #map_e0c4478cc5a2858e44a245b7e5e1bb6f {
                     display: none !important;
                 }
-                #webgl-earth-web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec {
+                #webgl-earth-web_gl_earth_4388f83734207d24034289bcfa8abab3 {
                     height: 600px;
                     width: 100%;
                     position: relative;
@@ -858,14 +858,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_5a41d54ae9023dd9e1e03e1a35bb988c&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_e0c4478cc5a2858e44a245b7e5e1bb6f&quot; &gt;&lt;/div&gt;
 
 
             &lt;div style=&quot;position: relative;&quot;&gt;
-                &lt;div id=&quot;webgl-earth-web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec&quot;&gt;&lt;/div&gt;
+                &lt;div id=&quot;webgl-earth-web_gl_earth_4388f83734207d24034289bcfa8abab3&quot;&gt;&lt;/div&gt;
                 &lt;button
                     class=&quot;webgl-earth-reset-btn&quot;
-                    onclick=&quot;web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec.setView(
+                    onclick=&quot;web_gl_earth_4388f83734207d24034289bcfa8abab3.setView(
                         [20.0, 0.0],
                         2
                     )&quot;
@@ -878,8 +878,8 @@
 &lt;script&gt;
 
 
-            var map_5a41d54ae9023dd9e1e03e1a35bb988c = L.map(
-                &quot;map_5a41d54ae9023dd9e1e03e1a35bb988c&quot;,
+            var map_e0c4478cc5a2858e44a245b7e5e1bb6f = L.map(
+                &quot;map_e0c4478cc5a2858e44a245b7e5e1bb6f&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -896,7 +896,7 @@
 
 
 
-            var tile_layer_19b93dbf15db835431f33dc505377d7f = L.tileLayer(
+            var tile_layer_987e12d5699c9dc06776ea84d5cd4973 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -913,11 +913,11 @@
             );
 
 
-            tile_layer_19b93dbf15db835431f33dc505377d7f.addTo(map_5a41d54ae9023dd9e1e03e1a35bb988c);
+            tile_layer_987e12d5699c9dc06776ea84d5cd4973.addTo(map_e0c4478cc5a2858e44a245b7e5e1bb6f);
 
 
-            var web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec = WE.map(
-                &#x27;webgl-earth-web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec&#x27;,
+            var web_gl_earth_4388f83734207d24034289bcfa8abab3 = WE.map(
+                &#x27;webgl-earth-web_gl_earth_4388f83734207d24034289bcfa8abab3&#x27;,
                 {
   &quot;center&quot;: [
 20.0,
@@ -934,11 +934,11 @@
                     attribution: &#x27;&amp;copy; OpenStreetMap contributors&#x27;,
                     subdomains: [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]
                 }
-            ).addTo(web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec);
+            ).addTo(web_gl_earth_4388f83734207d24034289bcfa8abab3);
 
             // Block right-click tilt
             (function() {
-                var container = document.getElementById(&#x27;webgl-earth-web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec&#x27;);
+                var container = document.getElementById(&#x27;webgl-earth-web_gl_earth_4388f83734207d24034289bcfa8abab3&#x27;);
                 container.addEventListener(&#x27;contextmenu&#x27;, function(e) {
                     e.preventDefault();
                     e.stopPropagation();
@@ -952,27 +952,27 @@
             })();
 
 
-            var web_gl_earth_marker_a9a25b680b5e2469d718233821ea239f = WE.marker(
+            var web_gl_earth_marker_ba6db01286511e03d5c442c9638ad7df = WE.marker(
                 [48.8566, 2.3522]
-            ).addTo(web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec);
+            ).addTo(web_gl_earth_4388f83734207d24034289bcfa8abab3);
 
-            web_gl_earth_marker_a9a25b680b5e2469d718233821ea239f.bindPopup(&quot;Paris&quot;);
+            web_gl_earth_marker_ba6db01286511e03d5c442c9638ad7df.bindPopup(&quot;Paris&quot;);
 
 
 
-            var web_gl_earth_marker_22802c705fa553a26a0bb988b022695b = WE.marker(
+            var web_gl_earth_marker_90f70e3825508d3811513deb649069e2 = WE.marker(
                 [35.6762, 139.6503]
-            ).addTo(web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec);
+            ).addTo(web_gl_earth_4388f83734207d24034289bcfa8abab3);
 
-            web_gl_earth_marker_22802c705fa553a26a0bb988b022695b.bindPopup(&quot;Tokyo&quot;);
+            web_gl_earth_marker_90f70e3825508d3811513deb649069e2.bindPopup(&quot;Tokyo&quot;);
 
 
 
-            var web_gl_earth_marker_2c200370fde745f0fdd60354b3c208f4 = WE.marker(
+            var web_gl_earth_marker_3d52cc32cc40e3464faf9246f2e47a6a = WE.marker(
                 [40.7128, -74.006]
-            ).addTo(web_gl_earth_b42298bd8cba3756348bf46dcaa5cdec);
+            ).addTo(web_gl_earth_4388f83734207d24034289bcfa8abab3);
 
-            web_gl_earth_marker_2c200370fde745f0fdd60354b3c208f4.bindPopup(&quot;New York&quot;);
+            web_gl_earth_marker_3d52cc32cc40e3464faf9246f2e47a6a.bindPopup(&quot;New York&quot;);
 
 
 &lt;/script&gt;
@@ -1027,7 +1027,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_7fa31c80dc487a9e7ebacb88c3f76f22 {
+                #map_3e087e19ff9fa73a9da216c07ed4be82 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1268,10 +1268,10 @@
     &lt;script src=&quot;https://www.webglearth.com/v2/api.js&quot;&gt;&lt;/script&gt;
 
             &lt;style&gt;
-                #map_7fa31c80dc487a9e7ebacb88c3f76f22 {
+                #map_3e087e19ff9fa73a9da216c07ed4be82 {
                     display: none !important;
                 }
-                #webgl-earth-web_gl_earth_bdcc6b3911415a54fdeae036de1efb99 {
+                #webgl-earth-web_gl_earth_c11cc63a5ff707faa310ee240e850bc6 {
                     height: 600px;
                     width: 100%;
                     position: relative;
@@ -1298,14 +1298,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_7fa31c80dc487a9e7ebacb88c3f76f22&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_3e087e19ff9fa73a9da216c07ed4be82&quot; &gt;&lt;/div&gt;
 
 
             &lt;div style=&quot;position: relative;&quot;&gt;
-                &lt;div id=&quot;webgl-earth-web_gl_earth_bdcc6b3911415a54fdeae036de1efb99&quot;&gt;&lt;/div&gt;
+                &lt;div id=&quot;webgl-earth-web_gl_earth_c11cc63a5ff707faa310ee240e850bc6&quot;&gt;&lt;/div&gt;
                 &lt;button
                     class=&quot;webgl-earth-reset-btn&quot;
-                    onclick=&quot;web_gl_earth_bdcc6b3911415a54fdeae036de1efb99.setView(
+                    onclick=&quot;web_gl_earth_c11cc63a5ff707faa310ee240e850bc6.setView(
                         [20.0, 0.0],
                         2
                     )&quot;
@@ -1318,8 +1318,8 @@
 &lt;script&gt;
 
 
-            var map_7fa31c80dc487a9e7ebacb88c3f76f22 = L.map(
-                &quot;map_7fa31c80dc487a9e7ebacb88c3f76f22&quot;,
+            var map_3e087e19ff9fa73a9da216c07ed4be82 = L.map(
+                &quot;map_3e087e19ff9fa73a9da216c07ed4be82&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -1336,7 +1336,7 @@
 
 
 
-            var tile_layer_d6608641e03aacaaa7a552ebf69e523a = L.tileLayer(
+            var tile_layer_c62d693803c2abc94e2d7a1fe5df53ad = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1353,11 +1353,11 @@
             );
 
 
-            tile_layer_d6608641e03aacaaa7a552ebf69e523a.addTo(map_7fa31c80dc487a9e7ebacb88c3f76f22);
+            tile_layer_c62d693803c2abc94e2d7a1fe5df53ad.addTo(map_3e087e19ff9fa73a9da216c07ed4be82);
 
 
-            var web_gl_earth_bdcc6b3911415a54fdeae036de1efb99 = WE.map(
-                &#x27;webgl-earth-web_gl_earth_bdcc6b3911415a54fdeae036de1efb99&#x27;,
+            var web_gl_earth_c11cc63a5ff707faa310ee240e850bc6 = WE.map(
+                &#x27;webgl-earth-web_gl_earth_c11cc63a5ff707faa310ee240e850bc6&#x27;,
                 {
   &quot;center&quot;: [
 20.0,
@@ -1374,11 +1374,11 @@
                     attribution: &#x27;&amp;copy; OpenStreetMap contributors&#x27;,
                     subdomains: [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]
                 }
-            ).addTo(web_gl_earth_bdcc6b3911415a54fdeae036de1efb99);
+            ).addTo(web_gl_earth_c11cc63a5ff707faa310ee240e850bc6);
 
             // Block right-click tilt
             (function() {
-                var container = document.getElementById(&#x27;webgl-earth-web_gl_earth_bdcc6b3911415a54fdeae036de1efb99&#x27;);
+                var container = document.getElementById(&#x27;webgl-earth-web_gl_earth_c11cc63a5ff707faa310ee240e850bc6&#x27;);
                 container.addEventListener(&#x27;contextmenu&#x27;, function(e) {
                     e.preventDefault();
                     e.stopPropagation();
@@ -1392,7 +1392,7 @@
             })();
 
 
-            var web_gl_earth_tile_layer_1037ed79bfb203c31b5c6c8e27aa3245 = WE.tileLayer(
+            var web_gl_earth_tile_layer_ec5b285f898820388f85fd57a4ed6aae = WE.tileLayer(
                 &quot;https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;attribution&quot;: &quot;\u00a9 OpenStreetMap contributors&quot;,
@@ -1403,7 +1403,7 @@
 ],
   &quot;opacity&quot;: 0.5,
 }
-            ).addTo(web_gl_earth_bdcc6b3911415a54fdeae036de1efb99);
+            ).addTo(web_gl_earth_c11cc63a5ff707faa310ee240e850bc6);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -1471,7 +1471,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_9037000b01535bae57858fcd061eea90 {
+                #map_ed246ceb770b431d7c8ad49228d2e12b {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1712,10 +1712,10 @@
     &lt;script src=&quot;https://www.webglearth.com/v2/api.js&quot;&gt;&lt;/script&gt;
 
             &lt;style&gt;
-                #map_9037000b01535bae57858fcd061eea90 {
+                #map_ed246ceb770b431d7c8ad49228d2e12b {
                     display: none !important;
                 }
-                #webgl-earth-web_gl_earth_fce90aa5070f6924c4cddc5be6dc99ae {
+                #webgl-earth-web_gl_earth_f060e2272682b100c738769416c18851 {
                     height: 600px;
                     width: 100%;
                     position: relative;
@@ -1742,14 +1742,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_9037000b01535bae57858fcd061eea90&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_ed246ceb770b431d7c8ad49228d2e12b&quot; &gt;&lt;/div&gt;
 
 
             &lt;div style=&quot;position: relative;&quot;&gt;
-                &lt;div id=&quot;webgl-earth-web_gl_earth_fce90aa5070f6924c4cddc5be6dc99ae&quot;&gt;&lt;/div&gt;
+                &lt;div id=&quot;webgl-earth-web_gl_earth_f060e2272682b100c738769416c18851&quot;&gt;&lt;/div&gt;
                 &lt;button
                     class=&quot;webgl-earth-reset-btn&quot;
-                    onclick=&quot;web_gl_earth_fce90aa5070f6924c4cddc5be6dc99ae.setView(
+                    onclick=&quot;web_gl_earth_f060e2272682b100c738769416c18851.setView(
                         [0.0, 0.0],
                         1.8
                     )&quot;
@@ -1762,8 +1762,8 @@
 &lt;script&gt;
 
 
-            var map_9037000b01535bae57858fcd061eea90 = L.map(
-                &quot;map_9037000b01535bae57858fcd061eea90&quot;,
+            var map_ed246ceb770b431d7c8ad49228d2e12b = L.map(
+                &quot;map_ed246ceb770b431d7c8ad49228d2e12b&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -1780,7 +1780,7 @@
 
 
 
-            var tile_layer_88c1c79e961f6cd85ea4a6850f6671eb = L.tileLayer(
+            var tile_layer_eef4f043803447f3b5d7cdd4841b66b5 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1797,11 +1797,11 @@
             );
 
 
-            tile_layer_88c1c79e961f6cd85ea4a6850f6671eb.addTo(map_9037000b01535bae57858fcd061eea90);
+            tile_layer_eef4f043803447f3b5d7cdd4841b66b5.addTo(map_ed246ceb770b431d7c8ad49228d2e12b);
 
 
-            var web_gl_earth_fce90aa5070f6924c4cddc5be6dc99ae = WE.map(
-                &#x27;webgl-earth-web_gl_earth_fce90aa5070f6924c4cddc5be6dc99ae&#x27;,
+            var web_gl_earth_f060e2272682b100c738769416c18851 = WE.map(
+                &#x27;webgl-earth-web_gl_earth_f060e2272682b100c738769416c18851&#x27;,
                 {
   &quot;center&quot;: [
 0.0,
@@ -1818,11 +1818,11 @@
                     attribution: &#x27;&amp;copy; OpenStreetMap contributors&#x27;,
                     subdomains: [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]
                 }
-            ).addTo(web_gl_earth_fce90aa5070f6924c4cddc5be6dc99ae);
+            ).addTo(web_gl_earth_f060e2272682b100c738769416c18851);
 
             // Block right-click tilt
             (function() {
-                var container = document.getElementById(&#x27;webgl-earth-web_gl_earth_fce90aa5070f6924c4cddc5be6dc99ae&#x27;);
+                var container = document.getElementById(&#x27;webgl-earth-web_gl_earth_f060e2272682b100c738769416c18851&#x27;);
                 container.addEventListener(&#x27;contextmenu&#x27;, function(e) {
                     e.preventDefault();
                     e.stopPropagation();
@@ -1837,8 +1837,8 @@
 
 
             (function() {
-                var earth = web_gl_earth_fce90aa5070f6924c4cddc5be6dc99ae;
-                function web_gl_earth_realtime_b17a567baeb883bbe5ffde799cbfd111_update() {
+                var earth = web_gl_earth_f060e2272682b100c738769416c18851;
+                function web_gl_earth_realtime_eb980a2964e57035b54ed585fa663a98_update() {
                     fetch(&quot;https://api.wheretheiss.at/v1/satellites/25544&quot;)
                         .then(function(response) { return response.json(); })
                         .then(function(data) {
@@ -1862,8 +1862,8 @@
                             console.warn(&#x27;WebGLEarthRealtime error:&#x27;, err);
                         });
                 }
-                web_gl_earth_realtime_b17a567baeb883bbe5ffde799cbfd111_update();
-                setInterval(web_gl_earth_realtime_b17a567baeb883bbe5ffde799cbfd111_update, 3000);
+                web_gl_earth_realtime_eb980a2964e57035b54ed585fa663a98_update();
+                setInterval(web_gl_earth_realtime_eb980a2964e57035b54ed585fa663a98_update, 3000);
             })();
 
 &lt;/script&gt;
