@@ -25,19 +25,19 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+  
+  <link href="../../_static/styles/theme.css?digest=b2045a2756e7bc63a112" rel=stylesheet>
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=b2045a2756e7bc63a112" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/nbsphinx-code-cells.css?v=2aa19091" />
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=924e9346" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+  
+  <script defer src="../../_static/scripts/fontawesome.js?digest=b2045a2756e7bc63a112"></script>
+  
+  <link rel=preload as=script href="../../_static/scripts/bootstrap.js?digest=b2045a2756e7bc63a112">
+<link rel=preload as=script href="../../_static/scripts/pydata-sphinx-theme.js?digest=b2045a2756e7bc63a112">
 
     <script src="../../_static/documentation_options.js?v=6e567ace"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -47,7 +47,7 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user_guide/vector_layers/polyline';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.26.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://python-visualization.github.io/folium/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -84,7 +84,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
@@ -99,7 +100,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -150,15 +151,15 @@
     data-bs-toggle="dropdown"
     aria-haspopup="listbox"
     aria-controls="pst-version-switcher-list-2"
-    aria-label="Version switcher list"
+    aria-label="Documentation version: Choose version"
   >
-    Choose version  <!-- this text may get changed later by javascript -->
+    Choose version  <!-- this text may get changed later by JavaScript -->
     <span class="caret"></span>
   </button>
   <div id="pst-version-switcher-list-2"
     class="version-switcher__menu dropdown-menu list-group-flush py-0"
     role="listbox" aria-labelledby="pst-version-switcher-button-2">
-    <!-- dropdown will be populated by javascript on page load -->
+    <!-- dropdown will be populated by JavaScript on page load -->
   </div>
 </div></div>
     
@@ -217,10 +218,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -262,10 +263,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -599,7 +600,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_5c4305aad66198e25c37f3926b02b86b {
+                #map_3b763d84e8fdce1745416b52c043a60c {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -841,14 +842,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_5c4305aad66198e25c37f3926b02b86b&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_3b763d84e8fdce1745416b52c043a60c&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_5c4305aad66198e25c37f3926b02b86b = L.map(
-                &quot;map_5c4305aad66198e25c37f3926b02b86b&quot;,
+            var map_3b763d84e8fdce1745416b52c043a60c = L.map(
+                &quot;map_3b763d84e8fdce1745416b52c043a60c&quot;,
                 {
                     center: [41.9, -97.3],
                     crs: L.CRS.EPSG3857,
@@ -865,7 +866,7 @@
 
 
 
-            var tile_layer_dd9b927b2994d8988c0793d4e30c92a3 = L.tileLayer(
+            var tile_layer_479d7d9a5360f6182cf18651604f0bd3 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -882,16 +883,16 @@
             );
 
 
-            tile_layer_dd9b927b2994d8988c0793d4e30c92a3.addTo(map_5c4305aad66198e25c37f3926b02b86b);
+            tile_layer_479d7d9a5360f6182cf18651604f0bd3.addTo(map_3b763d84e8fdce1745416b52c043a60c);
 
 
-            var poly_line_1df4a4e519b3af4929b5f5779928584f = L.polyline(
+            var poly_line_c7515a885f6c2543be1b9174d93aeedc = L.polyline(
                 [[42.3581, -71.0636], [42.82995815, -74.78991444], [43.17929819, -78.56603306], [43.40320216, -82.37774519], [43.49975489, -86.20965845], [43.46811941, -90.04569087], [43.30857071, -93.86961818], [43.02248456, -97.66563267], [42.61228259, -101.41886832], [42.08133868, -105.11585198], [41.4338549, -108.74485069], [40.67471747, -112.29609954], [39.8093434, -115.76190821], [38.84352776, -119.13665678], [37.7833, -122.4167]],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;#FF0000&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: false, &quot;fillColor&quot;: &quot;#FF0000&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;round&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;noClip&quot;: false, &quot;opacity&quot;: 1.0, &quot;smoothFactor&quot;: 1.0, &quot;stroke&quot;: true, &quot;weight&quot;: 5}
-            ).addTo(map_5c4305aad66198e25c37f3926b02b86b);
+            ).addTo(map_3b763d84e8fdce1745416b52c043a60c);
 
 
-            poly_line_1df4a4e519b3af4929b5f5779928584f.bindTooltip(
+            poly_line_c7515a885f6c2543be1b9174d93aeedc.bindTooltip(
                 `&lt;div&gt;
                      From Boston to San Francisco
                  &lt;/div&gt;`,
@@ -947,7 +948,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_7385ba7d3ce4f3a87e66835fc0b09afc {
+                #map_cf077863fa1ad7c28ff26de7cc3f42bd {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1189,14 +1190,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_7385ba7d3ce4f3a87e66835fc0b09afc&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_cf077863fa1ad7c28ff26de7cc3f42bd&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_7385ba7d3ce4f3a87e66835fc0b09afc = L.map(
-                &quot;map_7385ba7d3ce4f3a87e66835fc0b09afc&quot;,
+            var map_cf077863fa1ad7c28ff26de7cc3f42bd = L.map(
+                &quot;map_cf077863fa1ad7c28ff26de7cc3f42bd&quot;,
                 {
                     center: [41.9, -97.3],
                     crs: L.CRS.EPSG3857,
@@ -1213,7 +1214,7 @@
 
 
 
-            var tile_layer_49d96671830e7bad714773baa501f969 = L.tileLayer(
+            var tile_layer_4a6ce511e836b9b00155b4aa2c5cb091 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1230,16 +1231,16 @@
             );
 
 
-            tile_layer_49d96671830e7bad714773baa501f969.addTo(map_7385ba7d3ce4f3a87e66835fc0b09afc);
+            tile_layer_4a6ce511e836b9b00155b4aa2c5cb091.addTo(map_cf077863fa1ad7c28ff26de7cc3f42bd);
 
 
-            var poly_line_ce6c5730d7f842c9d59fb27324ce43cd = L.polyline(
+            var poly_line_f703a085339f9344fa0bf2ca260f6ab8 = L.polyline(
                 [[42.3581, -71.0636], [42.82995815, -74.78991444], [43.17929819, -78.56603306], [43.40320216, -82.37774519], [43.49975489, -86.20965845], [43.46811941, -90.04569087], [43.30857071, -93.86961818], [43.02248456, -97.66563267], [42.61228259, -101.41886832], [42.08133868, -105.11585198], [41.4338549, -108.74485069], [40.67471747, -112.29609954], [39.8093434, -115.76190821], [38.84352776, -119.13665678], [37.7833, -122.4167]],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;grey&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: false, &quot;fillColor&quot;: &quot;grey&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;round&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;noClip&quot;: false, &quot;opacity&quot;: 1.0, &quot;smoothFactor&quot;: 50, &quot;stroke&quot;: true, &quot;weight&quot;: 5}
-            ).addTo(map_7385ba7d3ce4f3a87e66835fc0b09afc);
+            ).addTo(map_cf077863fa1ad7c28ff26de7cc3f42bd);
 
 
-            poly_line_ce6c5730d7f842c9d59fb27324ce43cd.bindTooltip(
+            poly_line_f703a085339f9344fa0bf2ca260f6ab8.bindTooltip(
                 `&lt;div&gt;
                      Too much smoothing?
                  &lt;/div&gt;`,
@@ -1323,7 +1324,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_cc47e0f55f2446a40982d6df1a581f8a {
+                #map_5f8e45da1a6d50919ca672c9726b8b84 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1565,14 +1566,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_cc47e0f55f2446a40982d6df1a581f8a&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_5f8e45da1a6d50919ca672c9726b8b84&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_cc47e0f55f2446a40982d6df1a581f8a = L.map(
-                &quot;map_cc47e0f55f2446a40982d6df1a581f8a&quot;,
+            var map_5f8e45da1a6d50919ca672c9726b8b84 = L.map(
+                &quot;map_5f8e45da1a6d50919ca672c9726b8b84&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -1589,7 +1590,7 @@
 
 
 
-            var tile_layer_0cc6e752b294218383dababad684d5a7 = L.tileLayer(
+            var tile_layer_2e0a07642c30690d27e3312b5faa2bfd = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1606,16 +1607,16 @@
             );
 
 
-            tile_layer_0cc6e752b294218383dababad684d5a7.addTo(map_cc47e0f55f2446a40982d6df1a581f8a);
+            tile_layer_2e0a07642c30690d27e3312b5faa2bfd.addTo(map_5f8e45da1a6d50919ca672c9726b8b84);
 
 
-            var poly_line_9ca7700be4ed2401840b79a1735eecb3 = L.polyline(
+            var poly_line_3ee6ce26d319198a4461da059c2415d8 = L.polyline(
                 [[2.0, 179.0], [2.0, -179.0]],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;red&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: false, &quot;fillColor&quot;: &quot;red&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;round&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;noClip&quot;: false, &quot;opacity&quot;: 1.0, &quot;smoothFactor&quot;: 1.0, &quot;stroke&quot;: true, &quot;weight&quot;: 6}
-            ).addTo(map_cc47e0f55f2446a40982d6df1a581f8a);
+            ).addTo(map_5f8e45da1a6d50919ca672c9726b8b84);
 
 
-            poly_line_9ca7700be4ed2401840b79a1735eecb3.bindTooltip(
+            poly_line_3ee6ce26d319198a4461da059c2415d8.bindTooltip(
                 `&lt;div&gt;
                      Wrong
                  &lt;/div&gt;`,
@@ -1625,13 +1626,13 @@
             );
 
 
-            var poly_line_da784013667ffb995d7d84f65d73036d = L.polyline(
+            var poly_line_d76ca754ff45d1c324dd91bf926f7037 = L.polyline(
                 [[-2.0, 179.0], [-2.0, 181.0]],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;blue&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: false, &quot;fillColor&quot;: &quot;blue&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;butt&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;noClip&quot;: false, &quot;opacity&quot;: 1.0, &quot;smoothFactor&quot;: 1.0, &quot;stroke&quot;: true, &quot;weight&quot;: 6}
-            ).addTo(map_cc47e0f55f2446a40982d6df1a581f8a);
+            ).addTo(map_5f8e45da1a6d50919ca672c9726b8b84);
 
 
-            poly_line_da784013667ffb995d7d84f65d73036d.bindTooltip(
+            poly_line_d76ca754ff45d1c324dd91bf926f7037.bindTooltip(
                 `&lt;div&gt;
                      Correct
                  &lt;/div&gt;`,
@@ -1641,13 +1642,13 @@
             );
 
 
-            var poly_line_1daee1f6f3725c222dce3fc0ebe3700c = L.polyline(
+            var poly_line_367fef08cbd8ca0bdca3ed223d3087e1 = L.polyline(
                 [[-6.0, -179.0], [-6.0, 179.0]],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;green&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: false, &quot;fillColor&quot;: &quot;green&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;square&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;noClip&quot;: false, &quot;opacity&quot;: 1.0, &quot;smoothFactor&quot;: 1.0, &quot;stroke&quot;: true, &quot;weight&quot;: 6}
-            ).addTo(map_cc47e0f55f2446a40982d6df1a581f8a);
+            ).addTo(map_5f8e45da1a6d50919ca672c9726b8b84);
 
 
-            poly_line_1daee1f6f3725c222dce3fc0ebe3700c.bindTooltip(
+            poly_line_367fef08cbd8ca0bdca3ed223d3087e1.bindTooltip(
                 `&lt;div&gt;
                      Correct
                  &lt;/div&gt;`,
@@ -1657,13 +1658,13 @@
             );
 
 
-            var poly_line_a84752ff0455b246fe537ce9450066ea = L.polyline(
+            var poly_line_f1a1d0779ba718ea6f095bbbfb5b8918 = L.polyline(
                 [[12.0, -179.0], [12.0, 190.0]],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;orange&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: false, &quot;fillColor&quot;: &quot;orange&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;round&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;noClip&quot;: false, &quot;opacity&quot;: 1.0, &quot;smoothFactor&quot;: 1.0, &quot;stroke&quot;: true, &quot;weight&quot;: 6}
-            ).addTo(map_cc47e0f55f2446a40982d6df1a581f8a);
+            ).addTo(map_5f8e45da1a6d50919ca672c9726b8b84);
 
 
-            poly_line_a84752ff0455b246fe537ce9450066ea.bindTooltip(
+            poly_line_f1a1d0779ba718ea6f095bbbfb5b8918.bindTooltip(
                 `&lt;div&gt;
                      Artifact?
                  &lt;/div&gt;`,
@@ -1769,7 +1770,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_3f641c105aeb15d7188b73c0f9f7efc1 {
+                #map_0c34090f28cdcb6b46d03761eca73c2c {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -2011,14 +2012,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_3f641c105aeb15d7188b73c0f9f7efc1&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_0c34090f28cdcb6b46d03761eca73c2c&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_3f641c105aeb15d7188b73c0f9f7efc1 = L.map(
-                &quot;map_3f641c105aeb15d7188b73c0f9f7efc1&quot;,
+            var map_0c34090f28cdcb6b46d03761eca73c2c = L.map(
+                &quot;map_0c34090f28cdcb6b46d03761eca73c2c&quot;,
                 {
                     center: [38.89399, -77.03659],
                     crs: L.CRS.EPSG3857,
@@ -2035,7 +2036,7 @@
 
 
 
-            var tile_layer_cdb0eeee04ff06bfc5f8e85049b0bc85 = L.tileLayer(
+            var tile_layer_cd5f95d04888b322287f1e9a92f1d5d3 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -2052,25 +2053,25 @@
             );
 
 
-            tile_layer_cdb0eeee04ff06bfc5f8e85049b0bc85.addTo(map_3f641c105aeb15d7188b73c0f9f7efc1);
+            tile_layer_cd5f95d04888b322287f1e9a92f1d5d3.addTo(map_0c34090f28cdcb6b46d03761eca73c2c);
 
 
-            var circle_marker_0363ffc2d27549c7bc3595b72b82e4f5 = L.circleMarker(
+            var circle_marker_de36581a238195e8104e20e6eb514484 = L.circleMarker(
                 [38.89415, -77.03738],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;red&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: true, &quot;fillColor&quot;: &quot;red&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;round&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;opacity&quot;: 1.0, &quot;radius&quot;: 20, &quot;stroke&quot;: true, &quot;weight&quot;: 3}
-            ).addTo(map_3f641c105aeb15d7188b73c0f9f7efc1);
+            ).addTo(map_0c34090f28cdcb6b46d03761eca73c2c);
 
 
-            var circle_marker_851e6c08e630f9781490838f15c5f003 = L.circleMarker(
+            var circle_marker_d3d97a32e973be9cb972fc06d1a3b102 = L.circleMarker(
                 [38.89415, -77.03578],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;red&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: true, &quot;fillColor&quot;: &quot;red&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;round&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;opacity&quot;: 1.0, &quot;radius&quot;: 20, &quot;stroke&quot;: true, &quot;weight&quot;: 3}
-            ).addTo(map_3f641c105aeb15d7188b73c0f9f7efc1);
+            ).addTo(map_0c34090f28cdcb6b46d03761eca73c2c);
 
 
-            var poly_line_cf985b31f55153765b98cf41722d02fc = L.polyline(
+            var poly_line_1bc15e0d497e94dc25019cc3cf0dad2a = L.polyline(
                 [[[38.893596444352134, -77.0381498336792], [38.89337933372204, -77.03792452812195]], [[38.89337933372204, -77.03792452812195], [38.89316222242831, -77.03761339187622]], [[38.89316222242831, -77.03761339187622], [38.893028615148424, -77.03731298446655]], [[38.893028615148424, -77.03731298446655], [38.892920059048464, -77.03691601753235]], [[38.892920059048464, -77.03691601753235], [38.892903358095296, -77.03637957572937]], [[38.892903358095296, -77.03637957572937], [38.89301191422077, -77.03592896461487]], [[38.89301191422077, -77.03592896461487], [38.89316222242831, -77.03549981117249]], [[38.89316222242831, -77.03549981117249], [38.89340438498248, -77.03514575958252]], [[38.89340438498248, -77.03514575958252], [38.893596444352134, -77.0349633693695]]],
                 {&quot;bubblingMouseEvents&quot;: true, &quot;color&quot;: &quot;orange&quot;, &quot;dashArray&quot;: null, &quot;dashOffset&quot;: null, &quot;fill&quot;: false, &quot;fillColor&quot;: &quot;orange&quot;, &quot;fillOpacity&quot;: 0.2, &quot;fillRule&quot;: &quot;evenodd&quot;, &quot;lineCap&quot;: &quot;round&quot;, &quot;lineJoin&quot;: &quot;round&quot;, &quot;noClip&quot;: false, &quot;opacity&quot;: 1, &quot;smoothFactor&quot;: 0, &quot;stroke&quot;: true, &quot;weight&quot;: 8}
-            ).addTo(map_3f641c105aeb15d7188b73c0f9f7efc1);
+            ).addTo(map_0c34090f28cdcb6b46d03761eca73c2c);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -2152,9 +2153,9 @@
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+  
+  <script defer src="../../_static/scripts/bootstrap.js?digest=b2045a2756e7bc63a112"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=b2045a2756e7bc63a112"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -2184,7 +2185,7 @@ Folium version 0.1.dev2351+g9e7e8b169</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>
@@ -2196,7 +2197,7 @@ Folium version 0.1.dev2351+g9e7e8b169</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

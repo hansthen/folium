@@ -25,19 +25,19 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+  
+  <link href="../../_static/styles/theme.css?digest=b2045a2756e7bc63a112" rel=stylesheet>
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=b2045a2756e7bc63a112" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/nbsphinx-code-cells.css?v=2aa19091" />
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=924e9346" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+  
+  <script defer src="../../_static/scripts/fontawesome.js?digest=b2045a2756e7bc63a112"></script>
+  
+  <link rel=preload as=script href="../../_static/scripts/bootstrap.js?digest=b2045a2756e7bc63a112">
+<link rel=preload as=script href="../../_static/scripts/pydata-sphinx-theme.js?digest=b2045a2756e7bc63a112">
 
     <script src="../../_static/documentation_options.js?v=6e567ace"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -47,7 +47,7 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user_guide/plugins/mini_map';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.26.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://python-visualization.github.io/folium/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -84,7 +84,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
@@ -99,7 +100,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -150,15 +151,15 @@
     data-bs-toggle="dropdown"
     aria-haspopup="listbox"
     aria-controls="pst-version-switcher-list-2"
-    aria-label="Version switcher list"
+    aria-label="Documentation version: Choose version"
   >
-    Choose version  <!-- this text may get changed later by javascript -->
+    Choose version  <!-- this text may get changed later by JavaScript -->
     <span class="caret"></span>
   </button>
   <div id="pst-version-switcher-list-2"
     class="version-switcher__menu dropdown-menu list-group-flush py-0"
     role="listbox" aria-labelledby="pst-version-switcher-button-2">
-    <!-- dropdown will be populated by javascript on page load -->
+    <!-- dropdown will be populated by JavaScript on page load -->
   </div>
 </div></div>
     
@@ -217,10 +218,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -262,10 +263,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -577,7 +578,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_e487e093370fbffa630898e943bcbfcc {
+                #map_75793ebb560ee3eaf6928f2e7957d87e {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -821,14 +822,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_e487e093370fbffa630898e943bcbfcc&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_75793ebb560ee3eaf6928f2e7957d87e&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_e487e093370fbffa630898e943bcbfcc = L.map(
-                &quot;map_e487e093370fbffa630898e943bcbfcc&quot;,
+            var map_75793ebb560ee3eaf6928f2e7957d87e = L.map(
+                &quot;map_75793ebb560ee3eaf6928f2e7957d87e&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -845,7 +846,7 @@
 
 
 
-            var tile_layer_bb87d605296033de4c20f0228c00ed62 = L.tileLayer(
+            var tile_layer_9cc92ecde950a018171ec5252d476f8b = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -862,10 +863,10 @@
             );
 
 
-            tile_layer_bb87d605296033de4c20f0228c00ed62.addTo(map_e487e093370fbffa630898e943bcbfcc);
+            tile_layer_9cc92ecde950a018171ec5252d476f8b.addTo(map_75793ebb560ee3eaf6928f2e7957d87e);
 
 
-            var tile_layer_325062bb476bc90ab575b4408cf6775e = L.tileLayer(
+            var tile_layer_8bacf13dbd939a53aa1eb82daf7ac4ea = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -879,8 +880,8 @@
   &quot;opacity&quot;: 1,
 }
             );
-            var mini_map_06332ab468f68176bb7cd3e28f1b7a91 = new L.Control.MiniMap(
-                tile_layer_325062bb476bc90ab575b4408cf6775e,
+            var mini_map_4a44f7a1e795cb6421cca1326609f1e8 = new L.Control.MiniMap(
+                tile_layer_8bacf13dbd939a53aa1eb82daf7ac4ea,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 150,
@@ -895,7 +896,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_e487e093370fbffa630898e943bcbfcc.addControl(mini_map_06332ab468f68176bb7cd3e28f1b7a91);
+            map_75793ebb560ee3eaf6928f2e7957d87e.addControl(mini_map_4a44f7a1e795cb6421cca1326609f1e8);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -935,7 +936,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_f2fd2ab591c12a56a1da1e245d03d86a {
+                #map_e3f9ff02e0fb8fd2b1913abbce199a79 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1179,14 +1180,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_f2fd2ab591c12a56a1da1e245d03d86a&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_e3f9ff02e0fb8fd2b1913abbce199a79&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_f2fd2ab591c12a56a1da1e245d03d86a = L.map(
-                &quot;map_f2fd2ab591c12a56a1da1e245d03d86a&quot;,
+            var map_e3f9ff02e0fb8fd2b1913abbce199a79 = L.map(
+                &quot;map_e3f9ff02e0fb8fd2b1913abbce199a79&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -1203,7 +1204,7 @@
 
 
 
-            var tile_layer_8a566814e23248b06d9706a5b9776a7f = L.tileLayer(
+            var tile_layer_5e55ed1f3598eb3775d307a4393680a5 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1220,10 +1221,10 @@
             );
 
 
-            tile_layer_8a566814e23248b06d9706a5b9776a7f.addTo(map_f2fd2ab591c12a56a1da1e245d03d86a);
+            tile_layer_5e55ed1f3598eb3775d307a4393680a5.addTo(map_e3f9ff02e0fb8fd2b1913abbce199a79);
 
 
-            var tile_layer_2579185b9c2f62aebda3327e1e3d28db = L.tileLayer(
+            var tile_layer_26aa855160aeac4a2c44a0204fa001bf = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1237,8 +1238,8 @@
   &quot;opacity&quot;: 1,
 }
             );
-            var mini_map_f0467db1f6aefcb7ed56e7cad1d6d5e4 = new L.Control.MiniMap(
-                tile_layer_2579185b9c2f62aebda3327e1e3d28db,
+            var mini_map_20ec013f584732f2ad0238c75a8da6fd = new L.Control.MiniMap(
+                tile_layer_26aa855160aeac4a2c44a0204fa001bf,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 150,
@@ -1253,7 +1254,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_f2fd2ab591c12a56a1da1e245d03d86a.addControl(mini_map_f0467db1f6aefcb7ed56e7cad1d6d5e4);
+            map_e3f9ff02e0fb8fd2b1913abbce199a79.addControl(mini_map_20ec013f584732f2ad0238c75a8da6fd);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -1303,7 +1304,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_f718d6cacfdba3803bfc166de70b6f99 {
+                #map_04ddd6aca34e184ea761d00febbb6352 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1547,14 +1548,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_f718d6cacfdba3803bfc166de70b6f99&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_04ddd6aca34e184ea761d00febbb6352&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_f718d6cacfdba3803bfc166de70b6f99 = L.map(
-                &quot;map_f718d6cacfdba3803bfc166de70b6f99&quot;,
+            var map_04ddd6aca34e184ea761d00febbb6352 = L.map(
+                &quot;map_04ddd6aca34e184ea761d00febbb6352&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -1571,7 +1572,7 @@
 
 
 
-            var tile_layer_0749614ba29c4e05d367c7c5fbaeb9be = L.tileLayer(
+            var tile_layer_3f95ea6324322fede8bf70366de176e7 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1588,10 +1589,10 @@
             );
 
 
-            tile_layer_0749614ba29c4e05d367c7c5fbaeb9be.addTo(map_f718d6cacfdba3803bfc166de70b6f99);
+            tile_layer_3f95ea6324322fede8bf70366de176e7.addTo(map_04ddd6aca34e184ea761d00febbb6352);
 
 
-            var tile_layer_a0eb7cb8a298b2caf20070cb94696a8d = L.tileLayer(
+            var tile_layer_7fe633b5c04cc566b3d3b5f369024358 = L.tileLayer(
                 &quot;https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1605,8 +1606,8 @@
   &quot;opacity&quot;: 1,
 }
             );
-            var mini_map_15995267c7d5c39b5305e1c6f610dbc4 = new L.Control.MiniMap(
-                tile_layer_a0eb7cb8a298b2caf20070cb94696a8d,
+            var mini_map_c4706464dbb7f4f9eaaa62fc5bb14671 = new L.Control.MiniMap(
+                tile_layer_7fe633b5c04cc566b3d3b5f369024358,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 150,
@@ -1621,7 +1622,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_f718d6cacfdba3803bfc166de70b6f99.addControl(mini_map_15995267c7d5c39b5305e1c6f610dbc4);
+            map_04ddd6aca34e184ea761d00febbb6352.addControl(mini_map_c4706464dbb7f4f9eaaa62fc5bb14671);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -1662,7 +1663,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_4eb6f808b57e1ba50c0c1ed6afac9457 {
+                #map_349898473b74d1b90a82ff09ad285671 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1906,14 +1907,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_4eb6f808b57e1ba50c0c1ed6afac9457&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_349898473b74d1b90a82ff09ad285671&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_4eb6f808b57e1ba50c0c1ed6afac9457 = L.map(
-                &quot;map_4eb6f808b57e1ba50c0c1ed6afac9457&quot;,
+            var map_349898473b74d1b90a82ff09ad285671 = L.map(
+                &quot;map_349898473b74d1b90a82ff09ad285671&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -1930,7 +1931,7 @@
 
 
 
-            var tile_layer_f854895ae2f9b82486ce957043b994a1 = L.tileLayer(
+            var tile_layer_93d2f6d7bfe7ca0b519d1ebe1675447e = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1947,10 +1948,10 @@
             );
 
 
-            tile_layer_f854895ae2f9b82486ce957043b994a1.addTo(map_4eb6f808b57e1ba50c0c1ed6afac9457);
+            tile_layer_93d2f6d7bfe7ca0b519d1ebe1675447e.addTo(map_349898473b74d1b90a82ff09ad285671);
 
 
-            var tile_layer_be6e20ff251c5127256e0b20d15b9ba0 = L.tileLayer(
+            var tile_layer_098faf56aaf9762a5baa01507a815d4c = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1964,8 +1965,8 @@
   &quot;opacity&quot;: 1,
 }
             );
-            var mini_map_5fb06a97c7a6e1b0add066a0e956cf06 = new L.Control.MiniMap(
-                tile_layer_be6e20ff251c5127256e0b20d15b9ba0,
+            var mini_map_ef8b07eaaf5201fc92f6e19d95a2c38f = new L.Control.MiniMap(
+                tile_layer_098faf56aaf9762a5baa01507a815d4c,
                 {
   &quot;position&quot;: &quot;topleft&quot;,
   &quot;width&quot;: 150,
@@ -1980,7 +1981,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_4eb6f808b57e1ba50c0c1ed6afac9457.addControl(mini_map_5fb06a97c7a6e1b0add066a0e956cf06);
+            map_349898473b74d1b90a82ff09ad285671.addControl(mini_map_ef8b07eaaf5201fc92f6e19d95a2c38f);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -2021,7 +2022,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_520fa0c7f9ef60590eab7b0d6f83428f {
+                #map_c45296074f427bc49eaed01df0d60c72 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -2265,14 +2266,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_520fa0c7f9ef60590eab7b0d6f83428f&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_c45296074f427bc49eaed01df0d60c72&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_520fa0c7f9ef60590eab7b0d6f83428f = L.map(
-                &quot;map_520fa0c7f9ef60590eab7b0d6f83428f&quot;,
+            var map_c45296074f427bc49eaed01df0d60c72 = L.map(
+                &quot;map_c45296074f427bc49eaed01df0d60c72&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -2289,7 +2290,7 @@
 
 
 
-            var tile_layer_34213487ee2116e08a7fbe7a0a849784 = L.tileLayer(
+            var tile_layer_0e8c00c64cee7382940a6d5593dfcc43 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -2306,10 +2307,10 @@
             );
 
 
-            tile_layer_34213487ee2116e08a7fbe7a0a849784.addTo(map_520fa0c7f9ef60590eab7b0d6f83428f);
+            tile_layer_0e8c00c64cee7382940a6d5593dfcc43.addTo(map_c45296074f427bc49eaed01df0d60c72);
 
 
-            var tile_layer_9cf0259b51ba1e501ed317328ee68c9e = L.tileLayer(
+            var tile_layer_f1ddac4bbea00ddfc38219c544b9765d = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -2323,8 +2324,8 @@
   &quot;opacity&quot;: 1,
 }
             );
-            var mini_map_11ecaacf0e1e21f481359cabb7146c0e = new L.Control.MiniMap(
-                tile_layer_9cf0259b51ba1e501ed317328ee68c9e,
+            var mini_map_e7ac3a56525db3a9980b546f39b248f8 = new L.Control.MiniMap(
+                tile_layer_f1ddac4bbea00ddfc38219c544b9765d,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 400,
@@ -2339,7 +2340,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_520fa0c7f9ef60590eab7b0d6f83428f.addControl(mini_map_11ecaacf0e1e21f481359cabb7146c0e);
+            map_c45296074f427bc49eaed01df0d60c72.addControl(mini_map_e7ac3a56525db3a9980b546f39b248f8);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -2380,7 +2381,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_34e7526d73e71210c88ad543a0ab5d3a {
+                #map_3fd27153fb15e59609f81ec7b16e3b55 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -2624,14 +2625,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_34e7526d73e71210c88ad543a0ab5d3a&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_3fd27153fb15e59609f81ec7b16e3b55&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_34e7526d73e71210c88ad543a0ab5d3a = L.map(
-                &quot;map_34e7526d73e71210c88ad543a0ab5d3a&quot;,
+            var map_3fd27153fb15e59609f81ec7b16e3b55 = L.map(
+                &quot;map_3fd27153fb15e59609f81ec7b16e3b55&quot;,
                 {
                     center: [30.0, 20.0],
                     crs: L.CRS.EPSG3857,
@@ -2648,7 +2649,7 @@
 
 
 
-            var tile_layer_764eb7f20ab25113ae254830b03d4dd3 = L.tileLayer(
+            var tile_layer_02ed0804ee6ee63acb72378189fb30e3 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -2665,10 +2666,10 @@
             );
 
 
-            tile_layer_764eb7f20ab25113ae254830b03d4dd3.addTo(map_34e7526d73e71210c88ad543a0ab5d3a);
+            tile_layer_02ed0804ee6ee63acb72378189fb30e3.addTo(map_3fd27153fb15e59609f81ec7b16e3b55);
 
 
-            var tile_layer_b0ae2403a62bb955bd9c7db54ba65e9a = L.tileLayer(
+            var tile_layer_fa68eab0ea7bc5175fef39580bdb6ecb = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -2682,8 +2683,8 @@
   &quot;opacity&quot;: 1,
 }
             );
-            var mini_map_787ca7d9def31f277a42a0a440bc6821 = new L.Control.MiniMap(
-                tile_layer_b0ae2403a62bb955bd9c7db54ba65e9a,
+            var mini_map_45cf2d1345bf9d6b4e4fe6ef1c22192a = new L.Control.MiniMap(
+                tile_layer_fa68eab0ea7bc5175fef39580bdb6ecb,
                 {
   &quot;position&quot;: &quot;bottomright&quot;,
   &quot;width&quot;: 150,
@@ -2698,7 +2699,7 @@
   &quot;minimized&quot;: false,
 }
             );
-            map_34e7526d73e71210c88ad543a0ab5d3a.addControl(mini_map_787ca7d9def31f277a42a0a440bc6821);
+            map_3fd27153fb15e59609f81ec7b16e3b55.addControl(mini_map_45cf2d1345bf9d6b4e4fe6ef1c22192a);
 
 &lt;/script&gt;
 &lt;/html&gt;" style="position:absolute;width:100%;height:100%;left:0;top:0;border:none !important;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></div></div></div>
@@ -2782,9 +2783,9 @@
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+  
+  <script defer src="../../_static/scripts/bootstrap.js?digest=b2045a2756e7bc63a112"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=b2045a2756e7bc63a112"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -2814,7 +2815,7 @@ Folium version 0.1.dev2351+g9e7e8b169</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>
@@ -2826,7 +2827,7 @@ Folium version 0.1.dev2351+g9e7e8b169</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

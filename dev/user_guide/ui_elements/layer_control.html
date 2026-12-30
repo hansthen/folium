@@ -25,19 +25,19 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+  
+  <link href="../../_static/styles/theme.css?digest=b2045a2756e7bc63a112" rel=stylesheet>
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=b2045a2756e7bc63a112" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/nbsphinx-code-cells.css?v=2aa19091" />
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=924e9346" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+  
+  <script defer src="../../_static/scripts/fontawesome.js?digest=b2045a2756e7bc63a112"></script>
+  
+  <link rel=preload as=script href="../../_static/scripts/bootstrap.js?digest=b2045a2756e7bc63a112">
+<link rel=preload as=script href="../../_static/scripts/pydata-sphinx-theme.js?digest=b2045a2756e7bc63a112">
 
     <script src="../../_static/documentation_options.js?v=6e567ace"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -47,7 +47,7 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user_guide/ui_elements/layer_control';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.26.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://python-visualization.github.io/folium/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -84,7 +84,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
@@ -99,7 +100,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -150,15 +151,15 @@
     data-bs-toggle="dropdown"
     aria-haspopup="listbox"
     aria-controls="pst-version-switcher-list-2"
-    aria-label="Version switcher list"
+    aria-label="Documentation version: Choose version"
   >
-    Choose version  <!-- this text may get changed later by javascript -->
+    Choose version  <!-- this text may get changed later by JavaScript -->
     <span class="caret"></span>
   </button>
   <div id="pst-version-switcher-list-2"
     class="version-switcher__menu dropdown-menu list-group-flush py-0"
     role="listbox" aria-labelledby="pst-version-switcher-button-2">
-    <!-- dropdown will be populated by javascript on page load -->
+    <!-- dropdown will be populated by JavaScript on page load -->
   </div>
 </div></div>
     
@@ -217,10 +218,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -262,10 +263,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -577,7 +578,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_18b2d422a123fcc6a690b2547f080dec {
+                #map_00c71485e0ea0f7adce6cd43e8713a18 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -819,14 +820,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_18b2d422a123fcc6a690b2547f080dec&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_00c71485e0ea0f7adce6cd43e8713a18&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_18b2d422a123fcc6a690b2547f080dec = L.map(
-                &quot;map_18b2d422a123fcc6a690b2547f080dec&quot;,
+            var map_00c71485e0ea0f7adce6cd43e8713a18 = L.map(
+                &quot;map_00c71485e0ea0f7adce6cd43e8713a18&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -843,7 +844,7 @@
 
 
 
-            var tile_layer_c469b2d4ff6b2efa4674e0d8100bc521 = L.tileLayer(
+            var tile_layer_fb1cbd50383cff1a8be4fc3118c60f16 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -860,25 +861,25 @@
             );
 
 
-            tile_layer_c469b2d4ff6b2efa4674e0d8100bc521.addTo(map_18b2d422a123fcc6a690b2547f080dec);
+            tile_layer_fb1cbd50383cff1a8be4fc3118c60f16.addTo(map_00c71485e0ea0f7adce6cd43e8713a18);
 
 
-            var layer_control_9849f9238b3b36f859cd1d56a6c79568_layers = {
+            var layer_control_80a953a0c7fbc5aa4c9994e933153e67_layers = {
                 base_layers : {
                 },
                 overlays :  {
-                    &quot;openstreetmap&quot; : tile_layer_c469b2d4ff6b2efa4674e0d8100bc521,
+                    &quot;openstreetmap&quot; : tile_layer_fb1cbd50383cff1a8be4fc3118c60f16,
                 },
             };
-            let layer_control_9849f9238b3b36f859cd1d56a6c79568 = L.control.layers(
-                layer_control_9849f9238b3b36f859cd1d56a6c79568_layers.base_layers,
-                layer_control_9849f9238b3b36f859cd1d56a6c79568_layers.overlays,
+            let layer_control_80a953a0c7fbc5aa4c9994e933153e67 = L.control.layers(
+                layer_control_80a953a0c7fbc5aa4c9994e933153e67_layers.base_layers,
+                layer_control_80a953a0c7fbc5aa4c9994e933153e67_layers.overlays,
                 {
   &quot;position&quot;: &quot;topright&quot;,
   &quot;collapsed&quot;: true,
   &quot;autoZIndex&quot;: true,
 }
-            ).addTo(map_18b2d422a123fcc6a690b2547f080dec);
+            ).addTo(map_00c71485e0ea0f7adce6cd43e8713a18);
 
 
 &lt;/script&gt;
@@ -940,7 +941,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_46a5f7be6c233bb4a6861c977284971e {
+                #map_126ec001c0c7944c39767919ee2dab22 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1182,14 +1183,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_46a5f7be6c233bb4a6861c977284971e&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_126ec001c0c7944c39767919ee2dab22&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_46a5f7be6c233bb4a6861c977284971e = L.map(
-                &quot;map_46a5f7be6c233bb4a6861c977284971e&quot;,
+            var map_126ec001c0c7944c39767919ee2dab22 = L.map(
+                &quot;map_126ec001c0c7944c39767919ee2dab22&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -1206,7 +1207,7 @@
 
 
 
-            var tile_layer_25ca51b00cbbaf55691326b80c2428d3 = L.tileLayer(
+            var tile_layer_8f5937c4bd6d03e3a06580a63c107b35 = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1223,41 +1224,41 @@
             );
 
 
-            tile_layer_25ca51b00cbbaf55691326b80c2428d3.addTo(map_46a5f7be6c233bb4a6861c977284971e);
+            tile_layer_8f5937c4bd6d03e3a06580a63c107b35.addTo(map_126ec001c0c7944c39767919ee2dab22);
 
 
-            var feature_group_994a6d9862331ea51187f43796f83f2b = L.featureGroup(
+            var feature_group_44e3375fdebaf42a33621404e1197f4d = L.featureGroup(
                 {
 }
             );
 
 
-            var marker_c466c2caa4dd499080a844982f873d99 = L.marker(
+            var marker_8caa091859b1e77a3771628f5de0e858 = L.marker(
                 [0.0, 0.0],
                 {
 }
-            ).addTo(feature_group_994a6d9862331ea51187f43796f83f2b);
+            ).addTo(feature_group_44e3375fdebaf42a33621404e1197f4d);
 
 
-            feature_group_994a6d9862331ea51187f43796f83f2b.addTo(map_46a5f7be6c233bb4a6861c977284971e);
+            feature_group_44e3375fdebaf42a33621404e1197f4d.addTo(map_126ec001c0c7944c39767919ee2dab22);
 
 
-            var layer_control_b92b26db8ca497fd32822e19a28135a0_layers = {
+            var layer_control_6b1286adca25954327cf2fc755b988e1_layers = {
                 base_layers : {
-                    &quot;openstreetmap&quot; : tile_layer_25ca51b00cbbaf55691326b80c2428d3,
+                    &quot;openstreetmap&quot; : tile_layer_8f5937c4bd6d03e3a06580a63c107b35,
                 },
                 overlays :  {
                 },
             };
-            let layer_control_b92b26db8ca497fd32822e19a28135a0 = L.control.layers(
-                layer_control_b92b26db8ca497fd32822e19a28135a0_layers.base_layers,
-                layer_control_b92b26db8ca497fd32822e19a28135a0_layers.overlays,
+            let layer_control_6b1286adca25954327cf2fc755b988e1 = L.control.layers(
+                layer_control_6b1286adca25954327cf2fc755b988e1_layers.base_layers,
+                layer_control_6b1286adca25954327cf2fc755b988e1_layers.overlays,
                 {
   &quot;position&quot;: &quot;topright&quot;,
   &quot;collapsed&quot;: true,
   &quot;autoZIndex&quot;: true,
 }
-            ).addTo(map_46a5f7be6c233bb4a6861c977284971e);
+            ).addTo(map_126ec001c0c7944c39767919ee2dab22);
 
 
 &lt;/script&gt;
@@ -1304,7 +1305,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_69df4c7bc223132c36b66b16030a6b41 {
+                #map_5fc520772661aa153af0e5f37b669c55 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1546,14 +1547,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_69df4c7bc223132c36b66b16030a6b41&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_5fc520772661aa153af0e5f37b669c55&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_69df4c7bc223132c36b66b16030a6b41 = L.map(
-                &quot;map_69df4c7bc223132c36b66b16030a6b41&quot;,
+            var map_5fc520772661aa153af0e5f37b669c55 = L.map(
+                &quot;map_5fc520772661aa153af0e5f37b669c55&quot;,
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -1570,7 +1571,7 @@
 
 
 
-            var tile_layer_5952f5018dff402ccdec055d8c994e25 = L.tileLayer(
+            var tile_layer_e391d561527c5b016027aaeaff1cc9ae = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -1587,39 +1588,39 @@
             );
 
 
-            tile_layer_5952f5018dff402ccdec055d8c994e25.addTo(map_69df4c7bc223132c36b66b16030a6b41);
+            tile_layer_e391d561527c5b016027aaeaff1cc9ae.addTo(map_5fc520772661aa153af0e5f37b669c55);
 
 
-            var feature_group_65e9081f10bcfbd0d00f915b9475cb99 = L.featureGroup(
+            var feature_group_9ee24b5c715cdc06179a453899e790de = L.featureGroup(
                 {
 }
             );
 
 
-            var marker_d2e0220ea8e510819d403d959ef0ab4c = L.marker(
+            var marker_7eab83ae45f5db3e5043e7778ebddf34 = L.marker(
                 [0.0, 0.0],
                 {
 }
-            ).addTo(feature_group_65e9081f10bcfbd0d00f915b9475cb99);
+            ).addTo(feature_group_9ee24b5c715cdc06179a453899e790de);
 
 
-            var layer_control_b70040cce467250a9162e44316ad313c_layers = {
+            var layer_control_717ab8f6bdc4626a7792000144694fca_layers = {
                 base_layers : {
-                    &quot;openstreetmap&quot; : tile_layer_5952f5018dff402ccdec055d8c994e25,
+                    &quot;openstreetmap&quot; : tile_layer_e391d561527c5b016027aaeaff1cc9ae,
                 },
                 overlays :  {
-                    &quot;Icon collection&quot; : feature_group_65e9081f10bcfbd0d00f915b9475cb99,
+                    &quot;Icon collection&quot; : feature_group_9ee24b5c715cdc06179a453899e790de,
                 },
             };
-            let layer_control_b70040cce467250a9162e44316ad313c = L.control.layers(
-                layer_control_b70040cce467250a9162e44316ad313c_layers.base_layers,
-                layer_control_b70040cce467250a9162e44316ad313c_layers.overlays,
+            let layer_control_717ab8f6bdc4626a7792000144694fca = L.control.layers(
+                layer_control_717ab8f6bdc4626a7792000144694fca_layers.base_layers,
+                layer_control_717ab8f6bdc4626a7792000144694fca_layers.overlays,
                 {
   &quot;position&quot;: &quot;topright&quot;,
   &quot;collapsed&quot;: true,
   &quot;autoZIndex&quot;: true,
 }
-            ).addTo(map_69df4c7bc223132c36b66b16030a6b41);
+            ).addTo(map_5fc520772661aa153af0e5f37b669c55);
 
 
 &lt;/script&gt;
@@ -1702,9 +1703,9 @@
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+  
+  <script defer src="../../_static/scripts/bootstrap.js?digest=b2045a2756e7bc63a112"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=b2045a2756e7bc63a112"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1734,7 +1735,7 @@ Folium version 0.1.dev2351+g9e7e8b169</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>
@@ -1746,7 +1747,7 @@ Folium version 0.1.dev2351+g9e7e8b169</div>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>
