@@ -595,7 +595,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_211f8b353820d6e99be9e725552fdf50 {
+                #map_17642943aa514d3a5332ea6ed5d16ab3 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -837,14 +837,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_211f8b353820d6e99be9e725552fdf50&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_17642943aa514d3a5332ea6ed5d16ab3&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_211f8b353820d6e99be9e725552fdf50 = L.map(
-                &quot;map_211f8b353820d6e99be9e725552fdf50&quot;,
+            var map_17642943aa514d3a5332ea6ed5d16ab3 = L.map(
+                &quot;map_17642943aa514d3a5332ea6ed5d16ab3&quot;,
                 {
                     center: [41.0, -70.0],
                     crs: L.CRS.EPSG3857,
@@ -861,7 +861,7 @@
 
 
 
-            var tile_layer_229db4dbcdf5609a969cb18fc72fa934 = L.tileLayer(
+            var tile_layer_5f239251f77d3fbd2ce9172b473edcbd = L.tileLayer(
                 &quot;https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -878,35 +878,35 @@
             );
 
 
-            tile_layer_229db4dbcdf5609a969cb18fc72fa934.addTo(map_211f8b353820d6e99be9e725552fdf50);
+            tile_layer_5f239251f77d3fbd2ce9172b473edcbd.addTo(map_17642943aa514d3a5332ea6ed5d16ab3);
 
 
-            var macro_element_d614d4cd2c50ae2ce094549a78575999 = L.tileLayer.wms(
+            var macro_element_9ba205b383f6a01691c3aea3d1655301 = L.tileLayer.wms(
                 &quot;https://mesonet.agron.iastate.edu/cgi-bin/wms/nexrad/n0r.cgi&quot;,
                 {&quot;attribution&quot;: &quot;Weather data \u00a9 2012 IEM Nexrad&quot;, &quot;format&quot;: &quot;image/png&quot;, &quot;layers&quot;: &quot;nexrad-n0r-900913&quot;, &quot;styles&quot;: &quot;&quot;, &quot;transparent&quot;: true, &quot;version&quot;: &quot;1.1.1&quot;}
             );
 
 
-            macro_element_d614d4cd2c50ae2ce094549a78575999.addTo(map_211f8b353820d6e99be9e725552fdf50);
+            macro_element_9ba205b383f6a01691c3aea3d1655301.addTo(map_17642943aa514d3a5332ea6ed5d16ab3);
 
 
-            var layer_control_f68c65506e3f7e9ff4e484b870ca0126_layers = {
+            var layer_control_9b02c894cd543573e9e5f2c4d12956a3_layers = {
                 base_layers : {
-                    &quot;cartodbpositron&quot; : tile_layer_229db4dbcdf5609a969cb18fc72fa934,
+                    &quot;cartodbpositron&quot; : tile_layer_5f239251f77d3fbd2ce9172b473edcbd,
                 },
                 overlays :  {
-                    &quot;test&quot; : macro_element_d614d4cd2c50ae2ce094549a78575999,
+                    &quot;test&quot; : macro_element_9ba205b383f6a01691c3aea3d1655301,
                 },
             };
-            let layer_control_f68c65506e3f7e9ff4e484b870ca0126 = L.control.layers(
-                layer_control_f68c65506e3f7e9ff4e484b870ca0126_layers.base_layers,
-                layer_control_f68c65506e3f7e9ff4e484b870ca0126_layers.overlays,
+            let layer_control_9b02c894cd543573e9e5f2c4d12956a3 = L.control.layers(
+                layer_control_9b02c894cd543573e9e5f2c4d12956a3_layers.base_layers,
+                layer_control_9b02c894cd543573e9e5f2c4d12956a3_layers.overlays,
                 {
   &quot;position&quot;: &quot;topright&quot;,
   &quot;collapsed&quot;: true,
   &quot;autoZIndex&quot;: true,
 }
-            ).addTo(map_211f8b353820d6e99be9e725552fdf50);
+            ).addTo(map_17642943aa514d3a5332ea6ed5d16ab3);
 
 
 &lt;/script&gt;

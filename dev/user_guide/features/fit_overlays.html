@@ -595,7 +595,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_38e7df56e3331baa3f24878c277b54be {
+                #map_f8585eee485c6c108c19442da1c03e38 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -837,14 +837,14 @@
 &lt;body&gt;
 
 
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_38e7df56e3331baa3f24878c277b54be&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_f8585eee485c6c108c19442da1c03e38&quot; &gt;&lt;/div&gt;
 
 &lt;/body&gt;
 &lt;script&gt;
 
 
-            var map_38e7df56e3331baa3f24878c277b54be = L.map(
-                &quot;map_38e7df56e3331baa3f24878c277b54be&quot;,
+            var map_f8585eee485c6c108c19442da1c03e38 = L.map(
+                &quot;map_f8585eee485c6c108c19442da1c03e38&quot;,
                 {
                     center: [52.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -861,7 +861,7 @@
 
 
 
-            var tile_layer_4f5a20d6ad4aafd03cf0481939f778b4 = L.tileLayer(
+            var tile_layer_cacf7d5c5dfd8e37522bf1f3bb050e40 = L.tileLayer(
                 &quot;https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -878,73 +878,73 @@
             );
 
 
-            tile_layer_4f5a20d6ad4aafd03cf0481939f778b4.addTo(map_38e7df56e3331baa3f24878c277b54be);
+            tile_layer_cacf7d5c5dfd8e37522bf1f3bb050e40.addTo(map_f8585eee485c6c108c19442da1c03e38);
 
 
-            var feature_group_ab03908851b7b05acdcdb6447111bd5e = L.featureGroup(
+            var feature_group_6be4c60a32e808c70acc910a0fa07c4c = L.featureGroup(
                 {
 }
             );
 
 
-            var marker_6c9a88eeb0b562ddea52e07168da0c26 = L.marker(
+            var marker_2e63f8c9f78fd5bb819550b9cb970fb6 = L.marker(
                 [52.0, 5.0],
                 {
 }
-            ).addTo(feature_group_ab03908851b7b05acdcdb6447111bd5e);
+            ).addTo(feature_group_6be4c60a32e808c70acc910a0fa07c4c);
 
 
-            feature_group_ab03908851b7b05acdcdb6447111bd5e.addTo(map_38e7df56e3331baa3f24878c277b54be);
+            feature_group_6be4c60a32e808c70acc910a0fa07c4c.addTo(map_f8585eee485c6c108c19442da1c03e38);
 
 
-            var feature_group_3aca685f566d6238b3d2783330fbed8e = L.featureGroup(
+            var feature_group_21aa91b898dd49d556514ff99de1681b = L.featureGroup(
                 {
 }
             );
 
 
-            var marker_c3d5ddecfb53fe62bb33b59bc0a3bd7e = L.marker(
+            var marker_a96f8361d7901796b519eeca39efa980 = L.marker(
                 [52.0, 5.1],
                 {
 }
-            ).addTo(feature_group_3aca685f566d6238b3d2783330fbed8e);
+            ).addTo(feature_group_21aa91b898dd49d556514ff99de1681b);
 
 
         function customFlyToBounds() {
             let bounds = L.latLngBounds([]);
-            map_38e7df56e3331baa3f24878c277b54be.eachLayer(function(layer) {
+            map_f8585eee485c6c108c19442da1c03e38.eachLayer(function(layer) {
                 if (typeof layer.getBounds === &#x27;function&#x27;) {
                     bounds.extend(layer.getBounds());
                 }
             });
             if (bounds.isValid()) {
-                map_38e7df56e3331baa3f24878c277b54be.fitBounds(bounds, {
+                map_f8585eee485c6c108c19442da1c03e38.fitBounds(bounds, {
   &quot;padding&quot;: [0, 0],
 });
             }
         }
-        map_38e7df56e3331baa3f24878c277b54be.on(&#x27;overlayadd&#x27;, customFlyToBounds);
+        map_f8585eee485c6c108c19442da1c03e38.on(&#x27;overlayadd&#x27;, customFlyToBounds);
         customFlyToBounds();
 
 
-            var layer_control_86ee3cab25fcd88c44f9f9a278add28d_layers = {
+            var layer_control_98c0b70d725aea273cdc49d1c9757ca4_layers = {
                 base_layers : {
-                    &quot;cartodbpositron&quot; : tile_layer_4f5a20d6ad4aafd03cf0481939f778b4,
+                    &quot;cartodbpositron&quot; : tile_layer_cacf7d5c5dfd8e37522bf1f3bb050e40,
                 },
                 overlays :  {
-                    &quot;macro_element_ab03908851b7b05acdcdb6447111bd5e&quot; : feature_group_ab03908851b7b05acdcdb6447111bd5e,
-                    &quot;macro_element_3aca685f566d6238b3d2783330fbed8e&quot; : feature_group_3aca685f566d6238b3d2783330fbed8e,
+                    &quot;macro_element_6be4c60a32e808c70acc910a0fa07c4c&quot; : feature_group_6be4c60a32e808c70acc910a0fa07c4c,
+                    &quot;macro_element_21aa91b898dd49d556514ff99de1681b&quot; : feature_group_21aa91b898dd49d556514ff99de1681b,
                 },
             };
-            let layer_control_86ee3cab25fcd88c44f9f9a278add28d = L.control.layers(
-                layer_control_86ee3cab25fcd88c44f9f9a278add28d_layers.base_layers,
-                layer_control_86ee3cab25fcd88c44f9f9a278add28d_layers.overlays,
+            let layer_control_98c0b70d725aea273cdc49d1c9757ca4 = L.control.layers(
+                layer_control_98c0b70d725aea273cdc49d1c9757ca4_layers.base_layers,
+                layer_control_98c0b70d725aea273cdc49d1c9757ca4_layers.overlays,
                 {
   &quot;position&quot;: &quot;topright&quot;,
   &quot;collapsed&quot;: true,
   &quot;autoZIndex&quot;: true,
 }
-            ).addTo(map_38e7df56e3331baa3f24878c277b54be);
+            ).addTo(map_f8585eee485c6c108c19442da1c03e38);
 
 
 &lt;/script&gt;
